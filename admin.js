@@ -307,11 +307,12 @@
     ["friends.html", "友链"], ["log.html", "日志"], ["guestbook.html", "留言板"],
   ];
   const LISTS = {
-    QUOTES: ["名言 · 文字", "档案页「Words」里飘过的弹幕和下方字幕框里的句子。每项 {\"text\": 句子（\\n 换行）, \"src\": 出处，写日期或「深夜」这类标签，不写文章标题}。"],
+    QUOTES: ["言葉物語 · 台词", "档案页「02.5 Words · 言葉物語」物语分镜放映舞台里的台词（含黒駒 / 赤駒 / 白駒自动切帧）。每项 {\"text\": 句子（\\n 换行）, \"src\": 出处，写日期或「深夜」这类标签}。"],
+    OMIKUJI: ["御神签 · 十二支竹签", "档案页「02.3 Omikuji · 御神签」的抽签签文。每项含 no, tier, en, colorName, color (#rrggbb), verse, work, bond, trip, mood, yi, ji, bgm([分类, 序号, 歌名])。"],
     POSTS: ["随记列表", "首页、随记页和文章末尾「上一篇 / 下一篇」用的标题、日期、标签和简介。每项 {id, title, date, tags, desc}；新增一篇还要在 posts/ 下放 <id>.html。"],
     FRIENDS: ["友链", "每项 [名字, 网址, 一句话, 徽章（1–2 个字）, 颜色 #rrggbb, 分类]，友链页按分类分组。"],
     CITY_INFO: ["地球城市卡片", "\"城市名\": [百科用中文名, 时间, 一句话, assets/photos 下的照片文件名或 \"\"]。城市名要和 script.js 里 CITIES 的一致，新城市的坐标仍需改代码。"],
-    STATS: ["五维雷达", "档案页的 SOCIAL STATS，每项 [中文, 英文, 等级 1–5, 称号]。"],
+    STATS: ["五维雷达", "档案页「02 Profile」的五维自评，每项 [中文, 英文, 等级 1–5, 称号]。"],
   };
   // One item per line: readable in a textarea and still plain JSON.
   const pretty = (v) => Array.isArray(v)

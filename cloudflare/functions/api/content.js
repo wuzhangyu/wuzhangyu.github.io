@@ -84,6 +84,34 @@ const DATA = {
       return [str(s[0], 8, `${w} 的中文名`, { required: true }), str(s[1], 16, `${w} 的英文名`), lv, str(s[3], 20, `${w} 的称号`)];
     });
   },
+  OMIKUJI: (v) => {
+    list(v, 24, "御神签");
+    if (v.length < 1) fail("御神签至少 1 支");
+    return v.map((o, i) => {
+      const w = `第 ${i + 1} 支签`;
+      if (!o || typeof o !== "object") fail(`${w} 应该是对象`);
+      const color = str(o.color, 20, `${w} 的颜色`) || "#d41317";
+      if (!/^#[0-9a-fA-F]{3,8}$/.test(color)) fail(`${w} 的颜色写成 #d41317 这样`);
+      const bgm = Array.isArray(o.bgm) && o.bgm.length >= 3
+        ? [str(o.bgm[0], 24, `${w} 的 BGM 分类`, { required: true }), Math.max(0, Number(o.bgm[1]) | 0), str(o.bgm[2], 80, `${w} 的 BGM 歌名`, { required: true })]
+        : ["P3R", 0, "Full Moon, Full Life"];
+      return {
+        no: str(o.no, 8, `${w} 的编号`, { required: true }),
+        tier: str(o.tier, 10, `${w} 的吉凶`, { required: true }),
+        en: str(o.en, 32, `${w} 的英文`),
+        colorName: str(o.colorName, 8, `${w} 的幸运色名`, { required: true }),
+        color,
+        verse: str(o.verse, 120, `${w} 的签诗`, { required: true }),
+        work: str(o.work, 120, `${w} 的学业/仕事`),
+        bond: str(o.bond, 120, `${w} 的缘分/人际`),
+        trip: str(o.trip, 120, `${w} 的旅途/出行`),
+        mood: str(o.mood, 120, `${w} 的心境/锦囊`),
+        yi: str(o.yi, 80, `${w} 的宜`),
+        ji: str(o.ji, 80, `${w} 的忌`),
+        bgm,
+      };
+    });
+  },
 };
 
 function normalise(key, value) {
