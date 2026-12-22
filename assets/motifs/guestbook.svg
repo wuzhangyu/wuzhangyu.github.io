@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="460" viewBox="0 0 280 460" fill="none">
+  <!-- Monogatari midnight letter + paper plane motif for dark p3d guestbook -->
+  <g stroke="#9fe9ff" stroke-opacity="0.24" stroke-width="1.2">
+    <rect x="170" y="28" width="80" height="404" fill="#34c6ff" fill-opacity="0.06"/>
+    <line x1="210" y1="28" x2="210" y2="432"/>
+    <line x1="170" y1="86" x2="250" y2="86"/>
+    <line x1="170" y1="144" x2="250" y2="144"/>
+    <line x1="170" y1="202" x2="250" y2="202"/>
+    <line x1="170" y1="260" x2="250" y2="260"/>
+    <line x1="170" y1="318" x2="250" y2="318"/>
+    <line x1="170" y1="376" x2="250" y2="376"/>
+  </g>
+  <g fill="#eaf6ff" font-family="serif" font-weight="900" font-size="20" text-anchor="middle">
+    <text x="230" y="64">「</text>
+    <text x="230" y="122">伝</text>
+    <text x="230" y="180">言</text>
+    <text x="230" y="238">」</text>
+    <text x="190" y="296" fill="#34c6ff">夜</text>
+    <text x="190" y="354" fill="#ffe330">信</text>
+  </g>
+  <!-- Crisp origami paper plane + dashed flight trail -->
+  <path d="M24 378 Q62 318 96 276" stroke="#34c6ff" stroke-width="1.8" stroke-dasharray="5 6"/>
+  <g transform="translate(106, 224) rotate(-24)">
+    <polygon points="0,-78 52,54 0,24 -52,54" fill="#eaf6ff"/>
+    <polygon points="0,-78 0,24 52,54" fill="#34c6ff" fill-opacity="0.55"/>
+    <line x1="0" y1="-78" x2="0" y2="24" stroke="#0a1d52" stroke-width="2"/>
+  </g>
+  <!-- Stars -->
+  <path d="M52 104 L55 113 L64 116 L55 119 L52 128 L49 119 L40 116 L49 113 Z" fill="#ffe330"/>
+  <circle cx="132" cy="84" r="3" fill="#34c6ff"/>
+</svg>

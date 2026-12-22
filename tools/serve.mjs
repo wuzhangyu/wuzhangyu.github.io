@@ -16,11 +16,26 @@ const TYPES = {
   ".json": "application/json", ".svg": "image/svg+xml", ".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
   ".gif": "image/gif", ".ico": "image/x-icon", ".woff2": "font/woff2", ".ttf": "font/ttf", ".txt": "text/plain; charset=utf-8", ".md": "text/plain; charset=utf-8",
   ".mp3": "audio/mpeg", ".m4a": "audio/mp4", ".ogg": "audio/ogg",
+  ".xml": "application/xml; charset=utf-8", ".webmanifest": "application/manifest+json; charset=utf-8",
 };
 
 const server = createServer(async (req, res) => {
   try {
-    let rel = decodeURIComponent(new URL(req.url, "http://x").pathname);
+    const u = new URL(req.url, "http://x");
+    if (u.pathname === "/api/lyric") {
+      const id = u.searchParams.get("id") || "";
+      if (!/^\d{1,12}$/.test(id)) { res.writeHead(400); return res.end("{}"); }
+      const H = { "User-Agent": "Mozilla/5.0", Referer: "https://music.163.com/" };
+      const [lr, dr] = await Promise.all([
+        fetch(`https://music.163.com/api/song/lyric?id=${id}&lv=1&tv=1`, { headers: H }).then((r) => r.json()).catch(() => null),
+        fetch(`https://music.163.com/api/song/detail/?id=${id}&ids=%5B${id}%5D`, { headers: H }).then((r) => r.json()).catch(() => null),
+      ]);
+      const s = dr?.songs?.[0];
+      const pic = s?.album?.picUrl ? `${s.album.picUrl.replace(/^http:/, "https:")}?param=120y120` : "";
+      res.writeHead(200, { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=3600" });
+      return res.end(JSON.stringify({ lrc: lr?.lrc?.lyric || "", tlrc: lr?.tlyric?.lyric || "", album: s?.album?.name || "", pic }));
+    }
+    let rel = decodeURIComponent(u.pathname);
     if (rel.endsWith("/")) rel += "index.html";
     const file = normalize(join(ROOT, rel));
     if (!file.startsWith(ROOT + sep) || !(await stat(file)).isFile()) throw 0;

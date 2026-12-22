@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="460" viewBox="0 0 280 460" fill="none">
+  <!-- Monogatari genko-yoshi manuscript grid + fountain pen nib motif (Words / Posts / Guestbook) -->
+  <!-- Vertical manuscript paper strip -->
+  <g stroke="#0a1d52" stroke-opacity="0.28" stroke-width="1.2">
+    <rect x="166" y="26" width="84" height="408" fill="#ffffff" fill-opacity="0.16"/>
+    <line x1="208" y1="26" x2="208" y2="434"/>
+    <line x1="166" y1="77" x2="250" y2="77"/>
+    <line x1="166" y1="128" x2="250" y2="128"/>
+    <line x1="166" y1="179" x2="250" y2="179"/>
+    <line x1="166" y1="230" x2="250" y2="230"/>
+    <line x1="166" y1="281" x2="250" y2="281"/>
+    <line x1="166" y1="332" x2="250" y2="332"/>
+    <line x1="166" y1="383" x2="250" y2="383"/>
+  </g>
+  <!-- Vertical poetic characters inside grid -->
+  <g fill="#0a1d52" font-family="serif" font-weight="900" font-size="22" text-anchor="middle">
+    <text x="229" y="60">「</text>
+    <text x="229" y="111">言</text>
+    <text x="229" y="162">葉</text>
+    <text x="229" y="213">」</text>
+    <text x="187" y="264" fill="#d41317">墨</text>
+    <text x="187" y="315">痕</text>
+  </g>
+  <!-- Stark fountain-pen nib slashing diagonally -->
+  <g transform="translate(92, 232) rotate(-28)">
+    <polygon points="0,-116 34,-18 18,74 -18,74 -34,-18" fill="#141414"/>
+    <line x1="0" y1="-116" x2="0" y2="-16" stroke="#ffe330" stroke-width="2.5"/>
+    <circle cx="0" cy="-14" r="6" fill="#ffe330"/>
+    <rect x="-20" y="74" width="40" height="14" fill="#d41317"/>
+  </g>
+  <!-- Ink drop -->
+  <path d="M52 380 C52 368, 62 356, 62 356 C62 356, 72 368, 72 380 A10 10 0 1 1 52 380 Z" fill="#141414"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <!-- SHAFT / Monogatari: Shirokoma (白駒) stark white minimalist gallery colonnade -->
+  <!-- Subtle architectural floor & ceiling perspective planes -->
+  <g stroke="#141414" stroke-opacity="0.1" stroke-width="1.2">
+    <path d="M0 0 L1140 340 M0 900 L1140 520 M1440 0 L1140 340 M1440 900 L1140 520"/>
+    <!-- Repeating gallery pillars receding into white void -->
+    <rect x="860" y="255" width="26" height="350" fill="#141414" fill-opacity="0.04"/>
+    <rect x="955" y="284" width="20" height="292" fill="#141414" fill-opacity="0.045"/>
+    <rect x="1030" y="308" width="15" height="244" fill="#141414" fill-opacity="0.05"/>
+    <rect x="1088" y="325" width="10" height="210" fill="#141414" fill-opacity="0.055"/>
+    <!-- Crisp horizon & vertical gallery axis -->
+    <line x1="0" y1="430" x2="1440" y2="430" stroke-opacity="0.06"/>
+    <line x1="1140" y1="0" x2="1140" y2="900" stroke-opacity="0.07"/>
+  </g>
+  <!-- Single stark crimson registration dot (classic SHAFT white-frame accent) -->
+  <circle cx="1140" cy="430" r="4" fill="#d41317" fill-opacity="0.45"/>
+  <circle cx="1140" cy="430" r="16" stroke="#141414" stroke-opacity="0.14" stroke-width="1"/>
+  <!-- Giant cropped kanji watermark -->
+  <text x="1010" y="855" font-family="Noto Serif SC, Songti SC, Georgia, serif" font-weight="900" font-size="430" fill="#141414" fill-opacity="0.045">捌</text>
+  <!-- SHAFT 白駒 frame stamp -->
+  <g transform="translate(56, 760)" opacity="0.32">
+    <rect x="0" y="0" width="28" height="84" stroke="#141414" stroke-width="1.2"/>
+    <text x="14" y="28" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#141414">白</text>
+    <text x="14" y="48" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#141414">駒</text>
+    <line x1="6" y1="58" x2="22" y2="58" stroke="#d41317" stroke-width="1.4"/>
+    <text x="14" y="74" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#141414">008</text>
+  </g>
+</svg>

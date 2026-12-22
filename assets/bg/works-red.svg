@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <!-- SHAFT / Kizumonogatari: Dramatic crimson steel-truss overpass & stark graphic wedges -->
+  <g fill="#140406" fill-opacity="0.22">
+    <polygon points="0,0 380,0 120,900 0,900"/>
+    <polygon points="1160,0 1440,0 1440,900 1320,900"/>
+  </g>
+  <!-- Receding steel bridge truss girders converging toward (1120, 260) -->
+  <g stroke="#fff5f5" stroke-opacity="0.13" stroke-width="1.4">
+    <path d="M1120 260 L0 40 M1120 260 L0 360 M1120 260 L0 860"/>
+    <path d="M1120 260 L1440 60 M1120 260 L1440 640"/>
+    <!-- Repeating X-braced steel truss bays -->
+    <path d="M180 76V758 M380 116V650 M560 150V555 M720 182V472 M860 210V400 M980 232V338"/>
+    <path d="M180 76 L380 650 M380 116 L180 758" stroke-opacity="0.09"/>
+    <path d="M380 116 L560 555 M560 150 L380 650" stroke-opacity="0.09"/>
+    <path d="M560 150 L720 472 M720 182 L560 555" stroke-opacity="0.09"/>
+  </g>
+  <!-- Crisp yellow accent horizon & three-phase pulse line -->
+  <line x1="0" y1="260" x2="1440" y2="260" stroke="#ffe330" stroke-opacity="0.16" stroke-width="1"/>
+  <path d="M0 780 H260 L295 720 L330 835 L365 745 L400 780 H1440" stroke="#ffe330" stroke-opacity="0.2" stroke-width="1.6"/>
+  <!-- Giant cropped kanji watermark -->
+  <text x="1030" y="860" font-family="Noto Serif SC, Songti SC, Georgia, serif" font-weight="900" font-size="440" fill="#ffffff" fill-opacity="0.055">参</text>
+  <!-- SHAFT 赤駒 frame stamp -->
+  <g transform="translate(56, 760)" opacity="0.34">
+    <rect x="0" y="0" width="28" height="84" stroke="#ffe330" stroke-width="1.2"/>
+    <text x="14" y="28" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#fff5f5">赤</text>
+    <text x="14" y="48" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#fff5f5">駒</text>
+    <line x1="6" y1="58" x2="22" y2="58" stroke="#ffe330" stroke-width="1.2"/>
+    <text x="14" y="74" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#ffe330">003</text>
+  </g>
+</svg>

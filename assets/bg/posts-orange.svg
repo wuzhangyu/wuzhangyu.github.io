@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <!-- SHAFT / Monogatari: Sunset classroom corridor (斜陽の廊下) in dramatic 1-point perspective -->
+  <!-- Slanted sunset venetian-blind light shafts -->
+  <g fill="#d95204" fill-opacity="0.065">
+    <polygon points="0,0 260,0 90,900 0,900"/>
+    <polygon points="340,0 520,0 320,900 180,900"/>
+    <polygon points="620,0 740,0 520,900 420,900"/>
+    <polygon points="980,0 1440,0 1440,340 820,900 720,900"/>
+  </g>
+  <!-- Receding classroom window frames converging toward vanishing point (1180, 310) -->
+  <g stroke="#8f3200" stroke-opacity="0.16" stroke-width="1.3">
+    <path d="M1180 310 L1440 0 M1180 310 L1440 160 M1180 310 L1440 480 M1180 310 L1440 820"/>
+    <path d="M1180 310 L760 0 M1180 310 L420 900 M1180 310 L960 900"/>
+    <!-- Repeating architectural window mullions -->
+    <path d="M1380 40V840 M1310 110V760 M1255 168V680 M1215 215V590 M1190 255V490"/>
+    <path d="M1215 215H1440 M1255 460H1440 M1310 620H1440"/>
+  </g>
+  <!-- Stark SHAFT black/orange intertitle framing bars -->
+  <rect x="0" y="0" width="14" height="900" fill="#2b1305" fill-opacity="0.12"/>
+  <path d="M44 100V800" stroke="#d95204" stroke-opacity="0.18" stroke-width="1"/>
+  <!-- Giant cropped architectural kanji watermark -->
+  <text x="1040" y="840" font-family="Noto Serif SC, Songti SC, Georgia, serif" font-weight="900" font-size="420" fill="#d95204" fill-opacity="0.065">壱</text>
+  <!-- SHAFT film-frame registration stamp -->
+  <g transform="translate(56, 760)" opacity="0.26">
+    <rect x="0" y="0" width="28" height="84" stroke="#2b1305" stroke-width="1.2"/>
+    <text x="14" y="28" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#2b1305">橙</text>
+    <text x="14" y="48" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#2b1305">駒</text>
+    <line x1="6" y1="58" x2="22" y2="58" stroke="#d95204" stroke-width="1.2"/>
+    <text x="14" y="74" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#2b1305">001</text>
+  </g>
+</svg>

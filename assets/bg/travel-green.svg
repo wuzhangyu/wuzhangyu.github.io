@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <!-- SHAFT / Monogatari: Kitashirahebi Shrine infinite Torii corridor & overhead railway catenaries -->
+  <!-- Diagonal emerald light veil -->
+  <polygon points="780,0 1440,0 1440,900 440,900" fill="#0d8a5b" fill-opacity="0.05"/>
+  <!-- Endless receding Torii gates marching toward upper-right vanishing point (1220, 220) -->
+  <g stroke="#0a4a33" stroke-opacity="0.16" stroke-width="2">
+    <!-- Gate 1 (closest, right-lower) -->
+    <path d="M980 280 H1360 M1005 322 H1335 M1055 280 V880 M1285 280 V880"/>
+    <!-- Gate 2 -->
+    <path d="M1045 256 H1325 M1064 288 H1306 M1100 256 V710 M1270 256 V710" stroke-opacity="0.13" stroke-width="1.6"/>
+    <!-- Gate 3 -->
+    <path d="M1095 238 H1295 M1110 262 H1280 M1136 238 V570 M1254 238 V570" stroke-opacity="0.11" stroke-width="1.3"/>
+    <!-- Gate 4 -->
+    <path d="M1135 224 H1270 M1146 242 H1259 M1164 224 V460 M1241 224 V460" stroke-opacity="0.09" stroke-width="1.1"/>
+    <!-- Gate 5 -->
+    <path d="M1168 214 H1250 M1185 214 V380 M1233 214 V380" stroke-opacity="0.07" stroke-width="1"/>
+  </g>
+  <!-- Sweeping Japanese power-line catenaries across upper sky -->
+  <g stroke="#0d8a5b" stroke-opacity="0.16" stroke-width="1.2">
+    <path d="M0 160 Q480 290 1440 110"/>
+    <path d="M0 195 Q520 330 1440 145" stroke-opacity="0.11"/>
+    <path d="M0 245 Q560 365 1440 190" stroke-dasharray="6 8" stroke-opacity="0.14"/>
+  </g>
+  <!-- Giant cropped kanji watermark -->
+  <text x="64" y="845" font-family="Noto Serif SC, Songti SC, Georgia, serif" font-weight="900" font-size="420" fill="#0d8a5b" fill-opacity="0.065">伍</text>
+  <!-- SHAFT 緑駒 frame stamp -->
+  <g transform="translate(56, 760)" opacity="0.28">
+    <rect x="0" y="0" width="28" height="84" stroke="#0a2e22" stroke-width="1.2"/>
+    <text x="14" y="28" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#0a2e22">緑</text>
+    <text x="14" y="48" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#0a2e22">駒</text>
+    <line x1="6" y1="58" x2="22" y2="58" stroke="#0d8a5b" stroke-width="1.2"/>
+    <text x="14" y="74" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#0a2e22">005</text>
+  </g>
+</svg>

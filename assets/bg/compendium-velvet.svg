@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <!-- SHAFT × Velvet Room: Celestial Tarot Astrolabe & Gothic Arched Window Perspective -->
+  <radialGradient id="vr" cx="0.5" cy="0.44" r="0.58">
+    <stop offset="0%" stop-color="#1b44b8" stop-opacity="0.34"/>
+    <stop offset="60%" stop-color="#081542" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#04081c" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="1440" height="900" fill="url(#vr)"/>
+  <!-- Giant celestial astrolabe centered behind the Tarot spread -->
+  <g stroke="#d8b86a" stroke-opacity="0.16" stroke-width="1">
+    <circle cx="720" cy="410" r="340"/>
+    <circle cx="720" cy="410" r="290" stroke-dasharray="3 9"/>
+    <circle cx="720" cy="410" r="210" stroke="#34c6ff" stroke-opacity="0.16"/>
+    <circle cx="720" cy="410" r="140" stroke-dasharray="2 6"/>
+    <!-- 12 zodiac radial rays -->
+    <path d="M720 40V780 M350 410H1090 M460 150L980 670 M980 150L460 670" stroke-opacity="0.09"/>
+  </g>
+  <!-- Gothic Velvet-Room flanking arches -->
+  <g stroke="#34c6ff" stroke-opacity="0.13" stroke-width="1.2">
+    <path d="M70 900 V240 Q70 90 190 90 Q310 90 310 240 V900"/>
+    <path d="M1130 900 V240 Q1130 90 1250 90 Q1370 90 1370 240 V900"/>
+  </g>
+  <!-- Moon phase row along upper horizon -->
+  <g stroke="#d8b86a" stroke-opacity="0.24" stroke-width="1">
+    <circle cx="560" cy="96" r="10"/>
+    <circle cx="640" cy="96" r="10" fill="#d8b86a" fill-opacity="0.1"/>
+    <circle cx="720" cy="96" r="12" fill="#d8b86a" fill-opacity="0.22"/>
+    <circle cx="800" cy="96" r="10" fill="#d8b86a" fill-opacity="0.1"/>
+    <circle cx="880" cy="96" r="10"/>
+  </g>
+  <!-- SHAFT 星駒 frame stamp -->
+  <g transform="translate(56, 760)" opacity="0.36">
+    <rect x="0" y="0" width="28" height="84" stroke="#d8b86a" stroke-width="1.2"/>
+    <text x="14" y="28" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#f3e5c0">星</text>
+    <text x="14" y="48" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#f3e5c0">駒</text>
+    <line x1="6" y1="58" x2="22" y2="58" stroke="#34c6ff" stroke-width="1.2"/>
+    <text x="14" y="74" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#d8b86a">ARC</text>
+  </g>
+</svg>

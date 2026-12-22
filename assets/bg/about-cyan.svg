@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <!-- SHAFT / Monogatari: Azure architectural sundial & sky colonnade (青駒 · 002) -->
+  <g fill="#030a20" fill-opacity="0.28">
+    <polygon points="0,0 320,0 80,900 0,900"/>
+    <polygon points="1180,0 1440,0 1440,900 1320,900"/>
+  </g>
+  <!-- Dramatic vanishing-point perspective sky-corridor beams converging at (1140, 290) -->
+  <g stroke="#34c6ff" stroke-opacity="0.18" stroke-width="1.2">
+    <path d="M1140 290 L0 30 M1140 290 L0 420 M1140 290 L0 880"/>
+    <path d="M1140 290 L1440 80 M1140 290 L1440 740"/>
+    <!-- Repeating receding vertical colonnade frames -->
+    <path d="M220 82V760 M420 128V650 M600 168V555 M760 204V472 M900 236V400 M1020 262V345" stroke-opacity="0.12"/>
+  </g>
+  <!-- Concentric astronomical clockwork / astrolabe arcs -->
+  <g stroke="#9fe9ff" stroke-opacity="0.16" stroke-width="1">
+    <circle cx="1140" cy="290" r="210"/>
+    <circle cx="1140" cy="290" r="158" stroke-dasharray="4 9"/>
+    <circle cx="1140" cy="290" r="92" stroke-opacity="0.22"/>
+    <line x1="880" y1="290" x2="1400" y2="290" stroke-opacity="0.12"/>
+    <line x1="1140" y1="40" x2="1140" y2="540" stroke-opacity="0.12"/>
+  </g>
+  <!-- Giant cropped architectural kanji watermark -->
+  <text x="1010" y="855" font-family="Noto Serif SC, Songti SC, Georgia, serif" font-weight="900" font-size="430" fill="#34c6ff" fill-opacity="0.06">弐</text>
+  <!-- SHAFT 青駒 frame stamp -->
+  <g transform="translate(56, 760)" opacity="0.38">
+    <rect x="0" y="0" width="28" height="84" stroke="#34c6ff" stroke-width="1.2"/>
+    <text x="14" y="28" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#eaf6ff">青</text>
+    <text x="14" y="48" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#eaf6ff">駒</text>
+    <line x1="6" y1="58" x2="22" y2="58" stroke="#34c6ff" stroke-width="1.2"/>
+    <text x="14" y="74" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#9fe9ff">002</text>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="460" viewBox="0 0 280 460" fill="none">
+  <!-- Monogatari stationery + P3 clockwork motif (Profile) -->
+  <g stroke="#0a1d52" stroke-width="2">
+    <line x1="226" y1="20" x2="226" y2="440" stroke-opacity="0.22" stroke-dasharray="4 6"/>
+    <circle cx="140" cy="186" r="96" stroke-width="2.5"/>
+    <circle cx="140" cy="186" r="78" stroke-opacity="0.3" stroke-dasharray="2 6"/>
+    <circle cx="140" cy="186" r="46" stroke="#0d57e6" stroke-width="1.5"/>
+    <!-- clock ticks -->
+    <line x1="140" y1="90" x2="140" y2="106" stroke-width="3"/>
+    <line x1="140" y1="266" x2="140" y2="282" stroke-width="3"/>
+    <line x1="44" y1="186" x2="60" y2="186" stroke-width="3"/>
+    <line x1="220" y1="186" x2="236" y2="186" stroke-width="3"/>
+    <!-- hands pointing near 23:59 -->
+    <line x1="140" y1="186" x2="140" y2="112" stroke="#0d57e6" stroke-width="3"/>
+    <line x1="140" y1="186" x2="112" y2="142" stroke="#0a1d52" stroke-width="4"/>
+    <circle cx="140" cy="186" r="6" fill="#34c6ff" stroke="#0a1d52" stroke-width="2.5"/>
+  </g>
+  <!-- drafting set-square (Senjougahara stationery nod) -->
+  <polygon points="34,378 214,378 214,226" fill="#0a1d52" fill-opacity="0.92"/>
+  <polygon points="94,352 188,352 188,274" fill="#e9f1fa"/>
+  <line x1="28" y1="392" x2="230" y2="214" stroke="#34c6ff" stroke-width="3"/>
+  <!-- vertical seal -->
+  <rect x="208" y="34" width="36" height="96" fill="#0a1d52"/>
+  <rect x="212" y="38" width="28" height="88" stroke="#34c6ff" stroke-width="1"/>
+  <text x="226" y="72" text-anchor="middle" fill="#eaf6ff" font-family="serif" font-size="18" font-weight="900">壱</text>
+  <line x1="218" y1="84" x2="234" y2="84" stroke="#34c6ff" stroke-width="1.5"/>
+  <text x="226" y="108" text-anchor="middle" fill="#34c6ff" font-family="serif" font-size="14" font-weight="700">影</text>
+  <!-- corner crosshairs -->
+  <path d="M36 52 H52 M44 44 V60" stroke="#0d57e6" stroke-width="1.5"/>
+  <path d="M236 410 H252 M244 402 V418" stroke="#0a1d52" stroke-width="1.5"/>
+</svg>

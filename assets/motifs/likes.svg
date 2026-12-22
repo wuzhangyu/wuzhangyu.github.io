@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="460" viewBox="0 0 280 460" fill="none">
+  <!-- Monogatari crescent moon + City Pop vinyl motif (Likes / Compendium) -->
+  <line x1="140" y1="20" x2="140" y2="440" stroke="#9fe9ff" stroke-opacity="0.2" stroke-dasharray="4 8"/>
+  <!-- Vinyl disc with concentric grooves -->
+  <circle cx="140" cy="248" r="102" fill="#050c26" stroke="#34c6ff" stroke-width="2.5"/>
+  <circle cx="140" cy="248" r="84" stroke="#9fe9ff" stroke-opacity="0.32" stroke-width="1"/>
+  <circle cx="140" cy="248" r="68" stroke="#9fe9ff" stroke-opacity="0.22" stroke-width="1"/>
+  <circle cx="140" cy="248" r="52" stroke="#9fe9ff" stroke-opacity="0.32" stroke-width="1"/>
+  <circle cx="140" cy="248" r="30" fill="#34c6ff"/>
+  <circle cx="140" cy="248" r="8" fill="#050c26"/>
+  <!-- Tonearm slash -->
+  <path d="M222 126 L186 244 L172 260" stroke="#eaf6ff" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="222" cy="126" r="10" fill="#0a1d52" stroke="#34c6ff" stroke-width="2.5"/>
+  <!-- Crescent moon above (Bakemonogatari signature) -->
+  <path d="M108 54 A42 42 0 1 0 156 122 A34 34 0 1 1 108 54 Z" fill="#ffe330"/>
+  <!-- 4-point stars -->
+  <path d="M188 76 L192 86 L202 90 L192 94 L188 104 L184 94 L174 90 L184 86 Z" fill="#9fe9ff"/>
+  <path d="M58 378 L61 385 L68 388 L61 391 L58 398 L55 391 L48 388 L55 385 Z" fill="#34c6ff"/>
+  <!-- vertical seal -->
+  <rect x="28" y="34" width="34" height="90" fill="#eaf6ff"/>
+  <text x="45" y="68" text-anchor="middle" fill="#0a1d52" font-family="serif" font-size="18" font-weight="900">肆</text>
+  <text x="45" y="104" text-anchor="middle" fill="#0d57e6" font-family="serif" font-size="13" font-weight="700">月</text>
+</svg>

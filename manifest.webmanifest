@@ -1,0 +1,12 @@
+{
+  "name": "Colorai · 木纹刀 / 岉雨",
+  "short_name": "Colorai",
+  "description": "Colorai（木纹刀 / 岉雨）的个人站：随记、相册、做过的东西和友链。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1d52",
+  "theme_color": "#0a1d52",
+  "icons": [
+    { "src": "/assets/avatar.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

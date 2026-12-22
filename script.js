@@ -1,6 +1,10 @@
 const EMAIL = "colorai@hnu.edu.cn";
 
 const QUOTES = [
+  { text: "明明报了电气想当技术大佬啊\n电路电机也想搞懂，可公式符号全都绕着我转呢", src: "碎碎念 · 2026.11" },
+  { text: "还是在宿舍继续摸鱼吧，可连仿真软件都不会用\n一看到实验报告要交我就慌得原地打转", src: "碎碎念 · 2026.11" },
+  { text: "每天晚上在便利店用仅剩的补助买关东煮\n将来想进个安稳电网，有大把时间混日子摸鱼", src: "碎碎念 · 2026.11" },
+  { text: "干脆就快些成为靠谱的工程师吧\n这样就能幻想自己不用熬夜画电路图了\n報酬は入社後並行線で", src: "碎碎念 · 2026.11" },
   { text: "在静滞中随波逐流，\n在微动中厚积薄发，\n在浪潮中尽显本色。", src: "碎碎念 · 2025.09.04" },
   { text: "湖灯铺湿径，\n缓步偶随人影过，\n心闲步自轻。", src: "后湖散步 · 2026.05" },
   { text: "请务必日复一日地相信自己。", src: "碎碎念 · 2026.10" },
@@ -37,6 +41,13 @@ const TRACKS = {
     [403082, "Changing Seasons", "アトラスサウンドチーム · P3 原版", 179],
     [507585438, "Soul Phrase -long ver.-", "喜多修平 · P3P", 181],
     [403028, "巌戸台分寮", "アトラスサウンドチーム · P3 原版", 151],
+    [403040, "Deep Breath Deep Breath", "Lotus Juice · P3 原版", 141],
+    [403090, "Master of Tartarus", "アトラスサウンドチーム · P3 原版", 211],
+    [507585434, "Wiping All Out", "藤田真由美 · Lotus Juice · P3P", 160],
+    [507585431, "A Way of Life", "藤田真由美 · P3P", 141],
+    [507585433, "Time", "藤田真由美 · P3P", 168],
+    [402252, "P3 fes", "川村ゆみ · Lotus Juice · P3F", 89],
+    [402265, "Heartful Cry -special ver.-", "目黒将司 · P3F", 367],
   ],
   P4G: [
     [402742, "Your Affection", "平田志穂子", 172],
@@ -49,6 +60,11 @@ const TRACKS = {
     [402868, "Never More", "平田志穂子", 397],
     [402808, "specialist", "平田志穂子", 133],
     [439915109, "I'll Face Myself", "目黒将司", 161],
+    [402850, "Heaven", "平田志穂子", 180],
+    [402757, "Backside Of The TV", "平田志穂子", 174],
+    [402862, "The Almighty", "目黒将司", 279],
+    [402745, "Like a dream come true", "目黒将司", 157],
+    [402732, "New Days", "目黒将司", 138],
   ],
   P5R: [
     [2655083909, "Colors Flying High", "Lyn", 241],
@@ -62,8 +78,52 @@ const TRACKS = {
     [1403087374, "I believe", "Lyn", 271],
     [454224871, "Tokyo Daylight", "Lyn", 124],
     [454231747, "Blooming Villain", "アトラスサウンドチーム", 248],
+    [454231893, "The Whims of Fate", "Lyn", 194],
+    [1403087373, "Throw Away Your Mask", "Lyn", 242],
+    [454224997, "星と僕らと", "Lyn", 429],
+    [454231783, "Beneath the Mask -rain-", "Lyn", 279],
+    [454224839, "Layer Cake", "アトラスサウンドチーム", 148],
+    [1403081948, "Royal Days", "アトラスサウンドチーム", 258],
+    [864433789, "Life Goes On (P5D-EDIT)", "アトラスサウンドチーム", 167],
+    [864433787, "Keeper of Lust (P5D-EDIT)", "アトラスサウンドチーム", 207],
   ],
+  "CITY POP": [
+    [26127770, "Plastic Love", "竹内まりや", 296],
+    [1982975742, "真夜中のドア〜stay with me", "松原みき", 312],
+    [3437227347, "フライディ・チャイナタウン", "泰葉", 210],
+    [2067451466, "Remember Summer Days", "杏里", 296],
+    [1946176119, "Dance in the memories", "中原めいこ", 260],
+    [1986635206, "中央フリーウェイ", "松任谷由実", 221],
+    [1891872781, "Wonderland", "Night Tempo · BONNIE PINK", 258],
+    [1824891295, "OH NO, OH YES!", "Tokimeki Records · ひかり", 271],
+    [3362244830, "夏日漱石", "橘子海", 264],
+  ],
+  "FUTURE FUNK": [
+    [422960375, "Rainbow Roads", "マクロスMACROSS 82-99 · Timid Soul", 190],
+    [422977359, "Peach", "マクロスMACROSS 82-99", 128],
+    [1853307838, "Pink Jacket", "Desired", 168],
+    [1853307836, "Wake Up", "Desired", 163],
+    [1853281974, "Running Out of Time", "Desired", 214],
+  ],
+  ANIME: [
+    [3442706021, "水平線は僕の古傷 finale", "青春ブタ野郎 Cast", 282],
+    [3362251932, "Kawakiwoameku", "minami", 252],
+    [2053707223, "星座になれたら (Anime Ver.)", "結束バンド", 188],
+    [2024541857, "ギターと孤独と蒼い惑星 (Anime Ver.)", "結束バンド", 107],
+    [22803838, "ふわふわ時間", "放課後ティータイム", 78],
+    [26629704, "Hello Alone (TV Size)", "早見沙織 · 東山奈央", 92],
+  ],
+  "J-POP": [],
+  OST: [],
 };
+const TRACK_GROUPS = [
+  { id: "PERSONA", label: "PERSONA", subs: ["P3R", "P4G", "P5R"] },
+  { id: "CITY POP", label: "CITY POP" },
+  { id: "FUTURE FUNK", label: "FUNK" },
+  { id: "ANIME", label: "ANIME" },
+  { id: "J-POP", label: "J-POP" },
+  { id: "OST", label: "OST" },
+];
 
 // [zh, en, level 1-5, rank]  P5 rank names: 5 = MAX
 const STATS = [
@@ -118,7 +178,6 @@ const POSTS = [
   { id: "vga-snake", title: "VGA 贪吃蛇踩过的坑", date: "2025.12", tags: ["FPGA", "课程设计"], desc: "黑屏、虚影、开局即撞墙。" },
   { id: "nuedc-2025", title: "电赛那四天三夜", date: "2025.08", tags: ["电赛", "硬件"], desc: "一块三相逆变主板，从画板到调通。" },
   { id: "sst-cell", title: "为什么把 cell 换成四电平", date: "2025", tags: ["电力电子", "课题组"], desc: "开关反而多了，省下来的是浮地驱动。" },
-  { id: "p-series-playlist", title: "我的 P 系列歌单", date: "2024.12", tags: ["音乐", "Persona"], desc: "从日本回来以后玩了 P5R 和 P3R，歌单就是那时候攒的。" },
   { id: "mygo-6th", title: "MyGO!!!!! 6th LIVE 追加公演", date: "2024.09.21", tags: ["Live", "上海"], desc: "人生第一场演唱会。" },
   { id: "kyoto-2024", title: "京都，八月", date: "2024.08.08", tags: ["旅行", "日本"], desc: "伏见稻荷、岚山，然后去了大阪。" },
   { id: "enoshima-2024", title: "江之电，七里滨", date: "2024.08.04", tags: ["旅行", "日本", "巡礼"], desc: "《青春猪头少年》的舞台，坐江之电到镰仓高校前。" },
@@ -136,6 +195,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const escHTML = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 let ROOT = document.documentElement.dataset.root || "";
 
 /* ───── P3-style calendar with moon phase; refreshed every half minute ───── */
@@ -209,61 +269,208 @@ function mail() {
       }
     })
   );
+  $$("[data-copy-friend]").forEach((b) =>
+    b.addEventListener("click", async () => {
+      const text = $(".fr-me")?.textContent?.trim();
+      if (!text) return;
+      try {
+        await navigator.clipboard.writeText(text);
+        toast("已复制友链信息");
+      } catch {
+        toast("复制失败，请手动选中");
+      }
+    })
+  );
 }
 
-/* ───── pixel transition ───── */
+/* ───── Monogatari / SHAFT intertitle cut transition (黒駒・赤駒・色彩駒) ───── */
 const pixels = (() => {
   const canvas = $("#pixels");
   const ctx = canvas.getContext("2d");
-  let w, h, size, cols, rows, cells = [];
+  let w, h;
   let covered = true;
-  let pal = THEMES.p3d;
+  const KOMA = {
+    home:      { fill: "#0d0d10", fg: "#f4f2ec", edge: "#e5191c", title: "黒駒", sub: "零 · 色彩物語", code: "KURO" },
+    posts:     { fill: "#1e0d04", fg: "#fff4eb", edge: "#ff7a1a", title: "橙駒", sub: "壱 · 随记", code: "DAIDAI" },
+    about:     { fill: "#07163a", fg: "#eaf6ff", edge: "#34c6ff", title: "青駒", sub: "弐 · 档案", code: "AO" },
+    journey:   { fill: "#1c1605", fg: "#fff8d6", edge: "#ffe047", title: "黄駒", sub: "弐之壱 · 轨迹", code: "KI" },
+    works:     { fill: "#990c14", fg: "#fff5f5", edge: "#ffe330", title: "赤駒", sub: "参 · 作品", code: "AKA" },
+    compendium:{ fill: "#0e1538", fg: "#eef2ff", edge: "#9cb4ff", title: "星駒", sub: "弐之参 · 运势", code: "HOSHI" },
+    gallery:   { fill: "#160a2e", fg: "#f5eeff", edge: "#c792ff", title: "紫駒", sub: "肆 · 相册", code: "MURASAKI" },
+    travel:    { fill: "#0a2e22", fg: "#eefaf4", edge: "#2ed894", title: "緑駒", sub: "伍 · 旅途", code: "MIDORI" },
+    words:     { fill: "#141212", fg: "#f3efe8", edge: "#d41317", title: "墨駒", sub: "弐之伍 · 文字", code: "SUMI" },
+    contact:   { fill: "#0f0f12", fg: "#f4f2ec", edge: "#e5191c", title: "黒駒", sub: "弐之陸 · 联系", code: "KURO" },
+    friends:   { fill: "#1c1605", fg: "#fff8d6", edge: "#ffe047", title: "黄駒", sub: "陸 · 友链", code: "KI" },
+    log:       { fill: "#0b1536", fg: "#eef3ff", edge: "#7aa7ff", title: "藍駒", sub: "柒 · 日志", code: "AI" },
+    guestbook: { fill: "#f5f4ef", fg: "#141414", edge: "#141414", title: "白駒", sub: "捌 · 留言", code: "SHIRO" },
+    recent:    { fill: "#07163a", fg: "#eaf6ff", edge: "#34c6ff", title: "青駒", sub: "零之壱 · 最近", code: "AO" },
+    rooms:     { fill: "#990c14", fg: "#fff5f5", edge: "#ffe330", title: "赤駒", sub: "零之弐 · 色彩挂牌", code: "AKA" },
+    p3d:       { fill: "#07163a", fg: "#eaf6ff", edge: "#34c6ff", title: "青駒", sub: "色彩物語", code: "AO" },
+    p3l:       { fill: "#0d0d10", fg: "#f4f2ec", edge: "#34c6ff", title: "黒駒", sub: "色彩物語", code: "KURO" },
+    p4:        { fill: "#1c1605", fg: "#fff8d6", edge: "#ffe047", title: "黄駒", sub: "色彩物語", code: "KI" },
+    p5:        { fill: "#990c14", fg: "#fff5f5", edge: "#ffe330", title: "赤駒", sub: "色彩物語", code: "AKA" },
+    p5d:       { fill: "#160a2e", fg: "#f5eeff", edge: "#c792ff", title: "紫駒", sub: "色彩物語", code: "MURASAKI" },
+  };
+  let pal = KOMA[document.body.dataset.page] || KOMA.home;
+  let cutSeq = 1;
+
+  function pickPal(key) {
+    if (!key) return pal;
+    const k = String(key).toLowerCase();
+    if (KOMA[k]) return KOMA[k];
+    return KOMA.home;
+  }
 
   function setup() {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     w = window.innerWidth; h = window.innerHeight;
     canvas.width = w * dpr; canvas.height = h * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    size = w < 700 ? 26 : 40;
-    cols = Math.ceil(w / size); rows = Math.ceil(h / size);
-    cells = [];
-    for (let y = 0; y < rows; y++)
-      for (let x = 0; x < cols; x++)
-        cells.push({ x, y, d: (x / cols) * 0.62 + (y / rows) * 0.08 + Math.random() * 0.3 });
     if (covered) fill();
+  }
+
+  function drawKomaCard(alpha = 1, sweep = 1) {
+    if (alpha <= 0.01) return;
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    const pad = Math.max(22, Math.min(44, w * 0.036));
+    const b = 16;
+    // SHAFT film-gate corner ticks
+    ctx.strokeStyle = pal.fg;
+    ctx.globalAlpha = alpha * 0.35;
+    ctx.lineWidth = 1.2;
+    ctx.beginPath();
+    ctx.moveTo(pad, pad + b); ctx.lineTo(pad, pad); ctx.lineTo(pad + b, pad);
+    ctx.moveTo(w - pad - b, pad); ctx.lineTo(w - pad, pad); ctx.lineTo(w - pad, pad + b);
+    ctx.moveTo(pad, h - pad - b); ctx.lineTo(pad, h - pad); ctx.lineTo(pad + b, h - pad);
+    ctx.moveTo(w - pad - b, h - pad); ctx.lineTo(w - pad, h - pad); ctx.lineTo(w - pad, h - pad - b);
+    ctx.stroke();
+
+    // Top metadata stamp
+    ctx.fillStyle = pal.fg;
+    ctx.globalAlpha = alpha * 0.56;
+    ctx.font = '700 11px Consolas, "Cascadia Mono", monospace';
+    ctx.textAlign = "left";
+    ctx.textBaseline = "top";
+    ctx.fillText(`COLORAI // ${pal.code}`, pad + 10, pad + 8);
+    ctx.textAlign = "right";
+    ctx.fillText(`CUT ${String(cutSeq).padStart(3, "0")}`, w - pad - 10, pad + 8);
+
+    // Center Monogatari intertitle kanji (e.g. 赤 駒)
+    const fs = Math.round(Math.max(46, Math.min(84, w * 0.068)));
+    ctx.globalAlpha = alpha;
+    ctx.fillStyle = pal.fg;
+    ctx.font = `900 ${fs}px "Noto Serif SC", "Songti SC", Georgia, serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    const spaced = pal.title.split("").join(" ");
+    ctx.fillText(spaced, w / 2, h / 2 - 12);
+
+    // Thin accent rule sweeping through beneath the kanji
+    const lineW = Math.min(240, w * 0.34) * Math.min(1, Math.max(0, sweep));
+    ctx.fillStyle = pal.edge;
+    ctx.globalAlpha = alpha * 0.92;
+    ctx.fillRect(w / 2 - lineW / 2, h / 2 + fs * 0.52, lineW, 2);
+
+    // Chapter subtitle
+    ctx.fillStyle = pal.fg;
+    ctx.globalAlpha = alpha * 0.78;
+    ctx.font = '600 13px "Noto Serif SC", "PingFang SC", serif';
+    ctx.fillText(pal.sub, w / 2, h / 2 + fs * 0.52 + 24);
+    ctx.restore();
   }
 
   function fill() {
     ctx.fillStyle = pal.fill;
     ctx.fillRect(0, 0, w, h);
+    drawKomaCard(1, 1);
   }
 
-  // mode "cover": cells appear; "reveal": cells disappear. The leading edge uses the palette accent.
-  // A reveal may start from a snapshot of the splash so the last frame dissolves instead of vanishing.
+  // mode "cover": staggered vertical Monogatari shoji panels slam shut + intertitle cut flashes in.
+  // mode "reveal": holds a crisp 3-frame intertitle beat, then film-gate shutters part outward cleanly.
   function run(mode, dur, theme, snap) {
-    if (theme && THEMES[theme]) pal = THEMES[theme];
-    const { fill: F, edge: E } = pal;
+    if (theme) pal = pickPal(theme);
+    if (mode === "cover") cutSeq = (cutSeq % 999) + 1;
     canvas.classList.add("busy");
+    const panels = w < 700 ? 4 : 6;
+    const easeOut = (x) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 4);
+    const easeInOut = (x) => {
+      const c = Math.min(1, Math.max(0, x));
+      return c < 0.5 ? 4 * c * c * c : 1 - Math.pow(-2 * c + 2, 3) / 2;
+    };
     return new Promise((resolve) => {
       const t0 = performance.now();
-      const edge = 0.14;
       function frame(now) {
         const t = Math.min(1, (now - t0) / dur);
         ctx.clearRect(0, 0, w, h);
-        if (snap) ctx.drawImage(snap, 0, 0, w, h);
-        for (const c of cells) {
-          const p = (t * (1 + edge) - c.d) / edge;
-          const X = c.x * size, Y = c.y * size;
-          if (mode === "cover") {
-            const color = p >= 1 ? F : p > 0 ? E : null;
-            if (color) { ctx.fillStyle = color; ctx.fillRect(X, Y, size + 0.5, size + 0.5); }
-          } else if (p >= 1) {
-            if (snap) ctx.clearRect(X, Y, size + 0.5, size + 0.5);
-          } else if (p > 0 || !snap) {
-            ctx.fillStyle = p > 0 ? E : F;
-            ctx.fillRect(X, Y, size + 0.5, size + 0.5);
+        const pw = w / panels;
+
+        if (snap && snap.width && snap.height && mode === "reveal") {
+          // After the Dark Hour splash: crisp center-parting film gate
+          const p = easeInOut(t);
+          const half = (w / 2) * (1 - p);
+          if (half > 0.5) {
+            ctx.save();
+            ctx.beginPath();
+            ctx.rect(0, 0, half, h);
+            ctx.rect(w - half, 0, half, h);
+            ctx.clip();
+            ctx.drawImage(snap, 0, 0, w, h);
+            ctx.restore();
+            ctx.fillStyle = pal.edge;
+            ctx.fillRect(half - 1.5, 0, 2, h);
+            ctx.fillRect(w - half - 0.5, 0, 2, h);
+          }
+        } else if (mode === "cover") {
+          for (let i = 0; i < panels; i++) {
+            const delay = (i / panels) * 0.28;
+            const p = easeOut((t - delay) / 0.72);
+            if (p <= 0) continue;
+            const x = Math.floor(i * pw);
+            const cw = Math.ceil(pw) + 1;
+            const ch = Math.ceil(h * p);
+            const fromTop = i % 2 === 0;
+            const y = fromTop ? 0 : h - ch;
+            ctx.fillStyle = pal.fill;
+            ctx.fillRect(x, y, cw, ch);
+            if (p < 0.995) {
+              ctx.fillStyle = pal.edge;
+              ctx.fillRect(x, fromTop ? ch - 2 : y, cw, 2);
+            }
+          }
+          if (t > 0.42) {
+            const ka = easeOut((t - 0.42) / 0.58);
+            drawKomaCard(ka, ka);
+          }
+        } else {
+          // Reveal: brief SHAFT intertitle hold (0..0.16), then crisp staggered panels slide away
+          const hold = 0.16;
+          const rt = Math.max(0, (t - hold) / (1 - hold));
+          if (rt <= 0) {
+            ctx.fillStyle = pal.fill;
+            ctx.fillRect(0, 0, w, h);
+            drawKomaCard(1, 1);
+          } else {
+            for (let i = 0; i < panels; i++) {
+              const delay = (i / panels) * 0.24;
+              const p = easeOut((rt - delay) / 0.76);
+              if (p >= 1) continue;
+              const x = Math.floor(i * pw);
+              const cw = Math.ceil(pw) + 1;
+              const ch = Math.ceil(h * (1 - p));
+              const toTop = i % 2 === 0;
+              const y = toTop ? 0 : h - ch;
+              ctx.fillStyle = pal.fill;
+              ctx.fillRect(x, y, cw, ch);
+              ctx.fillStyle = pal.edge;
+              ctx.fillRect(x, toTop ? ch - 2 : y, cw, 2);
+            }
+            if (rt < 0.35) {
+              drawKomaCard(1 - rt / 0.35, 1);
+            }
           }
         }
+
         if (t < 1) requestAnimationFrame(frame);
         else {
           if (mode === "cover") { fill(); covered = true; }
@@ -302,24 +509,25 @@ const pixels = (() => {
     }
     const off = document.createElement("canvas");
     const o = off.getContext("2d");
-    const font = `bold ${px}px Consolas, "Microsoft YaHei", monospace`;
+    const font = `700 ${px}px "Noto Serif SC", "Songti SC", Georgia, serif`;
     o.font = font;
-    const tw = Math.ceil(o.measureText(text).width) + 2, th = Math.ceil(px * 1.3);
+    const tw = Math.ceil(o.measureText(text).width) + 2, th = Math.ceil(px * 1.28);
     off.width = tw; off.height = th;
     o.font = font; o.textBaseline = "top"; o.fillStyle = "#000";
     o.fillText(text, 1, 1);
     const data = o.getImageData(0, 0, tw, th).data, pts = [];
     for (let y = 0; y < th; y++)
-      for (let x = 0; x < tw; x++) if (data[(y * tw + x) * 4 + 3] > 110) pts.push([x, y]);
+      for (let x = 0; x < tw; x++) if (data[(y * tw + x) * 4 + 3] > 125) pts.push([x, y]);
     const g = { pts, tw, th };
     glyphCache.set(key, g);
     return g;
   }
   function drawGlyphs(g, cx, cy, k, color, alpha = 1) {
     const x0 = Math.round(cx - (g.tw * k) / 2), y0 = Math.round(cy - (g.th * k) / 2);
+    const cell = Math.max(1.6, k - 1);
     ctx.globalAlpha = alpha;
     ctx.fillStyle = color;
-    for (const [x, y] of g.pts) ctx.fillRect(x0 + x * k, y0 + y * k, k - 1, k - 1);
+    for (const [x, y] of g.pts) ctx.fillRect(x0 + x * k, y0 + y * k, cell, cell);
     ctx.globalAlpha = 1;
   }
   function caption(text, y, color, alpha = 1) {
@@ -332,19 +540,97 @@ const pixels = (() => {
   }
   const ease = (x) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
 
-  // Splash: the clock ticks to midnight, the Dark Hour flashes green, then pixels gather into the logo.
+  // Splash: P3R clockwork + Monogatari framing -> Dark Hour emerald shockwave -> high-density pixel COLORAI convergence.
   function splash() {
-    const T = { tick: 1000, dark: 1080, gather: 1680, settle: 2480, end: 2950 };
-    const clockK = Math.max(4, Math.min(11, Math.floor((w * 0.4) / 50)));
-    const logoK = Math.max(4, Math.min(12, Math.floor((w * 0.5) / 50)));
-    const darkK = Math.max(3, Math.min(9, Math.floor((w * 0.3) / 44)));
-    const logo = glyphs("COLORAI");
+    const T = { tick: 1050, dark: 1120, gather: 1840, settle: 2620, end: 3180 };
+    const clockK = Math.max(4, Math.min(9, Math.floor((w * 0.36) / 50)));
+    const logo = glyphs("COLORAI", 22);
+    const darkG = glyphs("影時間", 28);
+    const logoK = Math.max(2.5, Math.min(5.2, Math.floor((w * 0.48) / Math.max(1, logo.tw))));
+    const darkK = Math.max(2.5, Math.min(5, Math.floor((w * 0.38) / Math.max(1, darkG.tw))));
     const lx = w / 2 - (logo.tw * logoK) / 2, ly = h / 2 - 20 - (logo.th * logoK) / 2;
     const parts = logo.pts.map(([x, y]) => {
-      const a = Math.random() * Math.PI * 2, r = Math.max(w, h) * (0.35 + Math.random() * 0.4);
-      return { tx: lx + x * logoK, ty: ly + y * logoK, sx: w / 2 + Math.cos(a) * r, sy: h / 2 + Math.sin(a) * r, d: Math.random() * 0.4 };
+      const a = Math.random() * Math.PI * 2, r = Math.max(w, h) * (0.36 + Math.random() * 0.42);
+      return { tx: lx + x * logoK, ty: ly + y * logoK, sx: w / 2 + Math.cos(a) * r, sy: h / 2 + Math.sin(a) * r, d: Math.random() * 0.38 };
     });
-    const stars = Array.from({ length: 70 }, () => [Math.random() * w, Math.random() * h, Math.random()]);
+    const stars = Array.from({ length: 110 }, () => [Math.random() * w, Math.random() * h, Math.random(), 0.4 + Math.random() * 1.4]);
+    const embers = Array.from({ length: 42 }, () => [Math.random() * w, h * (0.3 + Math.random() * 0.8), 1.5 + Math.random() * 2.5, 0.5 + Math.random() * 1.4]);
+    const nowDate = new Date();
+    const dateStamp = `${String(nowDate.getMonth() + 1).padStart(2, "0")}/${String(nowDate.getDate()).padStart(2, "0")}`;
+
+    function drawFrameHUD(accent, phaseLabel, subRight) {
+      const pad = Math.max(18, Math.min(36, w * 0.03)), b = 18;
+      ctx.save();
+      ctx.strokeStyle = accent;
+      ctx.globalAlpha = 0.42;
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(pad, pad + b); ctx.lineTo(pad, pad); ctx.lineTo(pad + b, pad);
+      ctx.moveTo(w - pad - b, pad); ctx.lineTo(w - pad, pad); ctx.lineTo(w - pad, pad + b);
+      ctx.moveTo(pad, h - pad - b); ctx.lineTo(pad, h - pad); ctx.lineTo(pad + b, h - pad);
+      ctx.moveTo(w - pad - b, h - pad); ctx.lineTo(w - pad, h - pad); ctx.lineTo(w - pad, h - pad - b);
+      ctx.stroke();
+      ctx.globalAlpha = 0.14;
+      ctx.beginPath();
+      ctx.moveTo(pad + b + 12, pad); ctx.lineTo(w - pad - b - 12, pad);
+      ctx.moveTo(pad + b + 12, h - pad); ctx.lineTo(w - pad - b - 12, h - pad);
+      ctx.stroke();
+      ctx.globalAlpha = 0.65;
+      ctx.fillStyle = accent;
+      ctx.font = "700 11px Consolas, monospace";
+      ctx.textAlign = "left";
+      ctx.fillText(phaseLabel, pad + 10, pad + 20);
+      ctx.textAlign = "right";
+      ctx.fillText(subRight, w - pad - 10, pad + 20);
+      ctx.globalAlpha = 0.42;
+      ctx.textAlign = "left";
+      ctx.fillText("COLORAI // PERSONAL ARCHIVE", pad + 10, h - pad - 10);
+      ctx.textAlign = "right";
+      ctx.fillText("CLICK OR KEY TO SKIP", w - pad - 10, h - pad - 10);
+      ctx.restore();
+    }
+
+    function drawClockDial(cx, cy, R, rot, secFrac, accent) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.strokeStyle = accent;
+      ctx.globalAlpha = 0.16; ctx.lineWidth = 1.1;
+      ctx.beginPath(); ctx.arc(0, 0, R, 0, Math.PI * 2); ctx.stroke();
+      ctx.globalAlpha = 0.24; ctx.setLineDash([3, 8]);
+      ctx.beginPath(); ctx.arc(0, 0, R * 0.84, rot, rot + Math.PI * 2); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.globalAlpha = 0.1;
+      ctx.beginPath(); ctx.arc(0, 0, R * 1.18, -rot * 0.6, -rot * 0.6 + Math.PI * 1.4); ctx.stroke();
+      for (let i = 0; i < 60; i++) {
+        const a = (i / 60) * Math.PI * 2 - Math.PI / 2 + rot * 0.12;
+        const maj = i % 5 === 0;
+        const inner = maj ? R * 0.9 : R * 0.95;
+        ctx.globalAlpha = maj ? 0.52 : 0.2;
+        ctx.lineWidth = maj ? 1.4 : 0.8;
+        ctx.beginPath();
+        ctx.moveTo(Math.cos(a) * inner, Math.sin(a) * inner);
+        ctx.lineTo(Math.cos(a) * R, Math.sin(a) * R);
+        ctx.stroke();
+      }
+      const ha = -Math.PI / 2 + secFrac * Math.PI * 2;
+      ctx.globalAlpha = 0.55; ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.moveTo(0, 0);
+      ctx.lineTo(Math.cos(ha) * R * 0.82, Math.sin(ha) * R * 0.82);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawVerticalKanji(chars, x, y0, color, alpha) {
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = color;
+      ctx.font = '700 16px "Noto Serif SC", "Songti SC", serif';
+      ctx.textAlign = "center";
+      chars.forEach((ch, idx) => ctx.fillText(ch, x, y0 + idx * 27));
+      ctx.restore();
+    }
+
     return new Promise((resolve) => {
       let skip = false;
       const onSkip = () => (skip = true);
@@ -359,53 +645,153 @@ const pixels = (() => {
           if (skip) { fill(); drawGlyphs(logo, w / 2, h / 2 - 20, logoK, "#eaf6ff"); }
           return resolve();
         }
+        const R = Math.min(w, h) * 0.34;
         if (t < T.dark) {
           fill();
-          for (const [x, y, z] of stars) { ctx.fillStyle = `rgba(159,233,255,${0.08 + z * 0.25})`; ctx.fillRect(x, y, 2, 2); }
-          const sec = Math.min(3, Math.floor(t / (T.tick / 3)));
+          ctx.save();
+          const dg = ctx.createLinearGradient(0, 0, w, h);
+          dg.addColorStop(0, "rgba(52,198,255,0.09)"); dg.addColorStop(0.5, "rgba(10,29,82,0)"); dg.addColorStop(1, "rgba(52,198,255,0.06)");
+          ctx.fillStyle = dg; ctx.fillRect(0, 0, w, h);
+          ctx.restore();
+          for (const [x, y, z, sz] of stars) {
+            const tw = 0.12 + 0.32 * (0.5 + 0.5 * Math.sin(t * 0.005 + z * 12));
+            ctx.fillStyle = `rgba(159,233,255,${tw})`;
+            ctx.fillRect((x + t * 0.012 * z) % w, y, sz, sz);
+          }
+          const stepMs = T.tick / 3;
+          const sec = Math.min(3, Math.floor(t / stepMs));
+          const pulse = (t % stepMs) / stepMs;
+          drawClockDial(w / 2, h / 2 - 10, R, t * 0.0005, (57 + sec + ease(pulse)) / 60, sec === 3 ? "#b8ff6a" : "#34c6ff");
+          ctx.save();
+          ctx.strokeStyle = sec === 3 ? "#b8ff6a" : "#34c6ff";
+          ctx.globalAlpha = Math.max(0, 0.38 * (1 - pulse));
+          ctx.lineWidth = 1.4;
+          ctx.beginPath(); ctx.arc(w / 2, h / 2 - 10, R * (0.65 + pulse * 0.55), 0, Math.PI * 2); ctx.stroke();
+          ctx.restore();
+          if (w > 700) {
+            drawVerticalKanji(["「", "第", "廿", "五", "時", "」"], w * 0.09, h * 0.36, "#9fe9ff", 0.35);
+            drawVerticalKanji(["影", "時", "間", "・", "前", "夜"], w * 0.91, h * 0.36, "#34c6ff", 0.35);
+          }
           const label = sec < 3 ? `23:59:5${7 + sec}` : "00:00:00";
           const g = glyphs(label);
           const jit = sec === 3 ? (Math.random() - 0.5) * 6 : 0;
           drawGlyphs(g, w / 2 + jit, h / 2 - 16, clockK, sec === 3 ? "#b8ff6a" : "#eaf6ff");
-          const bw = Math.min(380, w * 0.6), bx = (w - bw) / 2, by = h / 2 + (g.th * clockK) / 2 + 6, n = 24;
+          const bw = Math.min(360, w * 0.58), bx = (w - bw) / 2, by = h / 2 + (g.th * clockK) / 2 + 14, n = 36;
           for (let j = 0; j < n; j++) {
-            ctx.fillStyle = j / n < t / T.tick ? "#34c6ff" : "rgba(159,233,255,0.14)";
-            ctx.fillRect(bx + (j * bw) / n, by, bw / n - 3, 6);
+            ctx.fillStyle = j / n < t / T.tick ? (sec === 3 ? "#b8ff6a" : "#34c6ff") : "rgba(159,233,255,0.14)";
+            ctx.fillRect(bx + (j * bw) / n, by, bw / n - 2, 3.5);
           }
-          caption("MEMENTO MORI · NOW LOADING", by + 30, "rgba(159,233,255,0.6)");
+          caption("MEMENTO MORI · NOW LOADING", by + 28, "rgba(159,233,255,0.7)");
+          drawFrameHUD(sec === 3 ? "#b8ff6a" : "#34c6ff", "PHASE 01 // MIDNIGHT", `${dateStamp} · 23:59`);
         } else if (t < T.gather) {
           const k = (t - T.dark) / (T.gather - T.dark);
-          ctx.fillStyle = "#06180f"; ctx.fillRect(0, 0, w, h);
-          ctx.fillStyle = `rgba(184,255,106,${Math.max(0, 0.75 - k * 3)})`; ctx.fillRect(0, 0, w, h);
-          const R = Math.min(w, h) * 0.3;
-          const mg = ctx.createRadialGradient(w / 2, h / 2 - 10, R * 0.2, w / 2, h / 2 - 10, R * 1.6);
-          mg.addColorStop(0, "rgba(232,255,150,0.38)"); mg.addColorStop(1, "rgba(6,24,15,0)");
+          ctx.fillStyle = "#04140c"; ctx.fillRect(0, 0, w, h);
+          ctx.fillStyle = `rgba(184,255,106,${Math.max(0, 0.65 - k * 3.2)})`; ctx.fillRect(0, 0, w, h);
+          const mg = ctx.createRadialGradient(w / 2, h / 2 - 10, R * 0.12, w / 2, h / 2 - 10, R * 1.9);
+          mg.addColorStop(0, "rgba(232,255,150,0.36)"); mg.addColorStop(0.55, "rgba(77,255,166,0.12)"); mg.addColorStop(1, "rgba(4,20,12,0)");
           ctx.fillStyle = mg; ctx.fillRect(0, 0, w, h);
-          ctx.strokeStyle = "rgba(220,255,140,0.55)"; ctx.lineWidth = 2;
-          ctx.beginPath(); ctx.arc(w / 2, h / 2 - 10, R, 0, Math.PI * 2); ctx.stroke();
+          for (let r = 0; r < 2; r++) {
+            const rk = Math.max(0, k - r * 0.14);
+            ctx.strokeStyle = `rgba(184,255,106,${Math.max(0, 0.58 * (1 - rk))})`;
+            ctx.lineWidth = 1.6 - r * 0.5;
+            ctx.beginPath(); ctx.arc(w / 2, h / 2 - 10, R * (0.5 + ease(rk) * 1.45), 0, Math.PI * 2); ctx.stroke();
+          }
+          drawClockDial(w / 2, h / 2 - 10, R, -k * 1.4, 0, "#b8ff6a");
+          for (const [ex, ey, es, spd] of embers) {
+            const y = ey - k * 140 * spd;
+            ctx.fillStyle = `rgba(184,255,106,${0.25 + (es / 5) * 0.45})`;
+            ctx.fillRect(ex + Math.sin(k * 8 + ex) * 6, ((y % h) + h) % h, es, es);
+          }
+          ctx.fillStyle = "rgba(10,36,22,0.85)";
+          const cPos = [0.12, 0.24, 0.76, 0.88];
+          for (const cp of cPos) {
+            const cx = w * cp, ch = h * (0.14 + (cp * 7 % 1) * 0.08), cw = Math.min(48, w * 0.045);
+            ctx.beginPath();
+            ctx.moveTo(cx - cw * 0.3, h - ch); ctx.lineTo(cx + cw * 0.3, h - ch);
+            ctx.lineTo(cx + cw * 0.55, h - ch * 0.76); ctx.lineTo(cx + cw * 0.36, h);
+            ctx.lineTo(cx - cw * 0.36, h); ctx.lineTo(cx - cw * 0.55, h - ch * 0.76);
+            ctx.closePath(); ctx.fill();
+          }
           for (let y = 0; y < h; y += 4) { ctx.fillStyle = "rgba(0,0,0,0.18)"; ctx.fillRect(0, y, w, 1); }
-          const flicker = Math.random() < 0.12 ? 0.55 : 1;
-          drawGlyphs(glyphs("影時間", 14), w / 2, h / 2 - 14, darkK, "#d8ff8a", flicker * Math.min(1, k * 4));
-          caption("THE DARK HOUR · 00:00", h / 2 + (14 * 1.3 * darkK) / 2 + 22, "rgba(216,255,138,0.75)", Math.min(1, k * 3));
+          if (w > 700) {
+            drawVerticalKanji(["「", "黒", "駒", "」"], w * 0.1, h * 0.38, "#b8ff6a", 0.55 * Math.min(1, k * 3));
+            drawVerticalKanji(["影", "時", "間", "突", "入"], w * 0.9, h * 0.36, "#4dffa6", 0.55 * Math.min(1, k * 3));
+          }
+          const flicker = Math.random() < 0.1 ? 0.65 : 1;
+          const gx = Math.random() < 0.12 ? (Math.random() - 0.5) * 5 : 0;
+          drawGlyphs(darkG, w / 2 + gx, h / 2 - 14, darkK, "#d8ff8a", flicker * Math.min(1, k * 4));
+          caption("THE DARK HOUR · 00:00", h / 2 + (darkG.th * darkK) / 2 + 22, "rgba(216,255,138,0.82)", Math.min(1, k * 3));
+          drawFrameHUD("#b8ff6a", "PHASE 02 // 影時間", "25TH HOUR · ACTIVE");
         } else {
           const k = (t - T.gather) / (T.settle - T.gather);
+          const ek = ease(k);
           fill();
-          if (k < 0.25) { ctx.fillStyle = `rgba(6,24,15,${1 - k * 4})`; ctx.fillRect(0, 0, w, h); }
-          for (const [x, y, z] of stars) { ctx.fillStyle = `rgba(159,233,255,${0.08 + z * 0.25})`; ctx.fillRect(x, y, 2, 2); }
+          if (k < 0.25) { ctx.fillStyle = `rgba(4,20,12,${1 - k * 4})`; ctx.fillRect(0, 0, w, h); }
+          const cg = ctx.createRadialGradient(w / 2, h / 2 - 16, R * 0.08, w / 2, h / 2 - 16, R * 1.8);
+          cg.addColorStop(0, `rgba(52,198,255,${0.22 * ek})`); cg.addColorStop(1, "rgba(10,29,82,0)");
+          ctx.fillStyle = cg; ctx.fillRect(0, 0, w, h);
+          for (const [x, y, z, sz] of stars) {
+            ctx.fillStyle = `rgba(159,233,255,${0.12 + z * 0.3})`;
+            ctx.fillRect((x + t * 0.014 * z) % w, y, sz, sz);
+          }
+          const dR = R * (1.3 - 0.36 * ek);
+          ctx.save();
+          ctx.translate(w / 2, h / 2 - 16);
+          ctx.strokeStyle = "#34c6ff";
+          ctx.globalAlpha = 0.22 * ek;
+          ctx.lineWidth = 1;
+          ctx.beginPath(); ctx.arc(0, 0, dR * 0.85, ek * 0.8, ek * 0.8 + Math.PI * 1.15); ctx.stroke();
+          ctx.beginPath(); ctx.arc(0, 0, dR * 1.02, -ek * 0.6 + Math.PI, -ek * 0.6 + Math.PI * 1.85); ctx.stroke();
+          ctx.rotate(Math.PI / 4);
+          ctx.globalAlpha = 0.26 * ek;
+          ctx.strokeRect(-dR * 0.5, -dR * 0.5, dR, dR);
+          ctx.restore();
+          if (w > 700) {
+            drawVerticalKanji(["色", "彩", "物", "語"], w * 0.09, h * 0.38, "#34c6ff", 0.45 * ek);
+            drawVerticalKanji(["木", "紋", "刀", "・", "岉", "雨"], w * 0.91, h * 0.34, "#9fe9ff", 0.42 * ek);
+          }
+          const aiSplit = lx + logo.tw * logoK * 0.72;
+          const cell = Math.max(1.8, logoK - 1);
           for (const p of parts) {
-            const e = ease((k - p.d) / 0.6);
+            const e = ease((k - p.d) / 0.62);
             const x = p.sx + (p.tx - p.sx) * e, y = p.sy + (p.ty - p.sy) * e;
-            ctx.fillStyle = e >= 1 ? "#eaf6ff" : "#34c6ff";
+            const isAI = p.tx >= aiSplit;
+            ctx.fillStyle = e >= 1 ? (isAI ? "#34c6ff" : "#eaf6ff") : (isAI ? "#9fe9ff" : "#34c6ff");
             ctx.globalAlpha = 0.35 + e * 0.65;
-            ctx.fillRect(x, y, logoK - 1, logoK - 1);
+            ctx.fillRect(x, y, cell, cell);
           }
           ctx.globalAlpha = 1;
+          const lw = logo.tw * logoK, lh = logo.th * logoK;
+          const bOff = (1 - ek) * 26;
+          ctx.save();
+          ctx.strokeStyle = "#34c6ff";
+          ctx.globalAlpha = 0.8 * ek;
+          ctx.lineWidth = 1.6;
+          const bx1 = lx - 22 - bOff, bx2 = lx + lw + 22 + bOff, by1 = ly - 14, by2 = ly + lh + 10, bk = 18;
+          ctx.beginPath();
+          ctx.moveTo(bx1, by1 + bk); ctx.lineTo(bx1, by1); ctx.lineTo(bx1 + bk, by1);
+          ctx.moveTo(bx2 - bk, by2); ctx.lineTo(bx2, by2); ctx.lineTo(bx2, by2 - bk);
+          ctx.stroke();
+          ctx.restore();
           const k2 = (t - T.settle) / (T.end - T.settle);
           if (k2 > 0) {
-            const by = ly + logo.th * logoK + 18, bw = Math.min(380, w * 0.6) * ease(k2 * 1.6);
-            ctx.fillStyle = "#34c6ff"; ctx.fillRect(w / 2 - bw / 2, by, bw, 3);
-            caption("TAKE YOUR TIME.", by + 30, "#9fe9ff", ease(k2 * 2));
+            const ek2 = ease(k2);
+            ctx.save();
+            ctx.strokeStyle = `rgba(52,198,255,${Math.max(0, 0.55 * (1 - k2))})`;
+            ctx.lineWidth = 1.4;
+            ctx.beginPath(); ctx.arc(w / 2, h / 2 - 16, R * (0.55 + ek2 * 0.95), 0, Math.PI * 2); ctx.stroke();
+            ctx.restore();
+            const sx = lx - 40 + (lw + 80) * ease(k2 * 1.25);
+            ctx.save();
+            ctx.strokeStyle = `rgba(234,246,255,${Math.max(0, 0.65 * (1 - k2 * 1.3))})`;
+            ctx.lineWidth = 2.5;
+            ctx.beginPath(); ctx.moveTo(sx - 36, by1 - 12); ctx.lineTo(sx + 36, by2 + 12); ctx.stroke();
+            ctx.restore();
+            const by = by2 + 18, bw = Math.min(420, Math.max(lw, w * 0.45)) * ease(k2 * 1.6);
+            ctx.fillStyle = "#34c6ff"; ctx.fillRect(w / 2 - bw / 2, by, bw, 1.5);
+            caption("TAKE YOUR TIME · EVERY DAY, IN COLOR", by + 28, "#9fe9ff", ease(k2 * 2));
           }
+          drawFrameHUD("#34c6ff", "PHASE 03 // COLORAI", `${dateStamp} · READY`);
         }
         requestAnimationFrame(frame);
       }
@@ -414,7 +800,7 @@ const pixels = (() => {
   }
 
   async function boot(withSplash) {
-    pal = THEMES.p3d;
+    if (withSplash) pal = KOMA.about;
     if (reduceMotion) { ctx.clearRect(0, 0, w, h); covered = false; return; }
     let snap = null;
     if (withSplash) {
@@ -423,7 +809,7 @@ const pixels = (() => {
       snap.width = canvas.width; snap.height = canvas.height;
       snap.getContext("2d").drawImage(canvas, 0, 0);
     }
-    await run("reveal", withSplash ? 900 : 560, null, snap);
+    await run("reveal", withSplash ? 680 : 460, null, snap);
   }
 
   window.addEventListener("resize", setup);
@@ -440,104 +826,40 @@ async function start(withSplash) {
   welcome(withSplash);
 }
 
-/* ───── home: a greeting in three languages that fades out after a few seconds; once per visit, again on Replay intro ───── */
+/* ───── home: a Monogatari-style intertitle greeting that fades out gracefully; once per visit, again on Replay intro ───── */
 function welcome(force) {
   const top = $("#top");
   if (!top || (!force && sessionStorage.getItem("colorai-welcome"))) return;
   sessionStorage.setItem("colorai-welcome", "1");
-  const h = Number(new Intl.DateTimeFormat("en-GB", { hour: "numeric", hourCycle: "h23", timeZone: "Asia/Shanghai" }).format(new Date()));
-  const [zh, en, ja, big] = h < 5 ? ["夜深了，欢迎来坐坐", "Still up? Welcome.", "夜更かしですね、ようこそ", "STILL UP"]
-    : h < 11 ? ["早上好，欢迎光临", "Good morning, welcome.", "おはよう、ようこそ", "GOOD MORNING"]
-    : h < 18 ? ["下午好，欢迎光临", "Good afternoon, welcome.", "こんにちは、ようこそ", "GOOD AFTERNOON"]
-    : ["晚上好，欢迎光临", "Good evening, welcome.", "こんばんは、ようこそ", "GOOD EVENING"];
-  const now = new Date(), tz = { timeZone: "Asia/Shanghai" };
-  const date = `${new Intl.DateTimeFormat("en-US", { ...tz, month: "2-digit", day: "2-digit" }).format(now)} ${new Intl.DateTimeFormat("en-US", { ...tz, weekday: "short" }).format(now).toUpperCase()}`;
-  // ransom-note letters: each character gets its own tilted box, popping in one after another
-  const ROT = [-6, 4, -3, 7, -5, 3, -8, 5];
-  let n = 0;
-  const boxes = [...zh].map((c) => /[，,]/.test(c) ? `<i class="tw-gap"></i>` : `<span class="k${n % 3}" style="--i:${n};--r:${ROT[n++ % ROT.length]}deg">${c}</span>`).join("");
+  const now = new Date(), h = now.getHours();
+  // Aligned 1:1 with heroTime() (6-16 day, 16-19 dusk, 19-6 night) & clock() in the visitor's local time.
+  const [zh, en, ja, kanji, slot] =
+    h < 6 ? ["夜深了，来坐坐", "Still up? Welcome.", "夜更かしですね、ようこそ", "深夜", "night"]
+    : h < 11 ? ["早安，欢迎光临", "Good morning, welcome.", "おはよう、ようこそ", "早朝", "day"]
+    : h < 16 ? ["午后好，来坐坐", "Good afternoon, welcome.", "こんにちは、ようこそ", "午後", "day"]
+    : h < 19 ? ["傍晚好，歇会儿吧", "Good evening, welcome.", "夕暮れですね、ようこそ", "夕暮れ", "dusk"]
+    : ["晚上好，欢迎光临", "Good evening, welcome.", "こんばんは、ようこそ", "夜", "night"];
+  const days = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+  const date = `${String(now.getMonth() + 1).padStart(2, "0")}/${String(now.getDate()).padStart(2, "0")} · ${days[now.getDay()]}`;
+  const chars = [...zh].map((c, i) => `<span style="--i:${i}">${c}</span>`).join("");
   $(".ts-welcome")?.remove();
   const el = document.createElement("div");
   el.className = "ts-welcome";
-  el.innerHTML = `<canvas aria-hidden="true"></canvas><div class="tw-big" aria-hidden="true"><span>${big}</span></div>`
-    + `<div class="tw-text" role="status"><div class="tw-up"><i class="tw-tag">◆ WELCOME ─ ${date}</i><b class="tw-zh">${boxes}</b></div>`
-    + `<div class="tw-down"><em lang="en">${en}</em><em lang="ja">${ja}</em></div></div>`;
+  el.dataset.slot = slot;
+  el.innerHTML =
+    `<div class="tw-card" role="status">` +
+      `<span class="tw-seal" aria-hidden="true">${kanji}<i>${date}</i></span>` +
+      `<div class="tw-body">` +
+        `<b class="tw-zh"><i>「</i>${chars}<i>」</i></b>` +
+        `<p class="tw-sub"><em lang="ja">${ja}</em><span aria-hidden="true">·</span><em lang="en">${en}</em></p>` +
+      `</div>` +
+    `</div>`;
   top.append(el);
-  const W = top.clientWidth, H = Math.min(top.clientHeight, window.innerHeight);
-  const ly = H * (W < 640 ? 0.42 : 0.5);
-  el.style.setProperty("--ly", `${ly}px`);
   let done = false;
-  const end = () => { if (done) return; done = true; el.classList.add("off"); setTimeout(() => el.remove(), 1000); };
+  const end = () => { if (done) return; done = true; el.classList.add("off"); setTimeout(() => el.remove(), 560); };
   el.addEventListener("click", end, { once: true });
-  if (reduceMotion) {
-    requestAnimationFrame(() => el.classList.add("on"));
-    setTimeout(end, 2600);
-    return;
-  }
-
-  // Pixels fly in from all four edges and gather into a glowing streak that the greeting sits on; a white slash cuts it away and the pixels scatter.
-  const cv = $("canvas", el), cx = cv.getContext("2d"), dpr = Math.min(devicePixelRatio || 1, 2);
-  cv.width = W * dpr; cv.height = H * dpr; cv.style.height = `${H}px`;
-  cx.scale(dpr, dpr);
-  const half = Math.min(W * 0.36, 380);
-  const COLORS = ["#34c6ff", "#9fe9ff", "#ffffff", "#34c6ff", "#1466ff"];
-  const N = W < 640 ? 260 : 520;
-  const ps = Array.from({ length: N }, () => {
-    const side = Math.floor(Math.random() * 4), r = Math.random();
-    const [sx, sy] = side === 0 ? [r * W, -10] : side === 1 ? [W + 10, r * H] : side === 2 ? [r * W, H + 10] : [-10, r * H];
-    const tx = W / 2 + (Math.random() * 2 - 1) * half * (0.25 + 0.75 * Math.random() ** 0.5), ty = ly + (Math.random() - 0.5) * 6;
-    const a = Math.random() * Math.PI * 2, v = 120 + Math.random() * 420;
-    return { sx, sy, tx, ty, s: 1.5 + Math.random() * 2.5, c: COLORS[(Math.random() * COLORS.length) | 0], d: Math.random() * 0.35, vx: Math.cos(a) * v, vy: Math.sin(a) * v * 0.6 };
-  });
-  const IN = 0.95, HOLD = 2.9, OUT = 0.9;
-  const ease = (t) => 1 - (1 - t) ** 3;
-  let t0 = 0, shown = false;
-  function frame(now) {
-    if (!el.isConnected) return;
-    t0 ||= now;
-    const t = (now - t0) / 1000;
-    cx.clearRect(0, 0, W, H);
-    // streak: grows once most pixels have landed, flickers slightly, fades during the scatter
-    const grow = Math.min(1, Math.max(0, (t - IN * 0.7) / 0.45)), fade = t > IN + HOLD ? Math.max(0, 1 - (t - IN - HOLD) / (OUT * 0.6)) : 1;
-    if (grow > 0 && fade > 0) {
-      const g = cx.createLinearGradient(W / 2 - half, 0, W / 2 + half, 0);
-      g.addColorStop(0, "rgba(52,198,255,0)"); g.addColorStop(0.5, "rgba(159,233,255,0.95)"); g.addColorStop(1, "rgba(52,198,255,0)");
-      cx.globalAlpha = fade * (0.85 + Math.random() * 0.15);
-      cx.fillStyle = g;
-      cx.shadowColor = "#34c6ff"; cx.shadowBlur = 18;
-      cx.fillRect(W / 2 - half * ease(grow), ly - 1, half * 2 * ease(grow), 2);
-      cx.shadowBlur = 0;
-    }
-    for (const p of ps) {
-      let x, y, al = 1;
-      if (t < IN + HOLD) {
-        const k = ease(Math.min(1, Math.max(0, (t - p.d) / (IN - p.d))));
-        x = p.sx + (p.tx - p.sx) * k; y = p.sy + (p.ty - p.sy) * k;
-        if (k >= 1) { x += Math.sin(t * 7 + p.tx) * 0.6; al = 0.55 + 0.45 * Math.sin(t * 9 + p.tx * 0.1) ** 2; }
-        else al = 0.35 + 0.65 * k;
-      } else {
-        const k = (t - IN - HOLD) / OUT;
-        x = p.tx + p.vx * k; y = p.ty + p.vy * k;
-        al = Math.max(0, 1 - k);
-      }
-      cx.globalAlpha = al;
-      cx.fillStyle = p.c;
-      cx.fillRect(x, y, p.s, p.s);
-    }
-    const sl = (t - IN - HOLD) / 0.32;
-    if (sl > 0 && sl < 1) {
-      const x = -W * 0.2 + W * 1.4 * ease(sl), k = H * 0.35;
-      cx.globalAlpha = 0.9 * (1 - sl);
-      cx.fillStyle = "#fff";
-      cx.beginPath(); cx.moveTo(x + k, 0); cx.lineTo(x + k + 26, 0); cx.lineTo(x - k + 8, H); cx.lineTo(x - k - 18, H); cx.fill();
-    }
-    cx.globalAlpha = 1;
-    if (!shown && t > IN * 0.8) { shown = true; el.classList.add("on"); }
-    if (t > IN + HOLD && !done) { done = true; el.classList.add("off"); }
-    if (t < IN + HOLD + OUT) requestAnimationFrame(frame);
-    else el.remove();
-  }
-  requestAnimationFrame(frame);
+  requestAnimationFrame(() => el.classList.add("on"));
+  setTimeout(end, reduceMotion ? 2200 : 2800);
 }
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 if (!location.hash) window.scrollTo(0, 0);
@@ -558,7 +880,7 @@ document.addEventListener("click", async (e) => {
    Over http(s) the new page is fetched and swapped into this document, so the player (and its music) never unloads.
    Opened from file:// that is impossible, so it falls back to a normal page load and the player resumes from where it was. */
 const SWAP = /^https?:$/.test(location.protocol) && "DOMParser" in window;
-const KEEP = "#pixels, #player, #ask, #toast";
+const KEEP = "#pixels, #player, #lrc-float, #ask, #toast, .kbd-dlg";
 const pagePath = (u) => { const x = new URL(u, location.href); return x.pathname + x.search; };
 let shownPath = pagePath(location.href);
 const depth = () => (history.state && history.state.depth) || 0;
@@ -573,15 +895,61 @@ function needScripts(doc, base) {
     new Promise((ok) => { loadedScripts.add(src); const el = document.createElement("script"); el.src = src; el.onload = el.onerror = ok; document.head.append(el); })));
 }
 let swapping = false;
+const pageCache = new Map();
+function prefetchPage(href) {
+  if (!SWAP) return;
+  try {
+    const u = new URL(href, location.href);
+    if (u.origin !== location.origin || !/(\.html?|\/)$/i.test(u.pathname) || /^\/(admin|api)/.test(u.pathname)) return;
+    const key = u.origin + u.pathname + u.search;
+    const hit = pageCache.get(key);
+    if (hit && Date.now() - hit.t < 300e3) return;
+    pageCache.set(key, {
+      t: Date.now(),
+      p: fetch(key).then((r) => (r.ok && /html/.test(r.headers.get("content-type") || "") ? r.text() : null)).catch(() => null),
+    });
+  } catch {}
+}
+document.addEventListener("pointerenter", (e) => {
+  const a = e.target?.closest?.("a[href]");
+  if (a && a.target !== "_blank" && !a.hasAttribute("download")) prefetchPage(a.href);
+}, true);
+document.addEventListener("touchstart", (e) => {
+  const a = e.target?.closest?.("a[href]");
+  if (a && a.target !== "_blank" && !a.hasAttribute("download")) prefetchPage(a.href);
+}, { capture: true, passive: true });
+function komaKeyFor(href, fallbackTheme) {
+  try {
+    const u = new URL(href, location.href);
+    const h = u.hash.replace(/^#/, "").toLowerCase();
+    if (h && ["works", "travel", "journey", "compendium", "words", "contact", "rooms", "recent"].includes(h)) return h;
+    const p = u.pathname.toLowerCase();
+    if (p.includes("/posts")) return "posts";
+    if (p.includes("/about")) return "about";
+    if (p.includes("/gallery")) return "gallery";
+    if (p.includes("/friends")) return "friends";
+    if (p.includes("/log")) return "log";
+    if (p.includes("/guestbook")) return "guestbook";
+    if (p === "/" || p.endsWith("/index.html")) return "home";
+  } catch {}
+  return fallbackTheme || document.body.dataset.page || "home";
+}
 async function swap(href, theme, push) {
   if (swapping) return;
   swapping = true;
-  const covering = reduceMotion ? null : pixels.cover(420, theme || document.body.dataset.theme || "p3d");
+  const covering = reduceMotion ? null : pixels.cover(360, komaKeyFor(href, theme));
   let doc;
   try {
-    const res = await fetch(href);
-    if (!res.ok || !/html/.test(res.headers.get("content-type") || "")) throw new Error(res.status);
-    doc = new DOMParser().parseFromString(await res.text(), "text/html");
+    const u = new URL(href, location.href);
+    const key = u.origin + u.pathname + u.search;
+    const hit = pageCache.get(key);
+    let html = hit && Date.now() - hit.t < 300e3 ? await hit.p : null;
+    if (!html) {
+      const res = await fetch(href);
+      if (!res.ok || !/html/.test(res.headers.get("content-type") || "")) throw new Error(res.status);
+      html = await res.text();
+    }
+    doc = new DOMParser().parseFromString(html, "text/html");
   } catch {
     swapping = false;
     return (location.href = href);
@@ -677,37 +1045,224 @@ const player = (function player() {
   audio.preload = "none";
   audio.volume = 0.7;
   const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
-  let game = "P3R", cur = null, fails = 0, resumeAt = 0;
+  let game = "P3R", lastPersona = "P3R", cur = null, fails = 0, resumeAt = 0;
   audio.addEventListener("loadedmetadata", () => { if (resumeAt) audio.currentTime = resumeAt; resumeAt = 0; });
 
+  const tabs = $(".pl-tabs", root);
+  const cats = document.createElement("div");
+  cats.className = "pl-cats";
+  cats.setAttribute("role", "tablist");
+  cats.setAttribute("aria-label", "歌单分类");
+  cats.innerHTML = TRACK_GROUPS.map((grp) => `<button type="button" data-cat="${grp.id}">${grp.label}</button>`).join("");
+  if (tabs) {
+    tabs.before(cats);
+    tabs.innerHTML = TRACK_GROUPS[0].subs.map((g) => `<button type="button" data-game="${g}">${g}</button>`).join("");
+  }
+  const searchWrap = document.createElement("div");
+  searchWrap.className = "pl-find";
+  const countAll = () => Object.values(TRACKS).reduce((a, b) => a + b.length, 0);
+  searchWrap.innerHTML = `<input type="search" placeholder="搜歌名或歌手（全部 ${countAll()} 首）…" aria-label="搜索歌曲" autocomplete="off">`;
+  const searchIn = $("input", searchWrap);
+  list.before(searchWrap);
+
+  // Album label, NetEase external jump link, and synced LRC lyric bar inside .pl-now
+  const nowBox = $(".pl-now", root);
+  const extLink = document.createElement("a");
+  extLink.className = "pl-ext";
+  extLink.target = "_blank";
+  extLink.rel = "noopener noreferrer";
+  extLink.textContent = "↗ 网易云";
+  extLink.hidden = true;
+  $("#pl-game", nowBox)?.after(extLink);
+
+  const albumEl = document.createElement("span");
+  albumEl.className = "pl-album";
+  albumEl.hidden = true;
+  $("#pl-artist", nowBox)?.after(albumEl);
+
+  const lrcBox = document.createElement("div");
+  lrcBox.className = "pl-lrc";
+  lrcBox.hidden = true;
+  lrcBox.innerHTML = `<p class="pl-lrc-a"></p><p class="pl-lrc-b"></p>`;
+  albumEl.after(lrcBox);
+  const lrcA = $(".pl-lrc-a", lrcBox), lrcB = $(".pl-lrc-b", lrcBox);
+  const lyricCache = new Map();
+  let curLrc = [], curTlrc = [], showLrc = localStorage.getItem("colorai-lrc") !== "0";
+
+  function parseLrc(raw) {
+    if (!raw) return [];
+    const out = [];
+    for (const line of String(raw).split(/\r?\n/)) {
+      const text = line.replace(/\[\d{1,2}:\d{2}(?:\.\d{1,3})?\]/g, "").trim();
+      if (!text) continue;
+      for (const m of line.matchAll(/\[(\d{1,2}):(\d{2})(?:\.(\d{1,3}))?\]/g)) {
+        const sec = +m[1] * 60 + +m[2] + (+(m[3] || 0)) / (m[3]?.length === 3 ? 1000 : 100);
+        out.push([sec, text]);
+      }
+    }
+    return out.sort((a, b) => a[0] - b[0]);
+  }
+  function findLine(arr, t) {
+    let idx = -1;
+    for (let k = 0; k < arr.length; k++) if (arr[k][0] <= t + 0.15) idx = k; else break;
+    return idx;
+  }
+  function syncLyric(t = audio.currentTime) {
+    let floatBox = $("#lrc-float");
+    if (!floatBox) {
+      floatBox = document.createElement("div");
+      floatBox.id = "lrc-float";
+      floatBox.className = "lrc-float";
+      floatBox.hidden = true;
+      floatBox.setAttribute("aria-live", "polite");
+      floatBox.innerHTML = `<p class="lf-a"></p><p class="lf-b"></p>`;
+      document.body.appendChild(floatBox);
+    }
+    if (!showLrc || !curLrc.length) {
+      lrcBox.hidden = true;
+      floatBox.hidden = true;
+      return;
+    }
+    const i = findLine(curLrc, t);
+    const curLine = i >= 0 ? curLrc[i][1] : curLrc[0][1];
+    let sub = "";
+    if (curTlrc.length && i >= 0) {
+      const ti = findLine(curTlrc, curLrc[i][0] + 0.25);
+      if (ti >= 0 && Math.abs(curTlrc[ti][0] - curLrc[i][0]) < 1.5) sub = curTlrc[ti][1];
+    }
+    if (!sub && i + 1 < curLrc.length) sub = curLrc[i + 1][1];
+    lrcBox.hidden = false;
+    lrcA.textContent = curLine;
+    lrcB.textContent = sub;
+    const showFloat = panel.hidden && !audio.paused && !!curLine;
+    floatBox.hidden = !showFloat;
+    if (showFloat) {
+      floatBox.dataset.game = root.dataset.playing || game;
+      $(".lf-a", floatBox).textContent = curLine;
+      const bEl = $(".lf-b", floatBox);
+      bEl.textContent = sub;
+      bEl.hidden = !sub;
+    }
+  }
+  async function loadMeta(id, fallbackAlbum = "") {
+    albumEl.textContent = fallbackAlbum ? `《${fallbackAlbum}》` : "";
+    albumEl.hidden = !fallbackAlbum;
+    curLrc = []; curTlrc = [];
+    lrcBox.hidden = true;
+    const disc = $(".pl-disc", root);
+    if (disc) disc.style.backgroundImage = "";
+    if (location.protocol === "file:") return;
+    try {
+      let d = lyricCache.get(id);
+      if (!d) {
+        const r = await fetch(`/api/lyric?id=${id}`);
+        if (!r.ok) return;
+        d = await r.json();
+        lyricCache.set(id, d);
+      }
+      if (!cur || TRACKS[cur.game]?.[cur.n]?.[0] !== id) return;
+      const alb = d.album || fallbackAlbum;
+      albumEl.textContent = alb ? `《${alb}》` : "";
+      albumEl.hidden = !alb;
+      if (d.pic && disc) disc.style.backgroundImage = `url("${d.pic}")`;
+      curLrc = parseLrc(d.lrc);
+      curTlrc = parseLrc(d.tlrc);
+      syncLyric();
+    } catch {}
+  }
+
+  // Load the full Apple Music library catalog (assets/tracks.json) and merge without duplicating IDs or base titles.
+  if (location.protocol !== "file:") {
+    const normT = (s) => String(s || "").toLowerCase().replace(/\s*[\(\[（【][^)\]}）】]*[\)\]）】]/g, "").replace(/[\s\-_~〜・.,!?'’"「」『』]/g, "");
+    fetch(`${ROOT}assets/tracks.json`).then((r) => (r.ok ? r.json() : null)).then((extra) => {
+      if (!extra || typeof extra !== "object") return;
+      for (const [g, arr] of Object.entries(extra)) {
+        if (!Array.isArray(arr)) continue;
+        if (!TRACKS[g]) TRACKS[g] = [];
+        const haveId = new Set(TRACKS[g].map((t) => t[0]));
+        const haveTitle = new Set(TRACKS[g].map((t) => normT(t[1])));
+        for (const t of arr) {
+          if (!Array.isArray(t) || !t[0] || haveId.has(t[0])) continue;
+          const nt = normT(t[1]);
+          if (nt && haveTitle.has(nt)) continue;
+          haveId.add(t[0]);
+          if (nt) haveTitle.add(nt);
+          TRACKS[g].push(t);
+        }
+      }
+      searchIn.placeholder = `搜歌名或歌手（全部 ${countAll()} 首）…`;
+      renderList();
+    }).catch(() => {});
+  }
+
   function renderList() {
-    list.innerHTML = TRACKS[game].map(([id, title, artist, sec], n) =>
+    const q = (searchIn.value || "").trim().toLowerCase();
+    if (q) {
+      const hits = [];
+      for (const [g, arr] of Object.entries(TRACKS)) {
+        arr.forEach(([id, title, artist, sec], n) => {
+          if (`${title} ${artist} ${g}`.toLowerCase().includes(q)) hits.push({ g, n, title, artist, sec });
+        });
+      }
+      list.innerHTML = hits.length
+        ? hits.slice(0, 120).map(({ g, n, title, artist, sec }) =>
+            `<li><button type="button" data-g="${escHTML(g)}" data-n="${n}" class="${cur && cur.game === g && cur.n === n ? "on" : ""}">` +
+            `<i>${escHTML(g === "FUTURE FUNK" ? "FNK" : g === "CITY POP" ? "CP" : g)}</i><b>${escHTML(title)}</b><span>${escHTML(artist)}</span><em>${fmt(sec)}</em></button></li>`
+          ).join("")
+        : `<li class="pl-none">没有找到匹配的歌曲</li>`;
+      return;
+    }
+    const arr = TRACKS[game] || [];
+    list.innerHTML = arr.map(([id, title, artist, sec], n) =>
       `<li><button type="button" data-n="${n}" class="${cur && cur.game === game && cur.n === n ? "on" : ""}">` +
-      `<i>${String(n + 1).padStart(2, "0")}</i><b>${title}</b><span>${artist}</span><em>${fmt(sec)}</em></button></li>`
+      `<i>${String(n + 1).padStart(2, "0")}</i><b>${escHTML(title)}</b><span>${escHTML(artist)}</span><em>${fmt(sec)}</em></button></li>`
     ).join("");
   }
+  searchIn.addEventListener("input", renderList);
+  searchIn.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { e.stopPropagation(); searchIn.value = ""; renderList(); searchIn.blur(); }
+  });
   function setGame(g) {
+    if (!TRACKS[g]) g = "P3R";
     game = g;
     root.dataset.game = g;
-    $$(".pl-tabs button").forEach((b) => b.classList.toggle("on", b.dataset.game === g));
+    const grp = TRACK_GROUPS.find((x) => x.id === g || x.subs?.includes(g)) || TRACK_GROUPS[0];
+    if (grp.subs) lastPersona = g;
+    $$("button", cats).forEach((b) => b.classList.toggle("on", b.dataset.cat === grp.id));
+    if (tabs) {
+      tabs.hidden = !grp.subs;
+      $$("button", tabs).forEach((b) => b.classList.toggle("on", b.dataset.game === g));
+    }
     renderList();
   }
   function load(g, n, play = true) {
     const arr = TRACKS[g];
     n = (n + arr.length) % arr.length;
-    const [id, title, artist, sec] = arr[n];
+    const [id, title, artist, sec, album = ""] = arr[n];
     cur = { game: g, n };
     resumeAt = 0;
     audio.src = `https://music.163.com/song/media/outer/url?id=${id}.mp3`;
     $("#pl-title").textContent = title;
     $("#pl-artist").textContent = artist;
     $("#pl-game").textContent = g;
+    extLink.href = `https://music.163.com/#/song?id=${id}`;
+    extLink.hidden = false;
     $("#pl-mini-game").textContent = `NOW PLAYING · ${g}`;
     $("#pl-mini-title").textContent = title;
     $("#pl-dur").textContent = fmt(sec);
     $("#pl-fill").style.width = "0%";
+    mini.style.setProperty("--p", "0");
     root.dataset.playing = g;
     if (g === game) renderList();
+    loadMeta(id, album);
+    if ("mediaSession" in navigator) {
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title, artist, album: `Colorai · ${g}`,
+          artwork: [{ src: `${ROOT}assets/avatar.png`, sizes: "512x512", type: "image/png" }],
+        });
+      } catch {}
+    }
     if (play) audio.play().catch(() => {});
     syncNow();
   }
@@ -731,6 +1286,7 @@ const player = (function player() {
     mini.setAttribute("aria-expanded", String(v));
     root.classList.toggle("open", v);
     fit();
+    syncLyric();
   }
   // The panel opens towards whichever side of the button has room: up or down, and left- or right-aligned.
   function fit() {
@@ -794,34 +1350,138 @@ const player = (function player() {
 
   mini.addEventListener("click", () => { if (moved) { moved = false; return; } open(); });
   $("#pl-x").addEventListener("click", () => open(false));
-  $$(".pl-tabs button").forEach((b) => b.addEventListener("click", () => setGame(b.dataset.game)));
-  list.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) load(game, +b.dataset.n); });
+  $$("button", cats).forEach((b) => b.addEventListener("click", () => {
+    const grp = TRACK_GROUPS.find((x) => x.id === b.dataset.cat);
+    setGame(grp?.subs ? lastPersona : b.dataset.cat);
+  }));
+  if (tabs) $$("button", tabs).forEach((b) => b.addEventListener("click", () => setGame(b.dataset.game)));
+  list.addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    const g = b.dataset.g || game;
+    if (b.dataset.g) setGame(g);
+    load(g, +b.dataset.n);
+  });
   $("#pl-play").addEventListener("click", toggle);
-  $("#pl-prev").addEventListener("click", () => cur ? load(cur.game, cur.n - 1) : load(game, 0));
-  $("#pl-next").addEventListener("click", () => cur ? load(cur.game, cur.n + 1) : load(game, 0));
-  $("#pl-vol").addEventListener("input", (e) => (audio.volume = +e.target.value));
+  const VOL_KEY = "colorai-vol", SHUF_KEY = "colorai-shuf";
+  let shuffle = localStorage.getItem(SHUF_KEY) === "1";
+  const nextIdx = (dir = 1) => {
+    if (!cur) return 0;
+    const len = TRACKS[cur.game].length;
+    if (shuffle && len > 1) {
+      let r = cur.n;
+      while (r === cur.n) r = Math.floor(Math.random() * len);
+      return r;
+    }
+    return cur.n + dir;
+  };
+  const modeBtn = document.createElement("button");
+  modeBtn.type = "button";
+  modeBtn.className = "pl-mode";
+  const syncMode = () => {
+    modeBtn.textContent = shuffle ? "⇄" : "↻";
+    modeBtn.classList.toggle("on", shuffle);
+    modeBtn.title = modeBtn.ariaLabel = shuffle ? "随机播放（点击切换顺序）" : "顺序循环（点击切换随机）";
+  };
+  syncMode();
+  const lrcBtn = document.createElement("button");
+  lrcBtn.type = "button";
+  lrcBtn.className = "pl-mode pl-lrc-btn";
+  lrcBtn.textContent = "词";
+  const syncLrcBtn = () => {
+    lrcBtn.classList.toggle("on", showLrc);
+    lrcBtn.title = lrcBtn.ariaLabel = showLrc ? "隐藏歌词" : "显示歌词";
+    syncLyric();
+  };
+  syncLrcBtn();
+  $("#pl-vol")?.before(modeBtn, lrcBtn);
+  lrcBtn.addEventListener("click", () => {
+    showLrc = !showLrc;
+    localStorage.setItem("colorai-lrc", showLrc ? "1" : "0");
+    syncLrcBtn();
+  });
+  modeBtn.addEventListener("click", () => {
+    shuffle = !shuffle;
+    localStorage.setItem(SHUF_KEY, shuffle ? "1" : "0");
+    syncMode();
+    toast(shuffle ? "已切换为随机播放" : "已切换为顺序循环");
+  });
+  const savedVol = parseFloat(localStorage.getItem(VOL_KEY));
+  if (!Number.isNaN(savedVol) && savedVol >= 0 && savedVol <= 1) {
+    audio.volume = savedVol;
+    if ($("#pl-vol")) $("#pl-vol").value = String(savedVol);
+  }
+  $("#pl-prev").addEventListener("click", () => cur ? load(cur.game, nextIdx(-1)) : load(game, 0));
+  $("#pl-next").addEventListener("click", () => cur ? load(cur.game, nextIdx(1)) : load(game, 0));
+  $("#pl-vol").addEventListener("input", (e) => {
+    audio.volume = +e.target.value;
+    localStorage.setItem(VOL_KEY, String(audio.volume));
+  });
+  if ("mediaSession" in navigator) {
+    try {
+      navigator.mediaSession.setActionHandler("play", () => audio.play().catch(() => {}));
+      navigator.mediaSession.setActionHandler("pause", () => audio.pause());
+      navigator.mediaSession.setActionHandler("previoustrack", () => cur ? load(cur.game, nextIdx(-1)) : load(game, 0));
+      navigator.mediaSession.setActionHandler("nexttrack", () => cur ? load(cur.game, nextIdx(1)) : load(game, 0));
+    } catch {}
+  }
   $("#pl-bar").addEventListener("click", (e) => {
     if (!audio.duration) return;
     const r = e.currentTarget.getBoundingClientRect();
     audio.currentTime = ((e.clientX - r.left) / r.width) * audio.duration;
   });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) open(false); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !panel.hidden) return open(false);
+    if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest("input, textarea, select, [contenteditable]")) return;
+    if (e.key === "m" || e.key === "M") { e.preventDefault(); toggle(); }
+    if (e.key === "p" || e.key === "P") { e.preventDefault(); open(); }
+    if (e.key === "?" || (e.key === "/" && e.shiftKey)) { e.preventDefault(); toggleShortcuts(); }
+  });
+  let helpDlg = null;
+  function toggleShortcuts() {
+    if (helpDlg?.open) return helpDlg.close();
+    if (!helpDlg) {
+      helpDlg = document.createElement("dialog");
+      helpDlg.className = "kbd-dlg";
+      helpDlg.setAttribute("aria-label", "快捷键一览");
+      helpDlg.innerHTML =
+        `<div class="kbd-head"><b>SHORTCUTS <i>快捷键</i></b><button type="button" aria-label="关闭">✕</button></div>` +
+        `<dl class="kbd-list">` +
+        `<div><dt><kbd>左键</kbd> / <kbd>↓</kbd> / <kbd>Space</kbd></dt><dd>下一页（首页与档案按区块翻）</dd></div>` +
+        `<div><dt><kbd>右键</kbd> / <kbd>↑</kbd></dt><dd>返回上一屏或上一页</dd></div>` +
+        `<div><dt><kbd>Shift</kbd> + <kbd>右键</kbd></dt><dd>打开浏览器原右键菜单</dd></div>` +
+        `<div><dt><kbd>M</kbd> / <kbd>P</kbd></dt><dd>播放暂停音乐 / 展开收起点歌窗</dd></div>` +
+        `<div><dt><kbd>T</kbd></dt><dd>全域开启四维超立方体切面空间</dd></div>` +
+        `<div><dt><kbd>右下角页码</kbd></dt><dd>点击展开当前页章节目录，一键直达</dd></div>` +
+        `<div><dt><kbd>/</kbd></dt><dd>在随记页聚焦搜索框</dd></div>` +
+        `<div><dt><kbd>←</kbd> / <kbd>→</kbd></dt><dd>灯箱切照片 / 作品弹窗翻页</dd></div>` +
+        `<div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>打开或关闭此帮助</dd></div>` +
+        `</dl>`;
+      document.body.append(helpDlg);
+      $("button", helpDlg).addEventListener("click", () => helpDlg.close());
+      helpDlg.addEventListener("click", (e) => { if (e.target === helpDlg) helpDlg.close(); });
+    }
+    helpDlg.showModal();
+  }
   document.addEventListener("pointerdown", (e) => {
     if (panel.hidden || root.contains(e.target) || e.target.closest("[data-open-player], [data-play]")) return;
     open(false);
     eatBlankClick(e);
   }, true);
 
-  audio.addEventListener("play", () => { root.classList.add("playing"); $("#pl-play").textContent = "❚❚"; $("#pl-play").setAttribute("aria-label", "暂停"); syncNow(); });
-  audio.addEventListener("pause", () => { root.classList.remove("playing"); $("#pl-play").textContent = "▶"; $("#pl-play").setAttribute("aria-label", "播放"); syncNow(); });
+  audio.addEventListener("play", () => { root.classList.add("playing"); $("#pl-play").textContent = "❚❚"; $("#pl-play").setAttribute("aria-label", "暂停"); syncNow(); syncLyric(); });
+  audio.addEventListener("pause", () => { root.classList.remove("playing"); $("#pl-play").textContent = "▶"; $("#pl-play").setAttribute("aria-label", "播放"); syncNow(); syncLyric(); });
   audio.addEventListener("playing", () => (fails = 0));
   audio.addEventListener("timeupdate", () => {
     if (!audio.duration) return;
+    const pct = audio.currentTime / audio.duration;
     $("#pl-cur").textContent = fmt(audio.currentTime);
     $("#pl-dur").textContent = fmt(audio.duration);
-    $("#pl-fill").style.width = `${(audio.currentTime / audio.duration) * 100}%`;
+    $("#pl-fill").style.width = `${pct * 100}%`;
+    mini.style.setProperty("--p", pct.toFixed(4));
+    syncLyric(audio.currentTime);
   });
-  audio.addEventListener("ended", () => load(cur.game, cur.n + 1));
+  audio.addEventListener("ended", () => load(cur.game, nextIdx(1)));
   audio.addEventListener("error", () => {
     if (!cur || !audio.src) return;
     toast("这首暂时无法播放，换下一首");
@@ -838,6 +1498,10 @@ const player = (function player() {
     syncNow();
   }
 
+  window.addEventListener("colorai:play", (e) => {
+    const { game: g, n = 0 } = e.detail || {};
+    if (g && TRACKS[g]) { setGame(g); load(g, n, true); }
+  });
   // Full page loads (file://, reload, a new tab) pick the song up where it left off.
   const STATE = "colorai-player";
   function save() {
@@ -846,6 +1510,7 @@ const player = (function player() {
   }
   window.addEventListener("pagehide", save);
   setGame("P3R");
+  if ($("#pl-mini-title")?.textContent?.trim() === "点歌 · P-Series") $("#pl-mini-title").textContent = "点歌 · 唱片机";
   try {
     const s = JSON.parse(sessionStorage.getItem(STATE));
     if (s && TRACKS[s.game]) {
@@ -1004,7 +1669,9 @@ const askUI = (function ask() {
   $(".ask-clear", root).addEventListener("click", () => { if (busy) return; msgs = []; save(); render(); });
   input.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); form.requestSubmit(); } });
   input.addEventListener("input", () => { input.style.height = ""; input.style.height = `${Math.min(input.scrollHeight, 120)}px`; });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) open(false); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !panel.hidden) return open(false);
+  });
   document.addEventListener("pointerdown", (e) => { if (!panel.hidden && !root.contains(e.target)) { open(false); eatBlankClick(e); } }, true);
   attach({
     log, chips, form, input, send: $("button", form),
@@ -1024,7 +1691,6 @@ const DEFAULTS = JSON.parse(JSON.stringify(EDITABLE));
 const CONTENT_CACHE = "colorai-content";
 let CONTENT = {};
 const ORIGINAL = new WeakMap();
-const escHTML = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 function setText(el, s) {
   el.replaceChildren(...String(s).split("\n").flatMap((line, i) => (i ? [document.createElement("br"), line] : [line])));
 }
@@ -1056,7 +1722,7 @@ function storeContent(c) {
   try { sessionStorage.setItem(CONTENT_CACHE, JSON.stringify({ t: Date.now(), c })); } catch {}
 }
 async function loadContent() {
-  if (!SWAP) return false;
+  if (!SWAP || /^(localhost|127\.|\[::1\])/.test(location.hostname)) return false;
   try {
     const res = await fetch("/api/content");
     if (!res.ok || !/json/.test(res.headers.get("content-type") || "")) return false;
@@ -1091,16 +1757,25 @@ function initPage() {
   /* ───── page-by-page navigation: click blank space, keys, or the pager ───── */
   (function pager() {
     const secs = $$("[data-hud]");
-    const SKIP = "a, button, input, select, textarea, label, canvas, dialog, .player, .ask, .dialog, .danmaku, .gb-box, .polaroid, .wall.stacked, .wk, .trips li, .phone, .cc-card, .status-card, .arcana, .globe-wrap, .timeline li, .gtl, .post-row, .fr-card, .prose, .branch";
+    const SKIP = "a, button, input, select, textarea, label, canvas, dialog, [role=button], .player, .ask, .dialog, .danmaku, .words-spread, .gb-box, .polaroid, .wall.stacked, .wk, .trips li, .phone, .cc-card, .status-card, .arcana, .omikuji, .globe-wrap, .timeline li, .gtl, .post-row, .fr-card, .prose, .branch, .key, .spec, .sec-tag, .topics li, .now-q, .motif, .ct-cat, .fortune-card, .fortune-stage, .hud, .float-plaque, .log-node, .log-tree, .about-toc";
     const KEEP_MENU = "a, img, input, textarea, select, [contenteditable], pre, code, .player, .ask";
     const paged = secs.length > 1;
     let busy = false;
 
-    // Right click goes back: previous section, then the previous page. Shift + right click keeps the browser menu.
+    // Right click goes back: close open overlays first, then previous section, then the previous page. Shift + right click keeps the browser menu.
     on(document, "contextmenu", (e) => {
       if (e.shiftKey || document.body.classList.contains("booting")) return;
       const open = document.querySelector("dialog[open]");
       if (open) { e.preventDefault(); return open.close(); }
+      const hudEl = $("#hud.open");
+      if (hudEl) {
+        e.preventDefault();
+        hudEl.classList.remove("open");
+        hudEl.setAttribute("aria-expanded", "false");
+        const hm = $("#hud-menu", hudEl);
+        if (hm) hm.hidden = true;
+        return;
+      }
       if (e.target.closest(KEEP_MENU) || String(window.getSelection())) return;
       e.preventDefault();
       if (paged && (current() > 0 || secs[0].getBoundingClientRect().top < -40)) prev();
@@ -1122,10 +1797,10 @@ function initPage() {
       const target = secs[i];
       if (reduceMotion) target.scrollIntoView();
       else {
-        await pixels.cover(380, target.dataset.theme);
+        await pixels.cover(320, target.id || target.dataset.theme);
         target.scrollIntoView({ behavior: "instant", block: "start" });
-        await sleep(50);
-        await pixels.reveal(480);
+        await sleep(60);
+        await pixels.reveal(400);
       }
       busy = false;
     }
@@ -1242,7 +1917,7 @@ function initPage() {
     $$(".bar-nav a").forEach((a) => a.classList.toggle("active", a.dataset.page === page));
     const links = new Map($$(".sub-nav a").map((a) => [a.getAttribute("href").slice(1), a]));
     const hud = $(".hud"), idx = $("#hud-idx"), name = $("#hud-name"), prog = $("#hud-prog"), game = $("#hud-game");
-    const zones = $$("[data-theme]:not(#bar):not(.hud):not(dialog):not(.player)").filter((n) => !n.parentElement.closest("[data-theme]:not(body)"));
+    const zones = $$("[data-theme]:not(body):not(#bar):not(.hud):not(dialog):not(.player)").filter((n) => !n.parentElement.closest("[data-theme]:not(body)"));
     let ticking = false;
 
     function update() {
@@ -1250,7 +1925,7 @@ function initPage() {
       const y = window.scrollY, vh = window.innerHeight;
       bar.classList.toggle("solid", y > 40);
       const under = zones.find((x) => { const r = x.getBoundingClientRect(); return r.top <= 30 && r.bottom > 30; });
-      if (under) bar.dataset.theme = under.dataset.theme;
+      if (under) { bar.dataset.theme = under.dataset.theme; bar.dataset.sec = under.id || ""; }
       if (!hud || secs.length < 2) return;
       let cur = 0;
       secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= vh * 0.4) cur = i; });
@@ -1258,11 +1933,19 @@ function initPage() {
       idx.textContent = String(cur).padStart(2, "0");
       name.textContent = s.dataset.hud;
       links.forEach((a, id) => a.classList.toggle("active", id === s.id));
+      $$(".hud-item", hud).forEach((b, i) => b.classList.toggle("on", i === cur));
       const low = zones.find((x) => { const r = x.getBoundingClientRect(); return r.top <= vh - 40 && r.bottom > vh - 40; });
-      if (low) hud.dataset.theme = low.dataset.theme;
+      if (low) { hud.dataset.theme = low.dataset.theme; hud.dataset.sec = low.id || ""; }
       game.textContent = s.dataset.game;
       const max = document.documentElement.scrollHeight - vh;
-      hud.classList.toggle("gone", y > max - 80);
+      const isGone = y > max - 80;
+      hud.classList.toggle("gone", isGone);
+      if (isGone && hud.classList.contains("open")) {
+        hud.classList.remove("open");
+        hud.setAttribute("aria-expanded", "false");
+        const hm = $("#hud-menu", hud);
+        if (hm) hm.hidden = true;
+      }
       prog.style.width = `${max > 0 ? (y / max) * 100 : 0}%`;
     }
     on(window, "scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
@@ -1295,6 +1978,62 @@ function initPage() {
       `<li class="${lv === 5 ? "max" : ""}"><span>${escHTML(zh)}</span><span class="pips">${[1, 2, 3, 4, 5].map((k) => `<i class="${k <= lv ? "on" : ""}"></i>`).join("")}</span><b>${escHTML(rank)}</b></li>`
     ).join("");
   })();
+  /* ───── journey: stand at the current year (auto-updated) and look back along the timeline ───── */
+  (function journeyLookback() {
+    const stage = $("[data-lookback]");
+    if (!stage) return;
+    const stops = $$(".timeline > li", stage);
+    const beam = $(".tl-beam", stage), gaze = $(".tl-gaze", stage);
+    const walker = $(".tl-walker", stage), past = $(".tl-past", stage), fut = $(".tl-future", stage);
+    const curY = new Date().getFullYear();
+    // Auto-place NOW on the matching year (or latest year if curY has passed it) & update relative labels
+    let nowIdx = stops.findIndex((li) => +li.dataset.year === curY);
+    if (nowIdx < 0) nowIdx = curY > +stops[stops.length - 1].dataset.year ? stops.length - 1 : Math.max(0, stops.findIndex((li) => li.classList.contains("now-stop")));
+    stops.forEach((li, k) => {
+      const y = +li.dataset.year;
+      const diff = y - curY;
+      li.classList.toggle("now-stop", k === nowIdx);
+      li.classList.toggle("next", diff > 0);
+      const rel = $(".tl-rel", li);
+      if (rel && y) rel.textContent = diff < 0 ? `${-diff} 年前` : diff === 0 ? "此刻 · NOW" : diff === 1 ? "明年 · NEXT" : `${diff} 年后`;
+    });
+    const pct = (idx) => ((idx + 0.5) / stops.length) * 100;
+    const nowX = pct(nowIdx), firstX = pct(0), lastX = pct(stops.length - 1);
+    if (walker) walker.style.left = `${nowX}%`;
+    if (past) { past.style.left = `${firstX}%`; past.style.width = `${Math.max(0, nowX - firstX)}%`; }
+    if (fut) { fut.style.left = `${nowX}%`; fut.style.width = `${Math.max(0, lastX - nowX)}%`; fut.hidden = nowIdx >= stops.length - 1; }
+    let active = -1;
+    function focus(idx) {
+      active = idx;
+      const has = idx >= 0 && idx < stops.length;
+      stage.classList.toggle("focused", has && idx !== nowIdx);
+      stops.forEach((li, k) => li.classList.toggle("on", k === idx));
+      if (!has || idx === nowIdx) {
+        stage.classList.remove("look-future");
+        if (beam) { beam.style.left = `${nowX}%`; beam.style.width = "0%"; }
+        if (gaze) gaze.textContent = "← 回望过去";
+        return;
+      }
+      const x = pct(idx);
+      const future = idx > nowIdx;
+      stage.classList.toggle("look-future", future);
+      if (beam) {
+        beam.style.left = `${Math.min(x, nowX)}%`;
+        beam.style.width = `${Math.abs(x - nowX)}%`;
+      }
+      if (gaze) {
+        const y = stops[idx].dataset.year || "";
+        gaze.textContent = future ? `望向 ${y} →` : `← 回望 ${y}`;
+      }
+    }
+    stops.forEach((li, idx) => {
+      on(li, "pointerenter", () => focus(idx));
+      on(li, "click", (e) => { e.stopPropagation(); focus(active === idx ? nowIdx : idx); });
+      on(li, "focus", () => focus(idx));
+    });
+    on(stage, "pointerleave", () => focus(nowIdx));
+    focus(nowIdx);
+  })();
   /* ───── works: filter & modal ───── */
   (function works() {
     const tabs = $$(".tab");
@@ -1313,8 +2052,11 @@ function initPage() {
       $("#modal-no").textContent = $(".w-no", card).textContent;
       $("#modal-cat").textContent = $(".w-cat", card).textContent;
       $("#modal-title").textContent = $(".w-body h3", card).firstChild.textContent.trim();
-      $("#modal-body").replaceChildren($(".w-detail", card).content.cloneNode(true));
-      modal.showModal();
+      const body = $("#modal-body");
+      body.replaceChildren($(".w-detail", card).content.cloneNode(true));
+      if (!modal.open) modal.showModal();
+      modal.scrollTop = 0;
+      body.scrollTop = 0;
     }
     const list = $("#wk-list"), stage = $("#wk-stage");
     let cur = 0;
@@ -1347,155 +2089,148 @@ function initPage() {
     select(0);
     $("#modal-x").addEventListener("click", () => modal.close());
     modal.addEventListener("click", (e) => { if (e.target === modal) modal.close(); });
+    modal.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") { e.preventDefault(); select(cur - 1); open(items[cur]); }
+      if (e.key === "ArrowRight") { e.preventDefault(); select(cur + 1); open(items[cur]); }
+    });
   })();
-  /* ───── words: QUOTES drift by as danmaku; clicking one pins it in the P4 caption bar below ───── */
+  /* ───── words: Monogatari / SHAFT anime cinematography reel (黒駒 / 赤駒 / 白駒 + 4 camera compositions) ───── */
   (function danmaku() {
-    const stage = $("#dm-stage");
-    if (!stage || !QUOTES.length) return;
+    const root = $("#danmaku");
+    const frame = $("#wd-frame");
+    if (!root || !frame || !QUOTES.length) return;
     const text = $("#dm-text"), src = $("#dm-src"), count = $("#dm-count"), cap = $("#dm-cap");
+    const copyBtn = $("#dm-copy"), playBtn = $("#dm-play");
+    const cutEl = $("#wd-cut"), komaTag = $("#wd-koma-tag");
+    const flashEl = $("#mf-flash"), flashKoma = $("#mf-flash-koma"), flashCut = $("#mf-flash-cut");
+    const bgKanji = $("#mf-bg-kanji"), pillarNo = $("#mf-pillar-no"), reelBar = $("#mf-reel-bar");
+    const KOMA_CYCLE = [
+      ["kuro", "黒駒"],
+      ["aka", "赤駒"],
+      ["shiro", "白駒"],
+    ];
+    const COMPS = ["vert", "split", "zoom", "sub"];
+    const JP_NUMS = ["零壱", "零弐", "零参", "零肆", "零伍", "零陸", "零柒", "零捌", "零玖", "拾", "拾壱", "拾弐", "拾参", "拾肆", "拾伍", "拾陸"];
     const N = QUOTES.length;
-    const LOOKS = ["tag", "", "line", "", "acc", "", "", "tag", "", "line", "", "acc", ""];
-    const SIZES = ["l", "m", "s", "m", "l", "s", "m"];
     const flat = (s) => s.replace(/\n+/g, "　");
-    let cur = 0, timer = null, full = "", typed = false;
+    const INTERVAL = 5200;
+    let cur = 0, playing = !reduceMotion, hovering = false, visible = false;
+    let elapsed = 0, lastTs = 0, raf = 0, flashTimer = 0;
 
     $("#dm-all").innerHTML = QUOTES.map((q) => `<li>${escHTML(flat(q.text))} —— ${escHTML(q.src)}</li>`).join("");
 
-    function show(n, type = true) {
+    function paintCut(n) {
       cur = (n + N) % N;
-      full = QUOTES[cur].text;
-      src.textContent = QUOTES[cur].src ? `— ${QUOTES[cur].src}` : "";
-      count.textContent = `${String(cur + 1).padStart(2, "0")} / ${String(N).padStart(2, "0")}`;
-      $$(".dm-b", stage).forEach((b) => b.classList.toggle("on", +b.dataset.i === cur));
-      clearInterval(timer);
-      timer = null;
-      if (reduceMotion || !type) { text.textContent = full; return; }
-      let k = 0;
-      text.innerHTML = '<span class="caret"></span>';
-      timer = setInterval(() => {
-        k++;
-        text.textContent = full.slice(0, k);
-        text.insertAdjacentHTML("beforeend", '<span class="caret"></span>');
-        if (k >= full.length) { clearInterval(timer); timer = null; }
-      }, 45);
+      const q = QUOTES[cur];
+      const [kKey, kLabel] = KOMA_CYCLE[cur % KOMA_CYCLE.length];
+      const comp = COMPS[cur % COMPS.length];
+      const numStr = String(cur + 1).padStart(2, "0");
+      frame.dataset.koma = kKey;
+      frame.dataset.comp = comp;
+      if (cutEl) cutEl.textContent = `CUT ${numStr}`;
+      if (komaTag) komaTag.textContent = kLabel;
+      if (pillarNo) pillarNo.textContent = JP_NUMS[cur] || numStr;
+      if (bgKanji) {
+        const clean = q.text.replace(/[\s「」『』，。、？！…—\-]/g, "");
+        bgKanji.textContent = clean.slice(0, 1) || "言";
+      }
+      text.textContent = `「${q.text}」`;
+      src.textContent = q.src ? `— ${q.src}` : "";
+      count.textContent = `${numStr} / ${String(N).padStart(2, "0")}`;
+      if (!reduceMotion) {
+        frame.classList.remove("cam-live");
+        void frame.offsetWidth;
+        frame.classList.add("cam-live");
+      }
+      elapsed = 0;
+      if (reelBar) reelBar.style.width = "0%";
     }
-    function step(dir) {
-      if (timer && dir > 0) { clearInterval(timer); timer = null; text.textContent = full; return; }
-      show(cur + dir);
-    }
-    function bullet(i) {
-      const b = document.createElement("button");
-      b.type = "button";
-      b.tabIndex = -1;
-      b.className = `dm-b ${LOOKS[i % LOOKS.length]} ${SIZES[i % SIZES.length]}${i === cur ? " on" : ""}`.replace(/ +/g, " ");
-      b.dataset.i = i;
-      b.dataset.src = QUOTES[i].src ? `— ${QUOTES[i].src}` : "";
-      b.textContent = flat(QUOTES[i].text);
-      return b;
-    }
-    show(0, false);
-    on(stage, "click", (e) => { const b = e.target.closest(".dm-b"); if (b) show(+b.dataset.i); });
-    $("#dm-prev").addEventListener("click", () => step(-1));
-    $("#dm-next").addEventListener("click", () => step(1));
-    on(cap, "keydown", (e) => { if (e.target === cap && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); step(1); } });
 
-    let visible = false;
+    function cutTo(n, withFlash = true) {
+      clearTimeout(flashTimer);
+      const nextIdx = (n + N) % N;
+      if (!withFlash || reduceMotion || !flashEl) {
+        paintCut(nextIdx);
+        return;
+      }
+      const [kKey, kLabel] = KOMA_CYCLE[nextIdx % KOMA_CYCLE.length];
+      flashEl.dataset.koma = kKey;
+      if (flashKoma) flashKoma.textContent = kLabel;
+      if (flashCut) flashCut.textContent = `CUT ${String(nextIdx + 1).padStart(3, "0")}`;
+      flashEl.classList.add("on");
+      flashTimer = setTimeout(() => {
+        paintCut(nextIdx);
+        flashEl.classList.remove("on");
+      }, 150);
+    }
+
+    function syncPlayUI() {
+      if (playBtn) playBtn.textContent = playing ? "❚❚ 放映中" : "▶ 已定格";
+      frame.classList.toggle("paused", !playing || hovering);
+    }
+
+    function tick(ts) {
+      raf = 0;
+      if (!frame.isConnected || !visible || !playing || hovering || document.hidden) { lastTs = 0; return; }
+      if (lastTs) {
+        elapsed += Math.min(100, ts - lastTs);
+        if (reelBar) reelBar.style.width = `${Math.min(100, (elapsed / INTERVAL) * 100).toFixed(2)}%`;
+        if (elapsed >= INTERVAL) {
+          elapsed = 0;
+          cutTo(cur + 1, true);
+        }
+      }
+      lastTs = ts;
+      raf = requestAnimationFrame(tick);
+    }
+    const wake = () => {
+      syncPlayUI();
+      if (!raf && visible && playing && !hovering && !document.hidden) { lastTs = 0; raf = requestAnimationFrame(tick); }
+    };
+
+    paintCut(0);
+    syncPlayUI();
+
+    on(frame, "click", (e) => {
+      if (e.target.closest("button")) return;
+      e.stopPropagation();
+      cutTo(cur + 1, true);
+    });
+    on(frame, "pointerenter", () => { hovering = true; syncPlayUI(); });
+    on(frame, "pointerleave", () => { hovering = false; wake(); });
+    on(playBtn, "click", (e) => { e.stopPropagation(); playing = !playing; wake(); });
+    on($("#dm-prev"), "click", (e) => { e.stopPropagation(); cutTo(cur - 1, true); });
+    on($("#dm-next"), "click", (e) => { e.stopPropagation(); cutTo(cur + 1, true); });
+    if (copyBtn) {
+      on(copyBtn, "click", async (e) => {
+        e.stopPropagation();
+        const q = QUOTES[cur];
+        const out = q.src ? `${q.text}\n— ${q.src}` : q.text;
+        try { await navigator.clipboard.writeText(out); toast("已复制当前帧台词"); }
+        catch { toast(q.text); }
+      });
+    }
+    on(frame, "keydown", (e) => {
+      if (e.target === frame && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); cutTo(cur + 1, true); }
+    });
+
+    const io = new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      if (visible) wake();
+    }, { threshold: 0.35 });
+    io.observe(root);
+    on(document, "visibilitychange", () => { if (!document.hidden) wake(); });
     on(document, "keydown", (e) => {
       if (!visible || (e.key !== "ArrowRight" && e.key !== "ArrowLeft") || e.altKey || e.ctrlKey || e.metaKey) return;
       if (document.querySelector("dialog[open]") || e.target.closest("input, textarea, select, [contenteditable], [role=tablist], [role=slider]")) return;
       e.preventDefault();
-      step(e.key === "ArrowRight" ? 1 : -1);
+      cutTo(cur + (e.key === "ArrowRight" ? 1 : -1), true);
     });
-
-    if (reduceMotion) {
-      // No motion: the bullets sit scattered in place and can still be clicked.
-      stage.classList.add("still");
-      stage.append(...QUOTES.map((_, i) => bullet(i)));
-      const io = new IntersectionObserver(([e]) => (visible = e.isIntersecting), { threshold: 0.3 });
-      io.observe(stage);
-      pageAC.signal.addEventListener("abort", () => io.disconnect(), { once: true });
-      return;
-    }
-
-    let lanes = [], W = 0, H = 0, raf = 0, last = 0, hover = false, order = [], q = 0;
-    const live = new Set();
-    const narrow = () => window.matchMedia("(max-width: 620px)").matches;
-    function pick() {
-      for (let k = 0; k < N; k++) {
-        if (q >= order.length) { order = [...Array(N).keys()].sort(() => Math.random() - 0.5); q = 0; }
-        const i = order[q++];
-        if (!live.has(i)) return i;
-      }
-      return -1;
-    }
-    function spawn(lane, x) {
-      const i = pick();
-      if (i < 0) return false;
-      const el = bullet(i);
-      if (lane.k >= lanes.length / 2) el.classList.add("up");
-      el.style.top = `${lane.y}px`;
-      el.style.transform = `translate3d(${x}px, -50%, 0)`;
-      stage.append(el);
-      live.add(i);
-      lane.items.push({ el, x, w: el.offsetWidth, i });
-      lane.gap = 36 + Math.random() * 150;
-      return true;
-    }
-    // Each lane has its own speed, so a bullet can never catch the one ahead of it.
-    function layout() {
-      stage.replaceChildren();
-      live.clear();
-      W = stage.clientWidth; H = stage.clientHeight;
-      const n = narrow() ? 3 : 5, lh = H / n, base = narrow() ? 30 : 42;
-      lanes = Array.from({ length: n }, (_, k) => ({ k, y: lh * (k + 0.5), speed: base + ((k * 3) % n) * (narrow() ? 7 : 9) + Math.random() * 6, items: [], gap: 0 }));
-      for (const lane of lanes) {
-        let x = Math.random() * W * 0.45;
-        while (x < W && spawn(lane, x)) { const it = lane.items.at(-1); x = it.x + it.w + lane.gap; }
-      }
-    }
-    function advance(dt) {
-      for (const lane of lanes) {
-        for (const it of lane.items) {
-          it.x -= lane.speed * dt;
-          it.el.style.transform = `translate3d(${it.x.toFixed(1)}px, -50%, 0)`;
-        }
-        while (lane.items.length && lane.items[0].x + lane.items[0].w < 0) {
-          const it = lane.items.shift();
-          it.el.remove();
-          live.delete(it.i);
-        }
-        const tail = lane.items.at(-1);
-        if (!tail || tail.x + tail.w + lane.gap < W) spawn(lane, W);
-      }
-    }
-    function tick(t) {
-      raf = 0;
-      if (!stage.isConnected) return;
-      const dt = last ? Math.min(0.05, (t - last) / 1000) : 0;
-      last = t;
-      if (!hover) advance(dt);
-      if (visible) raf = requestAnimationFrame(tick);
-    }
-    const run = () => { if (!raf && visible) { last = 0; raf = requestAnimationFrame(tick); } };
-
-    layout();
-    const io = new IntersectionObserver(([e]) => {
-      visible = e.isIntersecting;
-      if (visible && !typed) { typed = true; show(cur); }
-      run();
-    }, { threshold: 0.3 });
-    io.observe(stage);
-    on(stage, "pointerenter", (e) => { if (e.pointerType !== "touch") hover = true; });
-    on(stage, "pointerleave", () => (hover = false));
-    let resizeT = 0;
-    on(window, "resize", () => {
-      clearTimeout(resizeT);
-      resizeT = setTimeout(() => {
-        if (stage.clientHeight !== H || lanes.length !== (narrow() ? 3 : 5)) layout();
-        else W = stage.clientWidth;
-      }, 150);
-    });
-    pageAC.signal.addEventListener("abort", () => { cancelAnimationFrame(raf); raf = 0; io.disconnect(); clearInterval(timer); clearTimeout(resizeT); }, { once: true });
+    pageAC.signal.addEventListener("abort", () => {
+      io.disconnect();
+      clearTimeout(flashTimer);
+      cancelAnimationFrame(raf);
+    }, { once: true });
   })();
   /* ───── words: daily quote from hitokoto.cn (cached per day, site QUOTES as fallback) + live countdowns ───── */
   (function daily() {
@@ -1510,12 +2245,25 @@ function initPage() {
     const left = (ms) => (ms >= DAY ? `${Math.floor(ms / DAY)} 天 ` : "") + hms(ms);
 
     const text = $("#dy-text"), from = $("#dy-from"), credit = $("#dy-credit"), more = $("#dy-more");
+    const dyCard = $("#dy-card"), dyFlash = $("#dy-flash");
+    const SUB_KOMA = ["kuro", "shiro", "aka"];
+    let subKomaIdx = 0;
     const KEY = "colorai-daily", API = "https://v1.hitokoto.cn/?c=d&c=i&c=k&encode=json&max_length=40";
     const today = () => new Date(bjNow()).toISOString().slice(0, 10);
-    function paint(d) {
-      text.textContent = d.text;
-      from.textContent = d.from ? `— ${d.from}` : "";
-      credit.hidden = !d.api;
+    function paint(d, flash = false) {
+      const apply = () => {
+        text.textContent = `「${d.text}」`;
+        from.textContent = d.from ? `— ${d.from}` : "";
+        credit.hidden = !d.api;
+        if (dyCard && flash) {
+          subKomaIdx = (subKomaIdx + 1) % SUB_KOMA.length;
+          dyCard.dataset.koma = SUB_KOMA[subKomaIdx];
+        }
+      };
+      if (flash && dyFlash && !reduceMotion) {
+        dyFlash.classList.add("on");
+        setTimeout(() => { apply(); dyFlash.classList.remove("on"); }, 120);
+      } else apply();
     }
     function fallback() {
       const q = QUOTES[Math.floor(Math.random() * QUOTES.length)];
@@ -1547,7 +2295,7 @@ function initPage() {
       if (!box.isConnected) return;
       more.classList.remove("spin");
       text.classList.remove("busy");
-      paint(d);
+      paint(d, fresh);
     }
     let cached = null;
     try { cached = JSON.parse(localStorage.getItem(KEY) || "null"); } catch {}
@@ -1556,12 +2304,50 @@ function initPage() {
     more.addEventListener("click", () => load(true));
 
     const list = $("#dy-rows");
-    const rows = COUNTDOWNS.map((c) => {
+    const clkTabs = $("#clk-tabs"), clkFlash = $("#clk-flash"), clkBox = $("#dy-clock");
+    const rows = COUNTDOWNS.map((c, idx) => {
       const li = document.createElement("li");
+      if (idx === 0) li.classList.add("on");
       li.innerHTML = '<div class="dy-h"><b></b><span class="dy-p"></span></div><div class="dy-bar"><i></i></div><span class="dy-sub"></span>';
       list.append(li);
-      return { c, head: $("b", li), pct: $(".dy-p", li), bar: $(".dy-bar", li), fill: $(".dy-bar i", li), sub: $(".dy-sub", li) };
+      return { c, li, head: $("b", li), pct: $(".dy-p", li), bar: $(".dy-bar", li), fill: $(".dy-bar i", li), sub: $(".dy-sub", li) };
     });
+    let clkCur = 0, clkHover = false;
+    function setClockCut(nextIdx, withFlash = true) {
+      const target = (nextIdx + rows.length) % rows.length;
+      const apply = () => {
+        clkCur = target;
+        rows.forEach((r, i) => r.li.classList.toggle("on", i === clkCur));
+        if (clkTabs) $$("button", clkTabs).forEach((b, i) => b.classList.toggle("on", i === clkCur));
+      };
+      if (withFlash && clkFlash && !reduceMotion) {
+        clkFlash.classList.add("on");
+        setTimeout(() => { apply(); clkFlash.classList.remove("on"); }, 110);
+      } else apply();
+    }
+    if (clkTabs) {
+      on(clkTabs, "click", (e) => {
+        e.stopPropagation();
+        const b = e.target.closest("button[data-ci]");
+        if (b) setClockCut(+b.dataset.ci, true);
+      });
+    }
+    if (clkBox) {
+      on(clkBox, "pointerenter", () => (clkHover = true));
+      on(clkBox, "pointerleave", () => (clkHover = false));
+      on(clkBox, "click", (e) => {
+        if (e.target.closest("button")) return;
+        e.stopPropagation();
+        setClockCut(clkCur + 1, true);
+      });
+    }
+    if (dyCard) {
+      on(dyCard, "click", (e) => {
+        if (e.target.closest("button, a")) return;
+        e.stopPropagation();
+        load(true);
+      });
+    }
     function tick() {
       const now = bjNow(), d = new Date(now), Y = d.getUTCFullYear();
       for (const r of rows) {
@@ -1597,14 +2383,16 @@ function initPage() {
       }
     }
     tick();
-    let iv = 0;
+    let iv = 0, clkIv = 0;
     const io = new IntersectionObserver(([e]) => {
       clearInterval(iv);
+      clearInterval(clkIv);
       iv = e.isIntersecting ? setInterval(tick, 1000) : 0;
+      clkIv = e.isIntersecting && !reduceMotion ? setInterval(() => { if (!clkHover && !document.hidden) setClockCut(clkCur + 1, true); }, 4600) : 0;
       if (e.isIntersecting) tick();
     });
     io.observe(list);
-    pageAC.signal.addEventListener("abort", () => { clearInterval(iv); io.disconnect(); }, { once: true });
+    pageAC.signal.addEventListener("abort", () => { clearInterval(iv); clearInterval(clkIv); io.disconnect(); }, { once: true });
   })();
   /* ───── globe ───── */
   (function globe() {
@@ -1742,7 +2530,10 @@ function initPage() {
     }
     const font = getComputedStyle(document.body).fontFamily;
 
+    let raf = 0;
     function tick() {
+      raf = 0;
+      if (!canvas.isConnected || !visible || document.hidden) return;
       t++;
       if (target) {
         const d = ((target[0] - lon0 + 540) % 360) - 180;
@@ -1754,10 +2545,10 @@ function initPage() {
         lon0 += (92 + 38 * Math.sin(t * 0.004) - lon0) * 0.01;
       }
       zoom += (zoomTo - zoom) * (reduceMotion ? 1 : 0.18);
-      if (!canvas.isConnected) return;
-      if (visible) draw();
-      requestAnimationFrame(tick);
+      draw();
+      raf = requestAnimationFrame(tick);
     }
+    const wake = () => { if (!raf && visible && !document.hidden && canvas.isConnected) raf = requestAnimationFrame(tick); };
 
     const setZoom = (z) => (zoomTo = Math.max(ZMIN, Math.min(ZMAX, z)));
     function cityAt(e) {
@@ -1878,10 +2669,13 @@ function initPage() {
       li.addEventListener("click", () => (target = f));
     });
 
-    new IntersectionObserver((es) => (visible = es[0].isIntersecting)).observe(canvas);
-    on(window, "resize", resize);
+    const gio = new IntersectionObserver((es) => { visible = es[0].isIntersecting; if (visible) wake(); });
+    gio.observe(canvas);
+    on(document, "visibilitychange", () => { if (!document.hidden) wake(); });
+    on(window, "resize", () => { resize(); if (visible) draw(); });
+    pageAC.signal.addEventListener("abort", () => { gio.disconnect(); if (raf) cancelAnimationFrame(raf); }, { once: true });
     resize();
-    tick();
+    wake();
   })();
   /* ───── characters slide in with their section ───── */
   (function charas() {
@@ -2171,15 +2965,298 @@ function initPage() {
     });
     load();
   })();
-  /* ───── compendium: tap a card to flip it ───── */
-  (function arcana() {
-    for (const c of $$(".arcana")) {
-      const flip = () => c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") === "true" ? "false" : "true");
-      c.addEventListener("click", flip);
-      c.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); }
-      });
+  /* ───── compendium: Monogatari Shrine Omikuji (御神签) ───── */
+  (function omikuji() {
+    const root = $("#omikuji");
+    const stage = $("#omi-stage");
+    const boxBtn = $("#omi-box");
+    const drawBtn = $("#omi-draw");
+    const tieBtn = $("#omi-tie");
+    const stickNo = $("#omi-stick-no");
+    const dateEl = $("#omi-date");
+    const hintEl = $("#omi-hint");
+    if (!root || !stage) return;
+
+    const LOTS = [
+      { no: "壱", tier: "大吉", en: "GREAT BLESSING", colorName: "赤", color: "#d41317",
+        verse: "风起于青萍之末，今日宜迎光而行。",
+        work: "思路通透，卡住的难题容易一下想通。",
+        bond: "主动打个招呼，会有意料之外的回响。",
+        trip: "出门走走极佳，傍晚的景色值得留步。",
+        mood: "轻快笃定，把念头落到实处就会很顺。",
+        yi: "开启新计划 · 见想见的人", ji: "原地犹豫", bgm: ["P3R", 0, "Full Moon, Full Life"] },
+      { no: "弐", tier: "大吉", en: "GREAT BLESSING", colorName: "青", color: "#2b9eff",
+        verse: "满月照彻屋顶，此刻正是出手的好时候。",
+        work: "手感与专注力在线，适合啃最硬的那块骨头。",
+        bond: "与老朋友聊几句，能收获很实在的启发。",
+        trip: "夜里散步或兜风，灵感会顺着风吹过来。",
+        mood: "心静如水，不必理会外界的嘈杂。",
+        yi: "动手实践 · 写下此刻想法", ji: "三心二意", bgm: ["P5R", 0, "Colors Flying High"] },
+      { no: "参", tier: "中吉", en: "MIDDLE BLESSING", colorName: "橙", color: "#d95204",
+        verse: "黄昏将至未至，慢慢走反而最先到站。",
+        work: "按部就班推进，比临时冲刺更稳妥。",
+        bond: "真诚胜过客套，一句简单问候就够。",
+        trip: "适合去熟悉的小店坐一会儿。",
+        mood: "松弛一点，允许自己留出半小时空白。",
+        yi: "整理桌面 · 吃顿热乎饭", ji: "急于求成", bgm: ["CITY POP", 0, "Plastic Love"] },
+      { no: "肆", tier: "中吉", en: "MIDDLE BLESSING", colorName: "緑", color: "#0d8a5b",
+        verse: "新叶承露，积攒的功夫正在悄悄显形。",
+        work: "之前的铺垫开始生效，细节处多核一遍更好。",
+        bond: "倾听比表达更讨喜，会有意外的默契。",
+        trip: "往有树荫或水边的地方走，心情会更舒展。",
+        mood: "稳健踏实，不慌不忙。",
+        yi: "复盘总结 · 户外散步", ji: "半途而废", bgm: ["P4G", 0, "Your Affection"] },
+      { no: "伍", tier: "大吉", en: "GREAT BLESSING", colorName: "黄", color: "#c98b00",
+        verse: "晴空无云，今天的好运藏在最日常的小事里。",
+        work: "灵感频出，适合头脑风暴或跨界尝试。",
+        bond: "人缘极佳，聚会或合作都会很愉快。",
+        trip: "随手拍下路过的光影，会成为好记忆。",
+        mood: "明亮坦率，把开心直接说出来。",
+        yi: "拍照记录 · 听首轻快的歌", ji: "宅着发呆", bgm: ["P4G", 5, "Shadow World"] },
+      { no: "陸", tier: "吉", en: "BLESSING", colorName: "紫", color: "#8c52ff",
+        verse: "薄暮微凉，安静读完十页书也是圆满。",
+        work: "适合独自沉淀与打磨，不必急着交卷。",
+        bond: "保持舒服的距离感，反而更自在。",
+        trip: "近处逛逛即可，避免奔波赶场。",
+        mood: "适合听点爵士或 City Pop 放空片刻。",
+        yi: "阅读 · 泡杯热茶", ji: "深夜内耗", bgm: ["P3R", 2, "Color Your Night"] },
+      { no: "柒", tier: "小吉", en: "SMALL BLESSING", colorName: "藍", color: "#3366cc",
+        verse: "雨过檐角尚有余滴，慢半拍亦是风景。",
+        work: "先做完最小的一件事，状态会随之回来。",
+        bond: "少猜别人的心思，有话直说最省力。",
+        trip: "出门记得带伞或外套，以备天气微变。",
+        mood: "给情绪留点缓冲，不必事事追求满分。",
+        yi: "专注单任务 · 早点休息", ji: "多线并行", bgm: ["P5R", 3, "Beneath the Mask"] },
+      { no: "捌", tier: "吉", en: "BLESSING", colorName: "白", color: "#2b2b2b",
+        verse: "白纸留白处，往往比墨迹更耐看。",
+        work: "把冗余的步骤删掉，效率立刻翻倍。",
+        bond: "旧识可能有新消息传来。",
+        trip: "换一条平时没走过的路回家，会有小惊喜。",
+        mood: "清醒克制，断舍离的好日子。",
+        yi: "清理待办 · 换条路走", ji: "堆砌拖延", bgm: ["CITY POP", 1, "真夜中のドア"] },
+      { no: "玖", tier: "中吉", en: "MIDDLE BLESSING", colorName: "赤", color: "#c2182b",
+        verse: "电车穿过铁桥的瞬间，答案自然清晰。",
+        work: "果断做取舍，把精力押在最关键的 20% 上。",
+        bond: "和志同道合的人聊兴趣，会越聊越起劲。",
+        trip: "坐车看窗外发会儿呆，很治愈。",
+        mood: "干脆利落，不拖泥带水。",
+        yi: "果断拍板 · 运动出汗", ji: "瞻前顾后", bgm: ["P5R", 2, "Life Will Change"] },
+      { no: "拾", tier: "小吉", en: "SMALL BLESSING", colorName: "青", color: "#1c7ed6",
+        verse: "云层之后仍是蓝天，傍晚自有晚霞补白。",
+        work: "遇到小插曲别急躁，换个角度很快能绕过。",
+        bond: "多一点耐心，误会很快就能散开。",
+        trip: "适合黄昏时分出去透透气。",
+        mood: "把没想通的事先放进抽屉，明天再拆。",
+        yi: "抬头看天 · 听首燃曲", ji: "钻牛角尖", bgm: ["P3R", 3, "Mass Destruction"] },
+      { no: "拾壱", tier: "末吉", en: "FUTURE BLESSING", colorName: "紫", color: "#6d3fd1",
+        verse: "伏笔埋在今日，好运会在后面几日兑现。",
+        work: "不宜大动干戈，守住基本盘就是胜利。",
+        bond: "先照顾好自己的节奏，再回应他人。",
+        trip: "宜静不宜动，窝在舒服的地方最妥当。",
+        mood: "允许自己理直气壮地歇半天。",
+        yi: "早睡早起 · 看部旧番", ji: "硬撑熬夜", bgm: ["P3R", 6, "キミの記憶"] },
+      { no: "拾弐", tier: "末吉", en: "FUTURE BLESSING", colorName: "橙", color: "#c2590a",
+        verse: "风向未定时，先把帆收好，静待顺风。",
+        work: "检查备份与细节，防微杜渐能省大麻烦。",
+        bond: "少说气话，留三分余地。",
+        trip: "慢行不抢秒，平安即是大吉。",
+        mood: "可以把这支签系在枝头，把烦恼交给风。",
+        yi: "备份保存 · 慢步回程", ji: "冲动决定", bgm: ["P4G", 3, "Heartbeat, Heartbreak"] },
+    ];
+
+    const d = new Date();
+    const todayKey = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    const todayPretty = `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, "0")}.${String(d.getDate()).padStart(2, "0")}`;
+    if (dateEl) dateEl.textContent = todayPretty;
+
+    const STORE_KEY = "colorai-omikuji-v2";
+    let saved = null;
+    try {
+      const raw = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+      if (raw && raw.date === todayKey && typeof raw.idx === "number" && LOTS[raw.idx]) saved = raw;
+    } catch {}
+
+    let cur = saved ? saved.idx : -1;
+    let busy = false;
+
+    function renderIdle() {
+      root.classList.remove("drawn", "shaking");
+      if (tieBtn) tieBtn.hidden = true;
+      if (drawBtn) drawBtn.textContent = "✦ 摇签求运";
+      if (hintEl) hintEl.textContent = "点一下签筒，摇出今日竹签";
+      stage.innerHTML =
+        `<div class="omi-sealed">` +
+        `<span class="omi-seal-band" aria-hidden="true">封</span>` +
+        `<div class="omi-sealed-body">` +
+        `<span class="omi-sealed-k">OMIKUJI // ${escHTML(todayPretty)}</span>` +
+        `<h3>「诚心一摇，问今日运势。」</h3>` +
+        `<p>共十二支竹签（大吉 / 中吉 / 吉 / 小吉 / 末吉），附四象签语、色彩物语幸运色与今日配乐。每天记住你的第一签，若抽到不合心意的签，也可点「结签于枝」系在树上重来。</p>` +
+        `</div></div>`;
     }
+
+    function renderSlip(idx, saveNow = false) {
+      cur = (idx + LOTS.length) % LOTS.length;
+      if (saveNow) {
+        try { localStorage.setItem(STORE_KEY, JSON.stringify({ date: todayKey, idx: cur })); } catch {}
+      }
+      const lot = LOTS[cur];
+      root.classList.add("drawn");
+      if (stickNo) stickNo.textContent = lot.no;
+      if (tieBtn) tieBtn.hidden = false;
+      if (drawBtn) drawBtn.textContent = "↻ 再摇一签";
+      if (hintEl) hintEl.textContent = `已摇出：第 ${lot.no} 番 · ${lot.tier}`;
+      stage.style.setProperty("--lc", lot.color);
+      stage.innerHTML =
+        `<article class="omi-slip">` +
+        `<div class="omi-slip-top">` +
+        `<span class="omi-lot-no">第 <b>${escHTML(lot.no)}</b> 番</span>` +
+        `<span class="omi-tier-wrap"><em class="omi-tier">${escHTML(lot.tier)}</em><small>${escHTML(lot.en)}</small></span>` +
+        `<span class="omi-hanko" aria-hidden="true">色彩<br>神籤</span>` +
+        `</div>` +
+        `<blockquote class="omi-verse">「${escHTML(lot.verse)}」</blockquote>` +
+        `<dl class="omi-grid">` +
+        `<div><dt>学业 · 仕事</dt><dd>${escHTML(lot.work)}</dd></div>` +
+        `<div><dt>缘分 · 人际</dt><dd>${escHTML(lot.bond)}</dd></div>` +
+        `<div><dt>旅途 · 出行</dt><dd>${escHTML(lot.trip)}</dd></div>` +
+        `<div><dt>心境 · 锦囊</dt><dd>${escHTML(lot.mood)}</dd></div>` +
+        `</dl>` +
+        `<div class="omi-meta">` +
+        `<span><b>宜</b>${escHTML(lot.yi)}</span>` +
+        `<span><b>忌</b>${escHTML(lot.ji)}</span>` +
+        `<span><b>幸运色</b><i class="omi-dot"></i>${escHTML(lot.colorName)}色</span>` +
+        `</div>` +
+        `<div class="omi-foot">` +
+        `<button type="button" class="omi-bgm" data-omi-bgm="${escHTML(lot.bgm[0])}:${lot.bgm[1]}">♪ 今日一曲：${escHTML(lot.bgm[2])}</button>` +
+        `<button type="button" class="omi-copy" data-omi-copy>⧉ 复制签文</button>` +
+        `</div>` +
+        `</article>`;
+    }
+
+    function shakeAndDraw() {
+      if (busy) return;
+      busy = true;
+      root.classList.remove("drawn");
+      root.classList.add("shaking");
+      if (hintEl) hintEl.textContent = "签筒摇动中……";
+      const pick = Math.floor(Math.random() * LOTS.length);
+      setTimeout(() => {
+        root.classList.remove("shaking");
+        renderSlip(pick, true);
+        busy = false;
+        const lot = LOTS[pick];
+        toast(`✦ 第 ${lot.no} 番 · ${lot.tier}（幸运色：${lot.colorName}）`);
+      }, reduceMotion ? 60 : 620);
+    }
+
+    on(boxBtn, "click", (e) => { e.stopPropagation(); shakeAndDraw(); });
+    on(drawBtn, "click", (e) => { e.stopPropagation(); shakeAndDraw(); });
+    on(tieBtn, "click", (e) => {
+      e.stopPropagation();
+      if (busy) return;
+      try { localStorage.removeItem(STORE_KEY); } catch {}
+      cur = -1;
+      renderIdle();
+      toast("已将此签系于神社枝头，心绪归零，可再摇一签。");
+    });
+
+    on(stage, "click", async (e) => {
+      e.stopPropagation();
+      const bgmBtn = e.target.closest("[data-omi-bgm]");
+      if (bgmBtn) {
+        const [g, n] = bgmBtn.dataset.omiBgm.split(":");
+        window.dispatchEvent(new CustomEvent("colorai:play", { detail: { game: g, n: +n } }));
+        toast("♪ 为你点播今日御神签配乐");
+        return;
+      }
+      if (e.target.closest("[data-omi-copy]") && cur >= 0) {
+        const lot = LOTS[cur];
+        const txt = `【Colorai 影時間神社 · 御神签 ${todayPretty}】\n第 ${lot.no} 番 · ${lot.tier}\n「${lot.verse}」\n宜：${lot.yi} ｜ 忌：${lot.ji} ｜ 幸运色：${lot.colorName}色`;
+        try { await navigator.clipboard.writeText(txt); toast("已复制今日御神签"); }
+        catch { toast(`第 ${lot.no} 番 · ${lot.tier}`); }
+      }
+    });
+
+    if (saved) renderSlip(saved.idx, false);
+    else renderIdle();
+  })();
+  /* ───── Monogatari motifs: interactive hover/click story cards + gentle cursor & scroll parallax ───── */
+  (function motifMotion() {
+    const NOTES = {
+      "profile.svg": ["弐 · 影時間", "三角尺与 23:59 的表盘。白天画电路，深夜写网页。"],
+      "works.svg": ["参 · 回路", "三相正弦波与 PCB 走线。从仿真波形到真正上电的板子。"],
+      "likes.svg": ["肆 · 満月", "新月与黑胶唱片。爵士、City Pop，还有满月下的日常。"],
+      "travel.svg": ["伍 · 旅路", "鸟居与延伸向远方的铁道。22 座城市，都在路上想通。"],
+      "words.svg": ["陸 · 言葉", "原稿用纸与钢笔尖。想到什么就写什么，留一点墨痕。"],
+      "memories.svg": ["写 · 取景框", "35mm 胶片与快门光圈。从手记里翻出来的那些瞬间。"],
+      "log.svg": ["録 · 电波塔", "黄昏电塔与版本年轮。从一张名片长成现在的模样。"],
+      "guestbook.svg": ["伝言 · 纸飞机", "深夜折出的纸飞机。路过的话，留一句再走。"],
+      "cat.svg": ["猫 · 羁绊", "坐在弯月下的黑猫。挂上友链，就是新的羁绊。"],
+    };
+    const figs = $$(".chara.motif, .page-chara.motif, .wk-chara.motif, .ct-cat");
+    const items = figs.map((el, idx) => {
+      const img = $("img", el);
+      const src = img?.getAttribute("src") || "";
+      const file = src.split("/").pop();
+      const note = NOTES[file];
+      if (note && !$(".motif-tip", el)) {
+        el.removeAttribute("aria-hidden");
+        el.setAttribute("tabindex", "0");
+        el.setAttribute("role", "button");
+        el.setAttribute("aria-label", `${note[0]}：${note[1]}`);
+        const tip = document.createElement("div");
+        tip.className = "motif-tip";
+        tip.innerHTML = `<b>「${escHTML(note[0])}」</b><p>${escHTML(note[1])}</p>`;
+        el.append(tip);
+        const togglePin = (e) => {
+          e.stopPropagation();
+          const onNow = !el.classList.contains("tip-pin");
+          figs.forEach((f) => f.classList.remove("tip-pin"));
+          el.classList.toggle("tip-pin", onNow);
+        };
+        on(el, "click", togglePin);
+        on(el, "keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); togglePin(e); } });
+      }
+      return { el, img, phase: idx * 1.35, vis: false };
+    }).filter((x) => x.img);
+    on(document, "click", (e) => {
+      if (!e.target.closest(".motif, .ct-cat")) figs.forEach((f) => f.classList.remove("tip-pin"));
+    });
+    if (reduceMotion || !items.length) return;
+    let mx = 0, my = 0, cx = 0, cy = 0, raf = 0;
+    on(window, "pointermove", (e) => {
+      mx = (e.clientX / Math.max(1, window.innerWidth) - 0.5) * 2;
+      my = (e.clientY / Math.max(1, window.innerHeight) - 0.5) * 2;
+      wake();
+    }, { passive: true });
+    const io = new IntersectionObserver((es) => {
+      for (const e of es) {
+        const it = items.find((x) => x.el === e.target);
+        if (it) it.vis = e.isIntersecting;
+      }
+      if (items.some((x) => x.vis)) wake();
+    }, { rootMargin: "120px 0px" });
+    items.forEach((x) => io.observe(x.el));
+    function tick(now) {
+      raf = 0;
+      if (document.hidden || !items.some((x) => x.vis && x.el.isConnected)) return;
+      cx += (mx - cx) * 0.06;
+      cy += (my - cy) * 0.06;
+      const vh = window.innerHeight || 800;
+      for (const it of items) {
+        if (!it.vis) continue;
+        const r = it.el.getBoundingClientRect();
+        const prog = Math.max(-1, Math.min(1, (r.top + r.height / 2 - vh / 2) / vh));
+        const tx = -cx * 11;
+        const ty = -cy * 9 + prog * -20 + Math.sin(now * 0.0012 + it.phase) * 4.5;
+        const rot = cx * 1.8 + Math.cos(now * 0.0009 + it.phase) * 0.6;
+        it.img.style.transform = `translate3d(${tx.toFixed(1)}px, ${ty.toFixed(1)}px, 0) rotate(${rot.toFixed(2)}deg)`;
+      }
+      raf = requestAnimationFrame(tick);
+    }
+    const wake = () => { if (!raf && !document.hidden && items.some((x) => x.vis && x.el.isConnected)) raf = requestAnimationFrame(tick); };
+    on(document, "visibilitychange", () => { if (!document.hidden) wake(); });
+    on(window, "scroll", wake, { passive: true });
+    pageAC.signal.addEventListener("abort", () => { io.disconnect(); if (raf) cancelAnimationFrame(raf); }, { once: true });
   })();
   /* ───── memories: lightbox ───── */
   (function lightbox() {
@@ -2187,12 +3264,27 @@ function initPage() {
     const items = $$(".polaroid");
     if (!box || !items.length) return;
     let i = 0;
+    const preloaded = new Set();
+    const preload = (src) => {
+      if (!src || preloaded.has(src)) return;
+      preloaded.add(src);
+      const im = new Image();
+      im.src = src;
+    };
     function show(n) {
       i = (n + items.length) % items.length;
-      img.src = items[i].dataset.src;
+      const src = items[i].dataset.src;
+      img.classList.add("loading");
+      img.onload = () => img.classList.remove("loading");
+      img.src = src;
+      if (img.complete && img.naturalWidth) img.classList.remove("loading");
       img.alt = $("img", items[i]).alt;
       cap.textContent = items[i].dataset.cap;
       idx.textContent = `${String(i + 1).padStart(2, "0")} / ${String(items.length).padStart(2, "0")}`;
+      if (items.length > 1) {
+        preload(items[(i + 1) % items.length].dataset.src);
+        preload(items[(i - 1 + items.length) % items.length].dataset.src);
+      }
     }
     items.forEach((b, n) => b.addEventListener("click", () => { show(n); box.showModal(); }));
     $("#lb-prev").addEventListener("click", () => show(i - 1));
@@ -2203,6 +3295,16 @@ function initPage() {
       if (e.key === "ArrowLeft") show(i - 1);
       if (e.key === "ArrowRight") show(i + 1);
     });
+    let tx = 0, ty = 0;
+    box.addEventListener("touchstart", (e) => {
+      if (e.touches.length !== 1) return;
+      tx = e.touches[0].clientX; ty = e.touches[0].clientY;
+    }, { passive: true });
+    box.addEventListener("touchend", (e) => {
+      if (e.changedTouches.length !== 1) return;
+      const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+      if (Math.abs(dx) >= 45 && Math.abs(dx) > Math.abs(dy) * 1.2) show(dx < 0 ? i + 1 : i - 1);
+    }, { passive: true });
   })();
   /* ───── memories: a timeline rail; the album group in view lights up, click a stop to jump there ───── */
   (function timeline() {
@@ -2246,9 +3348,16 @@ function initPage() {
     pageAC.signal.addEventListener("abort", () => io.disconnect(), { once: true });
     on(el, "click", (e) => {
       const b = e.target.closest("button[data-i]");
-      if (!b) return;
-      const k = marks[+b.dataset.i];
-      window.scrollTo({ top: k.g.getBoundingClientRect().top + scrollY - 90, behavior: reduceMotion ? "auto" : "smooth" });
+      if (b) {
+        const k = marks[+b.dataset.i];
+        el.classList.remove("open");
+        window.scrollTo({ top: k.g.getBoundingClientRect().top + scrollY - 90, behavior: reduceMotion ? "auto" : "smooth" });
+        return;
+      }
+      if (window.matchMedia("(max-width: 900px)").matches) el.classList.toggle("open");
+    });
+    on(document, "click", (e) => {
+      if (el.classList.contains("open") && !el.contains(e.target)) el.classList.remove("open");
     });
   })();
   /* ───── memories: each album group starts as a pile; the pile spreads into the wall, 收起 piles it back ───── */
@@ -2256,6 +3365,7 @@ function initPage() {
     const FAN = [[0, 0, -2], [12, 6, 4.5], [-10, 10, -6], [16, 3, 8]];
     const EASE = getComputedStyle(document.documentElement).getPropertyValue("--ease").trim() || "cubic-bezier(.2, .8, .2, 1)";
     const deg = (v) => (!v || v === "none" ? "0deg" : v);
+    const stacks = [];
     $$(".g-group > .wall").forEach((wall, g) => {
       const cards = $$(".polaroid", wall);
       $(".g-toggle", wall)?.remove();
@@ -2300,9 +3410,31 @@ function initPage() {
         });
       }
       set(false, false);
-      on(btn, "click", () => set(wall.classList.contains("stacked"), true));
-      on(wall, "click", (e) => { if (wall.classList.contains("stacked") && e.target === wall) set(true, true); });
+      stacks.push({ wall, set });
+      on(btn, "click", () => { set(wall.classList.contains("stacked"), true); syncAll(); });
+      on(wall, "click", (e) => { if (wall.classList.contains("stacked") && e.target === wall) { set(true, true); syncAll(); } });
     });
+    const head = $(".memories .sec-head");
+    let allBtn = null;
+    const syncAll = () => {
+      if (!allBtn) return;
+      const anyClosed = stacks.some((s) => s.wall.classList.contains("stacked"));
+      allBtn.textContent = anyClosed ? `展开全部（${stacks.length} 组）` : "全部收起";
+      allBtn.setAttribute("aria-pressed", String(!anyClosed));
+    };
+    if (head && stacks.length >= 2) {
+      $(".g-all", head.parentElement)?.remove();
+      allBtn = document.createElement("button");
+      allBtn.type = "button";
+      allBtn.className = "g-all";
+      head.after(allBtn);
+      syncAll();
+      on(allBtn, "click", () => {
+        const openAll = stacks.some((s) => s.wall.classList.contains("stacked"));
+        stacks.forEach((s) => s.set(openAll, false));
+        syncAll();
+      });
+    }
   })();
   /* ───── title screen: background follows the time of day; click the calendar to change it ───── */
   (function heroTime() {
@@ -2318,15 +3450,20 @@ function initPage() {
     // A scene picked by hand stays until the clock crosses into the next part of the day.
     on(document, "colorai:tick", (e) => { const k = auto(e.detail); if (k !== last) set((last = k)); });
     const img = $(".ts-bg img", hero), label = $("[data-scene]", hero);
-    function set(n) {
+    function set(n, animate = false) {
       i = (n + SCENES.length) % SCENES.length;
       const s = SCENES[i];
       hero.dataset.scene = s.key;
       img.src = `${ROOT}assets/bg/${s.src}.webp`;
+      if (animate && !reduceMotion) { img.classList.remove("swap"); void img.offsetWidth; img.classList.add("swap"); }
       if (label) label.textContent = s.label;
     }
     set(i);
-    $(".calendar", hero)?.addEventListener("click", (e) => { e.stopPropagation(); set(i + 1); });
+    const cal = $(".calendar", hero);
+    cal?.addEventListener("click", (e) => { e.stopPropagation(); set(i + 1, true); });
+    cal?.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.stopPropagation(); set(i + 1, true); }
+    });
   })();
   /* ───── post lists ───── */
   (function posts() {
@@ -2334,20 +3471,55 @@ function initPage() {
     $$("[data-posts]").forEach((box) => {
       const limit = +box.dataset.posts || POSTS.length;
       const tag = new URLSearchParams(location.search).get("tag");
-      const list = POSTS.filter((p) => !tag || p.tags.includes(tag)).slice(0, limit);
       const row = (p) =>
         `<li><a class="post-row" href="${ROOT}posts/${encodeURIComponent(p.id)}.html"><time>${escHTML(box.dataset.year === "group" ? fmtDate(p.date) : p.date)}</time>` +
         `<b>${escHTML(p.title)}</b><span>${escHTML(p.desc)}</span><em>${p.tags.map((t) => `#${escHTML(t)}`).join(" ")}</em></a></li>`;
-      if (box.dataset.year !== "group") return (box.innerHTML = `<ol class="post-list">${list.map(row).join("")}</ol>`);
-      const years = [...new Set(list.map((p) => p.date.slice(0, 4)))];
-      box.innerHTML =
-        (tag ? `<p class="tag-on">只看 <b>#${escHTML(tag)}</b> · <a href="index.html">看全部</a></p>` : "") +
-        years.map((y) => `<section class="year"><h2>${escHTML(y)}</h2><ol class="post-list">${list.filter((p) => p.date.startsWith(y)).map(row).join("")}</ol></section>`).join("");
+      if (box.dataset.year !== "group") {
+        const list = POSTS.filter((p) => !tag || p.tags.includes(tag)).slice(0, limit);
+        return (box.innerHTML = `<ol class="post-list">${list.map(row).join("")}</ol>`);
+      }
+      const base = POSTS.filter((p) => !tag || p.tags.includes(tag));
+      let bar = box.previousElementSibling?.classList.contains("post-search") ? box.previousElementSibling : null;
+      if (!bar) {
+        bar = document.createElement("div");
+        bar.className = "post-search";
+        bar.innerHTML = `<input type="search" id="post-q" placeholder="搜索随记标题、简介或标签…  (/ 聚焦)" aria-label="搜索随记" autocomplete="off"><span class="post-count" aria-live="polite"></span>`;
+        box.before(bar);
+      }
+      const input = $("#post-q", bar), countEl = $(".post-count", bar);
+      const draw = (raw = "") => {
+        const q = raw.trim().toLowerCase();
+        const list = q
+          ? base.filter((p) => `${p.title} ${p.desc || ""} ${(p.tags || []).join(" ")} ${p.date}`.toLowerCase().includes(q))
+          : base;
+        countEl.textContent = q ? `${list.length} / ${base.length} 篇` : `共 ${base.length} 篇`;
+        const years = [...new Set(list.map((p) => p.date.slice(0, 4)))];
+        const head = tag ? `<p class="tag-on">只看 <b>#${escHTML(tag)}</b> · <a href="index.html">看全部</a></p>` : "";
+        box.innerHTML = head + (years.length
+          ? years.map((y) => `<section class="year"><h2>${escHTML(y)}</h2><ol class="post-list">${list.filter((p) => p.date.startsWith(y)).map(row).join("")}</ol></section>`).join("")
+          : `<p class="post-empty">没有找到包含「${escHTML(raw.trim())}」的随记。</p>`);
+      };
+      draw(input.value);
+      on(input, "input", () => draw(input.value));
+      on(input, "keydown", (e) => {
+        if (e.key === "Escape") { input.value = ""; draw(""); input.blur(); }
+      });
+      on(document, "keydown", (e) => {
+        if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey && !e.target.closest("input, textarea, select, [contenteditable]")) {
+          e.preventDefault();
+          input.focus();
+        }
+      });
     });
     $$("[data-tags]").forEach((box) => {
+      const activeTag = new URLSearchParams(location.search).get("tag");
       const count = {};
       POSTS.forEach((p) => p.tags.forEach((t) => (count[t] = (count[t] || 0) + 1)));
-      box.innerHTML = Object.entries(count).sort((a, b) => b[1] - a[1]).map(([t, n]) => `<a href="${ROOT}posts/index.html?tag=${encodeURIComponent(t)}">#${escHTML(t)}<i>${n}</i></a>`).join("");
+      box.innerHTML = Object.entries(count).sort((a, b) => b[1] - a[1]).map(([t, n]) => {
+        const on = activeTag === t;
+        const href = on ? `${ROOT}posts/index.html` : `${ROOT}posts/index.html?tag=${encodeURIComponent(t)}`;
+        return `<a href="${href}"${on ? ' class="on" aria-current="true" title="点击取消筛选"' : ""}>#${escHTML(t)}<i>${n}</i></a>`;
+      }).join("");
     });
     // prev / next links at the end of a post
     const self = document.body.dataset.post;
@@ -2359,6 +3531,209 @@ function initPage() {
         (older ? `<a href="${encodeURIComponent(older.id)}.html"><i>← 更早</i><b>${escHTML(older.title)}</b></a>` : "<span></span>") +
         (newer ? `<a class="r" href="${encodeURIComponent(newer.id)}.html"><i>更新 →</i><b>${escHTML(newer.title)}</b></a>` : "<span></span>");
     }
+  })();
+  /* ───── reading tools: progress bar, word count, TOC, and code copy ───── */
+  (function readingTools() {
+    const prose = $("article.post .prose");
+    if (!prose) return;
+    // 1. reading progress bar pinned under the top bar
+    const prog = document.createElement("div");
+    prog.className = "read-prog";
+    prog.setAttribute("aria-hidden", "true");
+    prog.innerHTML = "<span></span>";
+    document.body.append(prog);
+    const fill = $("span", prog);
+    let raf = 0;
+    const syncProg = () => {
+      raf = 0;
+      const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      fill.style.transform = `scaleX(${Math.min(1, Math.max(0, window.scrollY / max))})`;
+    };
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(syncProg); };
+    on(window, "scroll", onScroll, { passive: true });
+    on(window, "resize", onScroll, { passive: true });
+    syncProg();
+    pageAC.signal.addEventListener("abort", () => { if (raf) cancelAnimationFrame(raf); prog.remove(); }, { once: true });
+
+    // 2. word count & estimated reading time
+    const meta = $(".post-meta");
+    if (meta && !$(".post-stat", meta)) {
+      const txt = prose.textContent || "";
+      const cjk = (txt.match(/[\u4e00-\u9fff\u3040-\u30ff]/g) || []).length;
+      const latin = (txt.replace(/[\u4e00-\u9fff\u3040-\u30ff]/g, " ").match(/[A-Za-z0-9_]+/g) || []).length;
+      const total = cjk + latin;
+      if (total > 20) {
+        const mins = Math.max(1, Math.round(total / 350));
+        const stat = document.createElement("span");
+        stat.className = "post-stat";
+        stat.textContent = `约 ${total} 字 · ${mins} 分钟`;
+        meta.append(stat);
+      }
+    }
+
+    // 3. auto table of contents when the post has 2+ headings + click heading to copy section link
+    const hs = $$("h2", prose);
+    hs.forEach((h, i) => {
+      if (!h.id) h.id = `sec-${i + 1}`;
+      h.classList.add("has-anchor");
+      h.title = "点击复制本节链接";
+      on(h, "click", async () => {
+        const u = `${location.origin}${location.pathname}#${h.id}`;
+        try { await navigator.clipboard.writeText(u); toast("已复制本节链接"); } catch {}
+      });
+    });
+    if (hs.length >= 2 && !$(".post-toc")) {
+      const toc = document.createElement("nav");
+      toc.className = "post-toc";
+      toc.setAttribute("aria-label", "文章目录");
+      toc.innerHTML = `<b>INDEX</b><ol>${hs.map((h) => `<li><a href="#${h.id}">${escHTML(h.textContent.trim())}</a></li>`).join("")}</ol>`;
+      prose.before(toc);
+      const tocLinks = $$("a", toc);
+      const syncToc = () => {
+        let cur = 0;
+        hs.forEach((h, idx) => { if (h.getBoundingClientRect().top <= 130) cur = idx; });
+        tocLinks.forEach((a, idx) => a.classList.toggle("on", idx === cur));
+      };
+      on(window, "scroll", syncToc, { passive: true });
+      syncToc();
+      on(toc, "click", (e) => {
+        const a = e.target.closest("a[href^='#']");
+        if (!a) return;
+        const t = document.getElementById(a.getAttribute("href").slice(1));
+        if (!t) return;
+        e.preventDefault();
+        window.scrollTo({ top: t.getBoundingClientRect().top + scrollY - 88, behavior: reduceMotion ? "auto" : "smooth" });
+      });
+    }
+
+    // 4. one-click copy button on code blocks
+    $$("pre", prose).forEach((pre) => {
+      if (pre.parentElement?.classList.contains("code-wrap")) return;
+      const wrap = document.createElement("div");
+      wrap.className = "code-wrap";
+      pre.replaceWith(wrap);
+      wrap.append(pre);
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "code-copy";
+      btn.textContent = "COPY";
+      btn.setAttribute("aria-label", "复制代码");
+      wrap.append(btn);
+      let timer = 0;
+      btn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(pre.textContent || "");
+          btn.textContent = "COPIED ✓";
+          btn.classList.add("ok");
+          toast("已复制代码");
+          clearTimeout(timer);
+          timer = setTimeout(() => { btn.textContent = "COPY"; btn.classList.remove("ok"); }, 1600);
+        } catch { toast("复制失败，请手动选中"); }
+      });
+    });
+  })();
+  /* ───── mobile top-bar menu (<= 900px) ───── */
+  (function mobileNav() {
+    const bar = $("#bar"), nav = $(".bar-nav", bar);
+    if (!bar || !nav) return;
+    let btn = $(".bar-menu", bar);
+    if (!btn) {
+      btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "bar-menu";
+      btn.setAttribute("aria-expanded", "false");
+      btn.setAttribute("aria-label", "打开导航菜单");
+      btn.textContent = "MENU";
+      bar.append(btn);
+    }
+    const setOpen = (v) => {
+      bar.classList.toggle("menu-open", v);
+      btn.setAttribute("aria-expanded", String(v));
+      btn.textContent = v ? "✕" : "MENU";
+    };
+    setOpen(false);
+    on(btn, "click", (e) => { e.stopPropagation(); setOpen(!bar.classList.contains("menu-open")); });
+    on(nav, "click", (e) => { if (e.target.closest("a")) setOpen(false); });
+    on(document, "click", (e) => { if (bar.classList.contains("menu-open") && !bar.contains(e.target)) setOpen(false); });
+    on(document, "keydown", (e) => { if (e.key === "Escape" && bar.classList.contains("menu-open")) setOpen(false); });
+    pageAC.signal.addEventListener("abort", () => setOpen(false), { once: true });
+  })();
+  /* ───── back-to-top button on long non-paged pages ───── */
+  (function backToTop() {
+    if ($(".pager") || $(".gtl") || $$("[data-hud]").length > 1) return;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "to-top";
+    btn.setAttribute("aria-label", "回到顶部");
+    btn.innerHTML = "▲<span>TOP</span>";
+    document.body.append(btn);
+    const sync = () => btn.classList.toggle("on", window.scrollY > 480);
+    on(window, "scroll", sync, { passive: true });
+    on(btn, "click", () => window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }));
+    sync();
+    pageAC.signal.addEventListener("abort", () => btn.remove(), { once: true });
+  })();
+  /* ───── changelog node tree on log.html: hover/click a version node to inspect its details ───── */
+  (function changelogTree() {
+    const ol = $("ol.log");
+    if (!ol) return;
+    const rows = $$("li", ol).map((li) => ({
+      ver: ($("b", li)?.textContent || "").trim(),
+      time: ($("time", li)?.textContent || "").trim(),
+      text: ($("p", li)?.textContent || "").trim(),
+      era: li.dataset.era || "更新",
+      tag: li.dataset.tag || ($("p", li)?.textContent || "").trim().slice(0, 6),
+    })).reverse(); // oldest -> newest along the tree
+    if (rows.length < 2) return;
+    const eras = [...new Set(rows.map((r) => r.era))];
+    const wrap = document.createElement("div");
+    wrap.className = "log-tree";
+    wrap.innerHTML =
+      `<div class="lt-top"><span class="lt-hint">悬停或点击节点查看更新详情</span><button type="button" class="lt-mode">切换列表视图</button></div>` +
+      `<div class="lt-map" role="list">` +
+      eras.map((era) => {
+        const items = rows.filter((r) => r.era === era);
+        return `<div class="lt-branch" role="listitem"><span class="lt-era">${escHTML(era)}</span><div class="lt-nodes">` +
+          items.map((r) => {
+            const idx = rows.indexOf(r);
+            return `<button type="button" class="lt-node${idx === rows.length - 1 ? " latest" : ""}" data-i="${idx}"><b>${escHTML(r.ver)}</b><span>${escHTML(r.tag)}</span></button>`;
+          }).join("") +
+          `</div></div>`;
+      }).join("") +
+      `</div>` +
+      `<div class="lt-card" aria-live="polite"><div class="lt-meta"><b class="lt-ver"></b><span class="lt-tag"></span><time class="lt-time"></time></div><p class="lt-text"></p></div>`;
+    ol.before(wrap);
+    ol.hidden = true;
+    const nodes = $$(".lt-node", wrap);
+    const vEl = $(".lt-ver", wrap), tagEl = $(".lt-tag", wrap), tEl = $(".lt-time", wrap), pEl = $(".lt-text", wrap);
+    let pinned = rows.length - 1;
+    function show(i) {
+      const r = rows[i];
+      if (!r) return;
+      nodes.forEach((b) => b.classList.toggle("on", +b.dataset.i === i));
+      vEl.textContent = r.ver;
+      tagEl.textContent = r.tag;
+      tEl.textContent = r.time;
+      pEl.textContent = r.text;
+    }
+    show(pinned);
+    nodes.forEach((b) => {
+      const idx = +b.dataset.i;
+      on(b, "pointerenter", () => show(idx));
+      on(b, "focus", () => show(idx));
+      on(b, "click", (e) => { e.stopPropagation(); pinned = idx; show(idx); });
+    });
+    on($(".lt-map", wrap), "pointerleave", () => show(pinned));
+    const modeBtn = $(".lt-mode", wrap);
+    on(modeBtn, "click", () => {
+      const showList = ol.hidden;
+      ol.hidden = !showList;
+      $(".lt-map", wrap).hidden = showList;
+      $(".lt-card", wrap).hidden = showList;
+      $(".lt-hint", wrap).hidden = showList;
+      modeBtn.textContent = showList ? "切换节点树" : "切换列表视图";
+    });
+    pageAC.signal.addEventListener("abort", () => { wrap.remove(); ol.hidden = false; }, { once: true });
   })();
   /* ───── visitor log: every page view is reported (except by the admin's browser);
      log.html shows the log only to the admin (key from guestbook.html#admin), the API answers 403 to everyone else ───── */
@@ -2476,6 +3851,562 @@ function initPage() {
         `<h3 class="fr-cat"><span>${escHTML(c)}</span></h3>` + FRIENDS.filter((f) => (f[5] || "其他") === c).map((f) => card(f, false)).join("")
       ).join("");
     });
+  })();
+  /* ───── Monogatari floating hanging plaques & bidirectional jump ───── */
+  (function chapterPlaques() {
+    if (window._fpCleanup) { window._fpCleanup(); window._fpCleanup = null; }
+    $$(".float-plaque").forEach((el) => el.remove());
+    const page = document.body.dataset.page || "";
+    if (page === "home") {
+      const pulse = () => {
+        const h = location.hash;
+        if (!/^#room-[a-z]+$/.test(h)) return;
+        const el = $(h);
+        if (!el) return;
+        const rooms = $("#rooms");
+        if (rooms) rooms.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+        $$(".plaque.is-target").forEach((x) => x.classList.remove("is-target"));
+        el.classList.add("is-target");
+        setTimeout(() => el.classList.remove("is-target"), 2800);
+      };
+      setTimeout(pulse, 120);
+      window.addEventListener("hashchange", pulse);
+      window._fpCleanup = () => window.removeEventListener("hashchange", pulse);
+      return;
+    }
+
+    const MAP = {
+      posts: { num: "壱", label: "随记", colorName: "橙", room: "posts", color: "#d95204", bg: "#fff4eb", fg: "#2b1305", tone: "light" },
+      about: { num: "弐", label: "档案", colorName: "青", room: "about", color: "#34c6ff", bg: "#07163a", fg: "#eaf6ff", tone: "dark" },
+      works: { num: "参", label: "作品", colorName: "赤", room: "works", color: "#ff4d52", bg: "#1a0709", fg: "#fff5f5", tone: "dark" },
+      gallery: { num: "肆", label: "相册", colorName: "紫", room: "gallery", color: "#c792ff", bg: "#140928", fg: "#f5eeff", tone: "dark" },
+      travel: { num: "伍", label: "旅途", colorName: "緑", room: "travel", color: "#0d8a5b", bg: "#eefaf4", fg: "#0a2e22", tone: "light" },
+      friends: { num: "陸", label: "友链", colorName: "黄", room: "friends", color: "#ffe047", bg: "#1c1605", fg: "#fff4b8", tone: "dark" },
+      log: { num: "柒", label: "日志", colorName: "藍", room: "log", color: "#7aa7ff", bg: "#0b1536", fg: "#eef3ff", tone: "dark" },
+      guestbook: { num: "捌", label: "留言", colorName: "白", room: "guestbook", color: "#141414", bg: "#ffffff", fg: "#141414", tone: "white" },
+    };
+    const initial = MAP[page];
+    if (!initial) return;
+
+    const a = document.createElement("a");
+    a.className = "float-plaque";
+    a.setAttribute("aria-label", `回到首页挂牌 · ${initial.label}`);
+    a.innerHTML =
+      `<span class="fp-cord" aria-hidden="true"></span>` +
+      `<span class="fp-body">` +
+      `<em class="fp-stamp" lang="ja">色彩物語</em>` +
+      `<b class="fp-num"></b>` +
+      `<span class="fp-name"></span>` +
+      `<i class="fp-ret">↩ 首页</i>` +
+      `</span>`;
+    document.body.appendChild(a);
+
+    const setPlaque = (meta) => {
+      const pkey = meta ? `${meta.room}:${meta.num}` : "";
+      if (!meta || a.dataset.pkey === pkey) return;
+      a.dataset.pkey = pkey;
+      const in4D = sessionStorage.getItem("colorai-4d-mode") === "1";
+      a.dataset.room = meta.room;
+      a.dataset.tone = meta.tone || "dark";
+      a.href = `${ROOT}index.html#room-${meta.room}`;
+      a.title = in4D ? `点击返回四维切面空间（或直接右键返回）` : `点击回到首页「${meta.num} · ${meta.colorName} · ${meta.label}」挂牌`;
+      a.style.setProperty("--pc", meta.color);
+      a.style.setProperty("--pbg", meta.bg);
+      a.style.setProperty("--pfg", meta.fg);
+      $(".fp-stamp", a).textContent = `色彩物語・${meta.colorName}`;
+      $(".fp-num", a).textContent = meta.num;
+      $(".fp-name", a).textContent = meta.label;
+      $(".fp-ret", a).textContent = in4D ? "↩ 4D" : "↩ 首页";
+      a.classList.remove("fp-swap");
+      void a.offsetWidth;
+      a.classList.add("fp-swap");
+    };
+    const on4DChange = (ev) => {
+      const r = $(".fp-ret", a);
+      if (r) r.textContent = ev.detail ? "↩ 4D" : "↩ 首页";
+    };
+    document.addEventListener("colorai:4dmode", on4DChange);
+    a.addEventListener("click", (e) => {
+      if (sessionStorage.getItem("colorai-4d-mode") === "1") {
+        e.preventDefault();
+        window.ColoraiHyper?.openOverlay({ initialDim: 1 });
+      }
+    });
+    setPlaque(initial);
+
+    // On about.html, dynamically switch the floating hanging plaque as you scroll between chapters
+    if (page === "about") {
+      const WORDS_META = { num: "黒", label: "言葉", colorName: "墨", room: "about", color: "#e5191c", bg: "#0c0c0f", fg: "#f4f1ea", tone: "dark" };
+      const CONTACT_META = { num: "縁", label: "联系", colorName: "白", room: "about", color: "#d41317", bg: "#ffffff", fg: "#161212", tone: "white" };
+      const secs = [
+        { el: $("#about"), meta: MAP.about },
+        { el: $("#works"), meta: MAP.works },
+        { el: $("#compendium"), meta: MAP.about },
+        { el: $("#travel"), meta: MAP.travel },
+        { el: $("#words"), meta: WORDS_META },
+        { el: $("#contact"), meta: CONTACT_META },
+      ].filter((x) => x.el);
+      const syncAbout = () => {
+        const mid = window.innerHeight * 0.42;
+        let pick = MAP.about;
+        for (const s of secs) {
+          const r = s.el.getBoundingClientRect();
+          if (r.top <= mid) pick = s.meta;
+        }
+        setPlaque(pick);
+      };
+      syncAbout();
+      const onScroll = () => syncAbout();
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window._fpCleanup = () => {
+        window.removeEventListener("scroll", onScroll);
+        document.removeEventListener("colorai:4dmode", on4DChange);
+        a.remove();
+      };
+    } else {
+      window._fpCleanup = () => {
+        document.removeEventListener("colorai:4dmode", on4DChange);
+        a.remove();
+      };
+    }
+  })();
+  /* ───── 4D Tesseract loader & global top-bar trigger ───── */
+  (function hyperMount() {
+    const ensureHyper = (cb) => {
+      if (window.ColoraiHyper) { cb?.(); return; }
+      if (!document.querySelector('script[data-hyper]')) {
+        const s = document.createElement("script");
+        s.src = `${ROOT}assets/hypercube.js`;
+        s.dataset.hyper = "1";
+        s.onload = () => { cb?.(); };
+        document.head.appendChild(s);
+      } else if (cb) {
+        const t = setInterval(() => { if (window.ColoraiHyper) { clearInterval(t); cb(); } }, 60);
+      }
+    };
+    const bar = $("#bar");
+    const in4D = sessionStorage.getItem("colorai-4d-mode") === "1";
+    document.body.classList.toggle("mode-4d", in4D);
+    if (in4D) ensureHyper();
+    if (bar && !$(".bar-4d", bar)) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "bar-4d";
+      btn.title = "进入新版四维空间交互模式 (快捷键 T)";
+      btn.setAttribute("aria-label", "进入新版四维空间交互模式");
+      btn.innerHTML = "<i>❖</i><span>4D</span>";
+      btn.addEventListener("click", () => ensureHyper(() => window.ColoraiHyper?.openOverlay({ initialDim: sessionStorage.getItem("colorai-4d-mode") === "1" ? 1 : 0.5 })));
+      const cal = $(".bar-cal", bar);
+      if (cal) bar.insertBefore(btn, cal);
+      else bar.appendChild(btn);
+    }
+    if (!window._hyperKeyBound) {
+      window._hyperKeyBound = true;
+      window.addEventListener("keydown", (e) => {
+        if (e.metaKey || e.ctrlKey || e.altKey) return;
+        const tag = (e.target?.tagName || "").toLowerCase();
+        if (tag === "input" || tag === "textarea" || e.target?.isContentEditable) return;
+        if (e.key === "t" || e.key === "T") {
+          e.preventDefault();
+          ensureHyper(() => window.ColoraiHyper?.openOverlay({ initialDim: 0.5 }));
+        }
+      });
+      // Persistent 4D Mode: right-clicking on ANY page entered from 4D pulls you right back into the 4D slice space instead of old linear history!
+      window.addEventListener("contextmenu", (e) => {
+        if (e.shiftKey || document.getElementById("hyper-overlay")) return;
+        if (sessionStorage.getItem("colorai-4d-mode") !== "1") return;
+        if (document.querySelector("dialog[open]") || $("#hud.open")) return;
+        if (e.target.closest("input, textarea, a, img") && window.getSelection()?.toString()) return;
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        ensureHyper(() => window.ColoraiHyper?.openOverlay({ initialDim: 1 }));
+      }, true);
+      // Clicking "00 Home" exits 4D mode cleanly back to classic homepage
+      document.addEventListener("click", (e) => {
+        const homeLink = e.target.closest('a[data-page="home"], .bar-logo');
+        if (homeLink && sessionStorage.getItem("colorai-4d-mode") === "1") {
+          sessionStorage.removeItem("colorai-4d-mode");
+          document.body.classList.remove("mode-4d");
+        }
+      }, true);
+    }
+  })();
+  /* ───── Site-wide interconnected micro-interactions ───── */
+  (function siteInteractions() {
+    if (window._interClean) { window._interClean(); window._interClean = null; }
+    const offs = [];
+    const on = (el, ev, fn, opt) => {
+      if (!el) return;
+      el.addEventListener(ev, fn, opt);
+      offs.push(() => el.removeEventListener(ev, fn, opt));
+    };
+
+    // 1. Top-bar calendar (.bar-cal): interactive on every page (cycles hero scene on home, shows lunar/time info elsewhere)
+    const barCal = $(".bar-cal");
+    if (barCal) {
+      barCal.setAttribute("role", "button");
+      barCal.setAttribute("tabindex", "0");
+      barCal.title = document.body.dataset.page === "home" ? "点一下切换首页时段场景" : "查看今日月相与时刻";
+      const actCal = (e) => {
+        e?.stopPropagation?.();
+        const heroCal = $(".hero .calendar");
+        if (heroCal) { heroCal.click(); return; }
+        const d = $("[data-cal-date]", barCal)?.textContent || "";
+        const day = $("[data-cal-day]", barCal)?.textContent || "";
+        const h = new Date().getHours();
+        const slot = h === 0 ? "影時間" : h < 8 ? "早朝" : h < 12 ? "午前" : h < 16 ? "午後" : h < 19 ? "放課後" : "夜";
+        toast(`${d} ${day} · ${slot} · 按 T 进入四维空间`);
+      };
+      on(barCal, "click", actCal);
+      on(barCal, "keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); actCal(); } });
+    }
+
+    // 2. Bottom-right HUD (#hud): expandable quick-jump chapter drawer
+    const hud = $("#hud");
+    if (hud) {
+      $(".hud-menu", hud)?.remove();
+      $(".hud-arrow", hud)?.remove();
+      hud.classList.remove("open", "has-menu");
+      hud.removeAttribute("aria-hidden");
+      hud.setAttribute("role", "button");
+      hud.setAttribute("tabindex", "0");
+      const secs = $$("[data-hud]");
+      if (secs.length >= 2) {
+        const ZH_FALLBACK = {
+          Title: "首页", Recent: "最近", Rooms: "色彩挂牌",
+          Profile: "人物档案", Journey: "轨迹", Works: "作品",
+          Omikuji: "御神签", Oracle: "御神签", Compendium: "御神签", Travel: "旅途",
+          Words: "文字", Contact: "联系",
+        };
+        hud.classList.add("has-menu");
+        hud.setAttribute("aria-haspopup", "menu");
+        hud.setAttribute("aria-expanded", "false");
+        hud.title = "点击展开本页目录，快速跳转";
+
+        const arrow = document.createElement("span");
+        arrow.className = "hud-arrow";
+        arrow.setAttribute("aria-hidden", "true");
+        arrow.textContent = "▴";
+        const progEl = $(".hud-prog", hud);
+        if (progEl) hud.insertBefore(arrow, progEl);
+        else hud.appendChild(arrow);
+
+        const menu = document.createElement("div");
+        menu.className = "hud-menu";
+        menu.id = "hud-menu";
+        menu.setAttribute("role", "menu");
+        menu.hidden = true;
+
+        const hd = document.createElement("div");
+        hd.className = "hud-menu-hd";
+        hd.innerHTML = `<span>CHAPTERS · ${String(secs.length).padStart(2, "0")}</span><small>点击直达</small>`;
+        menu.appendChild(hd);
+
+        const curIdx = () => {
+          let k = 0;
+          const vh = window.innerHeight;
+          secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= vh * 0.4) k = i; });
+          return k;
+        };
+
+        const activeNow = curIdx();
+        secs.forEach((sec, i) => {
+          const en = sec.dataset.hud || `Section ${i}`;
+          const tagEl = $(".sec-tag", sec);
+          let zh = ZH_FALLBACK[en] || "";
+          if (tagEl) {
+            const raw = Array.from(tagEl.childNodes)
+              .filter((n) => n.nodeType === 3)
+              .map((n) => n.textContent.trim())
+              .join("")
+              .trim();
+            if (raw) zh = raw;
+          }
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "hud-item" + (i === activeNow ? " on" : "");
+          btn.setAttribute("role", "menuitem");
+          btn.dataset.i = String(i);
+          btn.innerHTML =
+            `<span class="hud-item-no">${String(i).padStart(2, "0")}</span>` +
+            `<span class="hud-item-label"><b>${en}</b>${zh ? `<small>${zh}</small>` : ""}</span>` +
+            `<span class="hud-item-dot" aria-hidden="true">◆</span>`;
+          on(btn, "click", (e) => {
+            e.stopPropagation();
+            setOpen(false);
+            sec.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+          });
+          menu.appendChild(btn);
+        });
+        hud.appendChild(menu);
+
+        const setOpen = (v) => {
+          hud.classList.toggle("open", v);
+          hud.setAttribute("aria-expanded", String(v));
+          menu.hidden = !v;
+          if (v) {
+            const cur = curIdx();
+            $$(".hud-item", menu).forEach((b, i) => b.classList.toggle("on", i === cur));
+          }
+        };
+
+        on(menu, "click", (e) => e.stopPropagation());
+        on(hud, "click", (e) => {
+          e.stopPropagation();
+          setOpen(menu.hidden);
+        });
+        on(hud, "keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            if (e.target === hud) { e.preventDefault(); setOpen(menu.hidden); }
+          } else if (e.key === "Escape" && !menu.hidden) {
+            e.preventDefault();
+            setOpen(false);
+            hud.focus();
+          }
+        });
+        on(document, "click", (e) => {
+          if (!menu.hidden && !hud.contains(e.target)) setOpen(false);
+        });
+        on(document, "keydown", (e) => {
+          if (e.key === "Escape" && !menu.hidden) setOpen(false);
+        });
+        offs.push(() => {
+          menu.remove();
+          arrow.remove();
+          hud.classList.remove("open", "has-menu");
+          hud.removeAttribute("aria-haspopup");
+          hud.removeAttribute("aria-expanded");
+        });
+      } else {
+        hud.title = "点击回到顶部";
+        const actHud = (e) => {
+          e?.stopPropagation?.();
+          window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+        };
+        on(hud, "click", actHud);
+        on(hud, "keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); actHud(); } });
+      }
+    }
+
+    // 3. Homepage Recent quote (.now-q): click to cycle through all QUOTES!
+    const nowQ = $(".now-q");
+    if (nowQ && QUOTES.length) {
+      nowQ.setAttribute("role", "button");
+      nowQ.setAttribute("tabindex", "0");
+      nowQ.title = "点一下换一句碎碎念";
+      let qi = Math.floor(Math.random() * QUOTES.length);
+      const nextQuote = (e) => {
+        e?.stopPropagation?.();
+        qi = (qi + 1) % QUOTES.length;
+        const q = QUOTES[qi];
+        nowQ.style.opacity = "0";
+        setTimeout(() => {
+          nowQ.textContent = q.text.replace(/\n/g, " ");
+          nowQ.style.opacity = "1";
+        }, 140);
+      };
+      on(nowQ, "click", nextQuote);
+      on(nowQ, "keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); nextQuote(); } });
+    }
+
+    // 4. Archive #about: interactive Social Stats rows <-> Radar SVG vertex highlight + witty notes
+    const statNotes = [
+      "知识 Lv.5 Erudite — 电气工程 × 日语 N2 × 偶尔跨界写代码",
+      "胆量 Lv.4 Dauntless — 一个人去重庆、日本巡礼、电赛四天三夜",
+      "技巧 Lv.4 Masterful — 画 PCB、调三相逆变、写 Verilog 贪吃蛇",
+      "温柔 Lv.5 Angelic — 做过图书馆志愿者，喜欢记住路过的每座城",
+      "魅力 Lv.5 Debonair — 话不多但很乐意聊，随时欢迎来信",
+    ];
+    const radarSvg = $("#radar");
+    const shapePoly = radarSvg ? $(".shape", radarSvg) : null;
+    if (radarSvg && shapePoly && !$$(".pt", radarSvg).length) {
+      const ptsAttr = (shapePoly.getAttribute("points") || "").trim().split(/\s+/);
+      for (const pair of ptsAttr) {
+        const [cx, cy] = pair.split(",");
+        if (!cx || !cy) continue;
+        const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        c.setAttribute("class", "pt");
+        c.setAttribute("cx", cx);
+        c.setAttribute("cy", cy);
+        c.setAttribute("r", "3.5");
+        radarSvg.appendChild(c);
+      }
+    }
+    const rankItems = $$("#st-ranks li");
+    const radarPts = $$("#radar .pt");
+    rankItems.forEach((li, idx) => {
+      li.classList.add("st-interactive");
+      li.setAttribute("tabindex", "0");
+      const hl = (active) => {
+        const pt = radarPts[idx];
+        if (pt) {
+          pt.setAttribute("r", active ? "6.5" : "3.5");
+          pt.style.fill = active ? "#34c6ff" : "#fff";
+        }
+        li.classList.toggle("hi", active);
+      };
+      on(li, "mouseenter", () => hl(true));
+      on(li, "mouseleave", () => hl(false));
+      on(li, "click", (e) => { e.stopPropagation(); hl(true); toast(statNotes[idx] || ""); });
+      on(li, "keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toast(statNotes[idx] || ""); } });
+    });
+
+    // 5. Archive #about: Keyword cards -> jump directly to linked proof sections
+    const keyTargets = ["#works", "#journey", "#travel"];
+    const keyHints = ["前往 02.2 作品 →", "前往 02.1 轨迹 →", "前往 02.4 旅途 →"];
+    $$("#about .key").forEach((card, idx) => {
+      const target = keyTargets[idx];
+      if (!target) return;
+      card.classList.add("key-link");
+      card.setAttribute("role", "button");
+      card.setAttribute("tabindex", "0");
+      card.title = keyHints[idx];
+      const jump = (e) => {
+        e?.stopPropagation?.();
+        const el = $(target);
+        if (el) el.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+      };
+      on(card, "click", jump);
+      on(card, "keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); jump(); } });
+    });
+
+    // 6. Archive #about: Spec grid cells -> copy alias or jump to travel/works
+    $$("#about .spec > div").forEach((cell) => {
+      const k = $("dt", cell)?.textContent?.trim().toLowerCase() || "";
+      const v = $("dd", cell)?.textContent?.trim() || "";
+      cell.classList.add("spec-link");
+      cell.setAttribute("role", "button");
+      cell.setAttribute("tabindex", "0");
+      const act = async (e) => {
+        e?.stopPropagation?.();
+        if (k === "alias") {
+          try { await navigator.clipboard.writeText(`Colorai · ${v}`); toast(`已复制名号：Colorai · ${v}`); }
+          catch { toast(`Colorai · ${v}`); }
+        } else if (k === "now" || k === "next") {
+          $("#travel")?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+          toast(k === "now" ? "当前坐标：长沙 · 湖南大学" : "下一站：2027 回到广东");
+        } else {
+          $("#works")?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+        }
+      };
+      on(cell, "click", act);
+      on(cell, "keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); act(); } });
+    });
+
+    // 7. Section vertical tags (.sec-tag): click to copy direct section link
+    $$(".sec-tag").forEach((tag) => {
+      tag.classList.add("tag-btn");
+      tag.title = "点击复制本节直达链接";
+      on(tag, "click", async (e) => {
+        e.stopPropagation();
+        const sec = tag.closest("section[id]");
+        const url = sec ? `${location.origin}${location.pathname}#${sec.id}` : location.href;
+        try { await navigator.clipboard.writeText(url); toast("已复制本节链接"); }
+        catch { toast(url); }
+      });
+    });
+
+    // 8. Contact topic chips (#contact .topics li): click to copy ready-to-send email subject
+    $$("#contact .topics li").forEach((chip) => {
+      chip.classList.add("topic-btn");
+      chip.setAttribute("role", "button");
+      chip.setAttribute("tabindex", "0");
+      chip.title = "点一下复制话题并准备发信";
+      const t = chip.textContent.trim();
+      const act = async (e) => {
+        e?.stopPropagation?.();
+        try { await navigator.clipboard.writeText(`${EMAIL}（想聊：${t}）`); toast(`已复制话题「${t}」与邮箱`); }
+        catch { toast(`欢迎来信聊「${t}」：${EMAIL}`); }
+      };
+      on(chip, "click", act);
+      on(chip, "keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); act(); } });
+    });
+
+    window._interClean = () => offs.forEach((fn) => fn());
+  })();
+  /* ───── Reading post: dynamic per-post blurred location photo backdrop (crossfades as you scroll through photos) ───── */
+  (function postBackdrop() {
+    $$(".post-bg").forEach((n) => n.remove());
+    document.body.classList.remove("has-post-bg");
+    if (!document.body.classList.contains("reading")) return;
+    const post = $("article.post");
+    if (!post) return;
+
+    const FALLBACKS = {
+      "sst-cell": `${ROOT}assets/photos/bench.webp`,
+      "vga-snake": `${ROOT}assets/photos/board.webp`,
+    };
+    const slug = (location.pathname.split("/").pop() || "").replace(/\.html?$/i, "");
+    const imgs = $$(".prose img[src]", post).filter((im) => !/\.svg(\?|$)/i.test(im.getAttribute("src") || ""));
+    const firstSrc = imgs[0]?.currentSrc || imgs[0]?.src || FALLBACKS[slug] || `${ROOT}assets/photos/t-shibuya-sky.webp`;
+    if (!firstSrc) return;
+
+    const wrap = document.createElement("div");
+    wrap.className = "post-bg";
+    wrap.setAttribute("aria-hidden", "true");
+    wrap.innerHTML = `<div class="pbg-layer"></div><div class="pbg-layer"></div>`;
+    document.body.insertBefore(wrap, document.body.firstChild);
+    document.body.classList.add("has-post-bg");
+
+    const layers = $$(".pbg-layer", wrap);
+    let slot = 0, currentSrc = "";
+    const showBg = (url) => {
+      if (!url || url === currentSrc) return;
+      currentSrc = url;
+      const next = 1 - slot;
+      layers[next].style.backgroundImage = `url("${url.replace(/"/g, '\\"')}")`;
+      layers[next].classList.add("on");
+      layers[slot].classList.remove("on");
+      slot = next;
+    };
+    showBg(firstSrc);
+
+    let io = null;
+    if (imgs.length > 1 && "IntersectionObserver" in window) {
+      io = new IntersectionObserver((entries) => {
+        for (const e of entries) {
+          if (e.isIntersecting) {
+            const s = e.target.currentSrc || e.target.src;
+            if (s) showBg(s);
+          }
+        }
+      }, { rootMargin: "-22% 0px -42% 0px", threshold: 0.05 });
+      imgs.forEach((im) => io.observe(im));
+    }
+
+    // Auto-hide top bar (#bar) while stationary on reading posts; reveal on scroll or top-edge hover
+    const bar = $("#bar");
+    let hideTimer = 0;
+    let barHover = false;
+    const armHide = (ms = 1800) => {
+      clearTimeout(hideTimer);
+      if (!bar || barHover) return;
+      hideTimer = setTimeout(() => { if (!barHover) bar.classList.add("bar-hidden"); }, ms);
+    };
+    const showBar = () => {
+      if (!bar) return;
+      bar.classList.remove("bar-hidden");
+      armHide(1800);
+    };
+    if (bar) {
+      bar.classList.add("bar-hidden");
+      on(window, "scroll", showBar, { passive: true });
+      on(bar, "pointerenter", () => { barHover = true; clearTimeout(hideTimer); bar.classList.remove("bar-hidden"); });
+      on(bar, "pointerleave", () => { barHover = false; armHide(1200); });
+      on(bar, "focusin", () => { barHover = true; clearTimeout(hideTimer); bar.classList.remove("bar-hidden"); });
+      on(bar, "focusout", () => { barHover = false; armHide(1200); });
+      on(window, "pointermove", (e) => {
+        if (e.clientY <= 56 && bar.classList.contains("bar-hidden")) showBar();
+      }, { passive: true });
+    }
+
+    pageAC.signal.addEventListener("abort", () => {
+      io?.disconnect();
+      clearTimeout(hideTimer);
+      bar?.classList.remove("bar-hidden");
+      wrap.remove();
+      document.body.classList.remove("has-post-bg");
+    }, { once: true });
   })();
   adminTools();
 }

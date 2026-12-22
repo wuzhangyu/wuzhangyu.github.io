@@ -27,7 +27,7 @@ Colorai（木纹刀 / 岉雨）的个人站。纯静态（HTML + CSS + JS），�
 1. 复制 `posts/` 里任意一篇，改文件名（比如 `posts/new-post.html`），改 `<title>`、`data-post`、标题、日期、标签和正文。
 2. 在 `script.js` 顶部的 `POSTS` 里加一行，`id` 和文件名一致。越新的放越前面。首页、随记列表、标签和文章底部的上一篇 / 下一篇都读这里。
 
-现有的八篇是根据站上已有的信息整理的草稿，语气和细节请按自己的想法改写。
+现有的十篇随记已按站上信息整理好，语气和细节随时可以继续改写。
 
 ## 修改内容
 
@@ -54,4 +54,4 @@ Persona 系列、首页和友链页的像素画、点歌窗口里的音乐，版
 
 ## 部署
 
-线上：https://coloraiyu.pages.dev/ （Cloudflare Pages）。运行 `tools\publish.ps1` 上传，同时推一份到 GitHub 仓库备份。留言板和「问 AI」是 Cloudflare Pages Functions（`cloudflare/`），留言存在 Cloudflare D1 数据库 `coloraiyu`，AI 用 Workers AI。
+线上：https://coloraiyu.pages.dev/ （Cloudflare Pages）。运行 `tools\publish.ps1` 上传，同时推一份到 GitHub 仓库备份。上传前它会自动生成相册缩略图（`tools/make-thumbs.py`）和 sitemap / RSS / 分享卡片（`tools/build-meta.mjs`）。留言板和「问 AI」是 Cloudflare Pages Functions（`cloudflare/`），留言存在 Cloudflare D1 数据库 `coloraiyu`，AI 用 Workers AI。

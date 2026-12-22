@@ -9,6 +9,14 @@ $env:PATH += ";C:\Program Files\GitHub CLI"
 $src = Split-Path $PSScriptRoot -Parent
 $skip = ".git", ".cursor", ".vscode", ".gitignore", ".wrangler"
 
+# Album thumbnails (needs Python + Pillow; skipped with a warning if missing), then sitemap / RSS / share cards.
+if (Get-Command python -ErrorAction SilentlyContinue) {
+  python -W ignore (Join-Path $PSScriptRoot "make-thumbs.py")
+  if ($LASTEXITCODE) { Write-Warning "make-thumbs.py failed (pip install pillow?). Album keeps using full-size photos for new ones." }
+} else { Write-Warning "Python not found: new album photos get no thumbnail." }
+node (Join-Path $PSScriptRoot "build-meta.mjs")
+if ($LASTEXITCODE) { throw "build-meta.mjs failed." }
+
 # Pages wants: wrangler.toml + functions/ (guestbook and AI APIs) next to public/ (the static site).
 $dist = Join-Path $env:TEMP "colorai-dist"
 if (Test-Path $dist) { Remove-Item $dist -Recurse -Force }

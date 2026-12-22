@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="460" viewBox="0 0 280 460" fill="none">
+  <!-- Monogatari dusk utility pole / transmission tower + version ticks (Log) -->
+  <!-- Concentric radio ripples -->
+  <circle cx="148" cy="112" r="40" stroke="#141414" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="148" cy="112" r="76" stroke="#141414" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="148" cy="112" r="8" fill="#ff7a00"/>
+  <!-- Stark SHAFT utility tower -->
+  <g stroke="#141414" stroke-width="3" stroke-linecap="square">
+    <line x1="148" y1="68" x2="106" y2="430"/>
+    <line x1="148" y1="68" x2="190" y2="430"/>
+    <!-- cross arms -->
+    <line x1="78" y1="112" x2="218" y2="112" stroke-width="4"/>
+    <line x1="62" y1="164" x2="234" y2="164" stroke-width="4"/>
+    <line x1="94" y1="216" x2="202" y2="216" stroke-width="3"/>
+    <!-- lattice bracing -->
+    <line x1="132" y1="216" x2="174" y2="286" stroke-width="2"/>
+    <line x1="164" y1="216" x2="122" y2="286" stroke-width="2"/>
+    <line x1="122" y1="286" x2="182" y2="366" stroke-width="2"/>
+    <line x1="174" y1="286" x2="114" y2="366" stroke-width="2"/>
+    <line x1="114" y1="366" x2="186" y2="366" stroke-width="2.5"/>
+  </g>
+  <!-- Sweeping power lines -->
+  <path d="M12 128 Q45 148 78 112" stroke="#141414" stroke-width="1.5" stroke-opacity="0.55"/>
+  <path d="M218 112 Q248 148 272 134" stroke="#141414" stroke-width="1.5" stroke-opacity="0.55"/>
+  <path d="M10 184 Q36 206 62 164" stroke="#ff7a00" stroke-width="1.8"/>
+  <!-- vertical seal -->
+  <rect x="28" y="34" width="34" height="88" fill="#141414"/>
+  <text x="45" y="68" text-anchor="middle" fill="#ffe330" font-family="serif" font-size="18" font-weight="900">録</text>
+  <text x="45" y="102" text-anchor="middle" fill="#ff7a00" font-family="monospace" font-size="11" font-weight="700">v12</text>
+</svg>

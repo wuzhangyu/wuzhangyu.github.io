@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="460" viewBox="0 0 280 460" fill="none">
+  <!-- Monogatari Torii + Enoden railway perspective motif (Travel) -->
+  <!-- Sun disc -->
+  <circle cx="140" cy="158" r="68" fill="#0d57e6" fill-opacity="0.14" stroke="#0d57e6" stroke-width="1.5"/>
+  <!-- Minimalist Torii gate -->
+  <path d="M36 144 Q140 158 244 144 L238 162 Q140 174 42 162 Z" fill="#0a1d52"/>
+  <rect x="58" y="182" width="164" height="12" fill="#0a1d52"/>
+  <rect x="82" y="156" width="16" height="148" fill="#0a1d52"/>
+  <rect x="182" y="156" width="16" height="148" fill="#0a1d52"/>
+  <rect x="132" y="160" width="16" height="24" fill="#d41317"/>
+  <!-- Converging railway lines below -->
+  <line x1="30" y1="304" x2="250" y2="304" stroke="#0a1d52" stroke-width="2.5"/>
+  <line x1="120" y1="304" x2="48" y2="432" stroke="#0a1d52" stroke-width="2.5"/>
+  <line x1="160" y1="304" x2="232" y2="432" stroke="#0a1d52" stroke-width="2.5"/>
+  <line x1="108" y1="326" x2="172" y2="326" stroke="#0d57e6" stroke-width="2"/>
+  <line x1="94" y1="352" x2="186" y2="352" stroke="#0d57e6" stroke-width="2.5"/>
+  <line x1="78" y1="382" x2="202" y2="382" stroke="#0a1d52" stroke-width="3"/>
+  <line x1="60" y1="414" x2="220" y2="414" stroke="#0a1d52" stroke-width="3.5"/>
+  <!-- vertical seal -->
+  <rect x="210" y="28" width="34" height="88" fill="#0a1d52"/>
+  <text x="227" y="62" text-anchor="middle" fill="#eaf6ff" font-family="serif" font-size="18" font-weight="900">伍</text>
+  <text x="227" y="96" text-anchor="middle" fill="#34c6ff" font-family="serif" font-size="13" font-weight="700">旅</text>
+</svg>

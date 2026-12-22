@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Colorai 的随记</title>
+    <link>https://coloraiyu.pages.dev/posts/</link>
+    <atom:link href="https://coloraiyu.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Colorai（木纹刀 / 岉雨）的随记：旅行、做过的板子、听过的歌。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 01 Oct 2026 04:00:00 GMT</lastBuildDate>
+    <image><url>https://coloraiyu.pages.dev/assets/og.jpg</url><title>Colorai 的随记</title><link>https://coloraiyu.pages.dev/</link></image>
+    <item>
+      <title>维港，十月一日</title>
+      <link>https://coloraiyu.pages.dev/posts/hongkong-2026</link>
+      <guid isPermaLink="true">https://coloraiyu.pages.dev/posts/hongkong-2026</guid>
+      <pubDate>Thu, 01 Oct 2026 04:00:00 GMT</pubDate>
+      <category>旅行</category>
+      <category>香港</category>
+      <description>去香港听刺团，第二天去了 M+ 看海。</description>
+      <content:encoded><![CDATA[<p>9 月 30 日，在亚洲国际博览中心听了 TOGENASHI TOGEARI 的演唱会。</p>
+<div class="pair"><figure><img src="https://coloraiyu.pages.dev/assets/photos/hk-stage.webp" width="1600" height="1200" decoding="async" alt="开场前的舞台"><figcaption>开场前的舞台</figcaption></figure><figure><img src="https://coloraiyu.pages.dev/assets/photos/hk-toge.webp" width="1600" height="1200" decoding="async" alt="TOGENASHI TOGEARI"><figcaption>TOGENASHI TOGEARI</figcaption></figure></div>
+<p>第二天去了 M+，从那里看出去是一整片维港。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/hk-mplus-light.webp" width="1200" height="1600" decoding="async" alt="M+ 展厅里的光"><figcaption>M+ 展厅里的光</figcaption></figure>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/j-harbour-day.webp" width="1400" height="1050" decoding="async" alt="从 M+ 看出去的维港"><figcaption>从 M+ 看出去的维港</figcaption></figure>
+<p>晚上又去海边看了一次。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/j-harbour-night.webp" width="1400" height="1050" decoding="async" alt="2026.10.01 · 维港的夜"><figcaption>2026.10.01 · 维港的夜</figcaption></figure>]]></content:encoded>
+    </item>
+    <item>
+      <title>北京五天</title>
+      <link>https://coloraiyu.pages.dev/posts/beijing-2026</link>
+      <guid isPermaLink="true">https://coloraiyu.pages.dev/posts/beijing-2026</guid>
+      <pubDate>Fri, 03 Jul 2026 04:00:00 GMT</pubDate>
+      <category>旅行</category>
+      <category>北京</category>
+      <description>故宫、颐和园、国贸，还有天安门。</description>
+      <content:encoded><![CDATA[<p>7 月 2 日晚上落地大兴，在北京待了五天。</p>
+<p>第二天一早去故宫。太和殿前的广场比想象中大很多，乾清宫里挂着「正大光明」。</p>
+<div class="pair"><figure><img src="https://coloraiyu.pages.dev/assets/photos/bj-taihe.webp" width="1600" height="1200" decoding="async" alt="太和殿"><figcaption>太和殿</figcaption></figure><figure><img src="https://coloraiyu.pages.dev/assets/photos/bj-qianqing.webp" width="1600" height="1200" decoding="async" alt="正大光明"><figcaption>正大光明</figcaption></figure></div>
+<p>7 月 4 日去颐和园，沿着湖走了一下午，又爬到高处看昆明湖。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/bj-summer.webp" width="1600" height="1200" decoding="async" alt="2026.07.04 · 颐和园"><figcaption>2026.07.04 · 颐和园</figcaption></figure>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/bj-kunming.webp" width="1600" height="1200" decoding="async" alt="2026.07.04 · 从高处看昆明湖"><figcaption>2026.07.04 · 从高处看昆明湖</figcaption></figure>
+<p>傍晚去了国贸，央视大楼和中国尊都在附近。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/bj-cctv.webp" width="1600" height="1200" decoding="async" alt="2026.07.04 · 国贸"><figcaption>2026.07.04 · 国贸</figcaption></figure>
+<p>7 月 5 日去了天安门，第二天回长沙。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/bj-tiananmen.webp" width="1600" height="1200" decoding="async" alt="2026.07.05 · 天安门"><figcaption>2026.07.05 · 天安门</figcaption></figure>]]></content:encoded>
+    </item>
+    <item>
+      <title>发那科写的马到成功</title>
+      <link>https://coloraiyu.pages.dev/posts/mago-2026</link>
+      <guid isPermaLink="true">https://coloraiyu.pages.dev/posts/mago-2026</guid>
+      <pubDate>Thu, 01 Jan 2026 04:00:00 GMT</pubDate>
+      <category>广汽埃安</category>
+      <category>机器人</category>
+      <description>不是我写的，是我操作机械臂写的。</description>
+      <content:encoded><![CDATA[<p>2026 年 1 月，在广汽埃安。</p>
+<p>这四个字不是我写的，是我操作一台发那科机器人写的。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/fanuc-mago.webp" width="1400" height="1050" decoding="async" alt="发那科机器人写的马到成功"><figcaption>2026.01 · 广汽埃安，发那科写的「马到成功」</figcaption></figure>]]></content:encoded>
+    </item>
+    <item>
+      <title>VGA 贪吃蛇踩过的坑</title>
+      <link>https://coloraiyu.pages.dev/posts/vga-snake</link>
+      <guid isPermaLink="true">https://coloraiyu.pages.dev/posts/vga-snake</guid>
+      <pubDate>Mon, 01 Dec 2025 04:00:00 GMT</pubDate>
+      <category>FPGA</category>
+      <category>课程设计</category>
+      <description>黑屏、虚影、开局即撞墙。</description>
+      <content:encoded><![CDATA[<p>数字电路课设做的是 DE2-115 上的 VGA 贪吃蛇。640×480@60Hz，25MHz 像素时钟，没有用显存，每个像素按扫描坐标现算颜色。蛇身是 128 节的寄存器数组，吃一颗豆子长 4 节，越长走得越快。豆子数量用 SW[4:2] 在 1 到 8 之间调。</p>
+<p>记几个坑，免得下次再踩。</p>
+<h2>黑屏</h2>
+<p>行场时序都对，屏幕就是不亮。最后发现是 DE2-115 的 <code>VGA_BLANK_N</code> 没拉高，视频 DAC 一直处在消隐状态。一行解决：</p>
+<pre><span class="k">assign</span> VGA_BLANK_N = <span class="n">1'b1</span>;</pre>
+<h2>噪点和虚影</h2>
+<p>蛇一长画面就开始花。128 次坐标比较串成的组合逻辑太长，一个像素时钟走不完。RGB 输出前加一级寄存器打拍，画面就干净了。</p>
+<h2>开局即撞墙</h2>
+<p>复位之后蛇马上开始走，人还没反应过来就撞墙了。加了一个 <code>game_started</code> 待机状态，按下方向键才开局。</p>
+<h2>豆子数量乱跳</h2>
+<p>拨码开关一抖，豆子数就跟着闪。SW 的输入先锁存、去抖，再给逻辑用。</p>
+<h2>顺手记一下</h2>
+<p>渲染优先级是：分数 &gt; 蛇头 &gt; 蛇身 &gt; 豆子 &gt; 背景。棋盘格背景只要一句 <code>x[5] ^ y[5]</code>。</p>
+<pre><span class="k">always</span> @(<span class="k">posedge</span> move_tick) <span class="k">begin</span>
+    <span class="k">for</span> (i = <span class="n">127</span>; i &gt; <span class="n">0</span>; i = i - <span class="n">1</span>) <span class="k">begin</span>
+        snake_x[i] &lt;= snake_x[i-<span class="n">1</span>];
+        snake_y[i] &lt;= snake_y[i-<span class="n">1</span>];
+    <span class="k">end</span>
+<span class="k">end</span></pre>]]></content:encoded>
+    </item>
+    <item>
+      <title>电赛那四天三夜</title>
+      <link>https://coloraiyu.pages.dev/posts/nuedc-2025</link>
+      <guid isPermaLink="true">https://coloraiyu.pages.dev/posts/nuedc-2025</guid>
+      <pubDate>Fri, 01 Aug 2025 04:00:00 GMT</pubDate>
+      <category>电赛</category>
+      <category>硬件</category>
+      <description>一块三相逆变主板，从画板到调通。</description>
+      <content:encoded><![CDATA[<p>2025 年电赛做的是 A 题：能量回馈的变流器负载试验装置。一台 DC-AC 逆变器输出三相电，另一台 AC-DC 再把电整流回直流母线。能量绕一圈回来，直流电源只用补上损耗。</p>
+<p>我是项目负责人，画了三相逆变主板和 EMI 板的原理图与 PCB，板级调试也是我在做。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/board.webp" width="1400" height="1050" decoding="async" alt="三相逆变主板，接上驱动和采样，准备上电"><figcaption>三相逆变主板，接上驱动和采样，准备上电</figcaption></figure>
+<h2>结果</h2>
+<table>
+<tr><th>指标</th><th>题目要求</th><th>我们</th></tr>
+<tr><td>输出 THD</td><td>≤ 2%</td><td><b>&lt; 0.3%</b></td></tr>
+<tr><td>直流电源输出功率（I1 = 2A）</td><td>越小越好</td><td><b>&lt; 5 W</b></td></tr>
+<tr><td>输出频率</td><td>20–100Hz，步进 1Hz</td><td>满足</td></tr>
+</table>
+<h2>主板上的东西</h2>
+<ul>
+<li>三路 UCC21520 隔离双通道驱动，带六颗 100V / 4.2mΩ 的 MOSFET</li>
+<li>门极 6.8Ω 电阻，SS34 加速关断，RS1JG 做自举</li>
+<li>母线 3×1000µF / 63V，输出 3×470µH / 10A 滤波电感</li>
+<li>LM5017 从母线取电做辅助电源</li>
+<li>EMI 板：三相共模电感加 X2 安规电容；CKSR 霍尔电流传感器和 ZMPT101B 电压互感器做采样</li>
+</ul>
+<p>动手画板之前，先在 Simulink 里把三相 SPWM 逆变、PQ 控制的 PWM 整流回馈、逆变加整流的联合模型都跑了一遍。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/bench.webp" width="1400" height="1050" decoding="async" alt="比赛那几天的实验台"><figcaption>比赛那几天的实验台</figcaption></figure>]]></content:encoded>
+    </item>
+    <item>
+      <title>为什么把 cell 换成四电平</title>
+      <link>https://coloraiyu.pages.dev/posts/sst-cell</link>
+      <guid isPermaLink="true">https://coloraiyu.pages.dev/posts/sst-cell</guid>
+      <pubDate>Wed, 01 Jan 2025 04:00:00 GMT</pubDate>
+      <category>电力电子</category>
+      <category>课题组</category>
+      <description>开关反而多了，省下来的是浮地驱动。</description>
+      <content:encoded><![CDATA[<p>在课题组跟的是电力电子变压器（SST）的前级。SST 用中高频的电力电子变换加中频隔离，替掉笨重的工频变压器，把 10kV 中压交流变成低压直流。</p>
+<p>前级走的是级联多电平。级联的单元叫 cell，它是可以换的：只要有独立浮地的直流、能全桥双向输出，H 桥、三电平、四电平都能当 cell。要凑出 17 电平，三种 cell 的账是这样的：</p>
+<table>
+<tr><th>cell</th><th>每个 cell 的电平</th><th>凑 17 电平</th><th>问题</th></tr>
+<tr><td>H 桥</td><td>3</td><td>8 个 cell，8 套浮地驱动</td><td>器件和绝缘做不下来</td></tr>
+<tr><td>T-NPC 三电平</td><td>5</td><td>4 个 cell</td><td>1200V + 600V，上下管电压和损耗不均</td></tr>
+<tr><td>准 NPC 四电平</td><td>7</td><td><b>3 个 cell，3 套浮地驱动</b></td><td>中间管要扛满 3300V</td></tr>
+</table>
+<p>容易想错的一点：换成四电平，开关总数并没有变少，32 个反而变成 36 个。真正省下来的是浮地驱动。每一套都要隔离供电、隔离采样、中压绝缘，从 8 套压到 3 套，这才是成本和体积的大头。</p>
+<h2>我做的部分</h2>
+<p>准 NPC 四电平单元的 Simulink 模型：交流 2.2kV，直流母线 3.3kV（3×1100V）。控制分三层，直流电压外环 PI，电流内环准 PR，最后是 5kHz 的层叠载波 PWM，控制频率 20kHz。</p>
+<pre><span class="c">% 准 PR 控制器</span>
+G(s) = Kp + Kr · <span class="f">2·Wc·s</span> / (s² + 2·Wc·s + Wo²)
+<span class="k">Wo</span> = 2π·50 ≈ <span class="n">314</span> rad/s   <span class="c">% 50Hz 处高增益 → 无静差</span>
+<span class="k">Wc</span> = <span class="n">5</span> rad/s             <span class="c">% 展宽谐振，抗电网频偏</span>
+<span class="c">% Tustin 离散化 → 二阶 IIR，可以直接上 DSP</span></pre>
+<p>拓扑方向是课题组定的。目前只验证了单个 cell，多 cell 级联和均压还没做。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>MyGO!!!!! 6th LIVE 追加公演</title>
+      <link>https://coloraiyu.pages.dev/posts/mygo-6th</link>
+      <guid isPermaLink="true">https://coloraiyu.pages.dev/posts/mygo-6th</guid>
+      <pubDate>Sat, 21 Sep 2024 04:00:00 GMT</pubDate>
+      <category>Live</category>
+      <category>上海</category>
+      <description>人生第一场演唱会。</description>
+      <content:encoded><![CDATA[<p>2024 年 9 月 21 日，上海。MyGO!!!!! 6th LIVE 的追加公演，也是我人生第一场演唱会。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/j-mygo-live.webp" width="1400" height="788" decoding="async" alt="2024.09.21 · 上海"><figcaption>2024.09.21 · 上海</figcaption></figure>
+<p>那天的手记只写了一句：</p>
+<blockquote>有一种仿佛还在梦里的感觉。</blockquote>]]></content:encoded>
+    </item>
+    <item>
+      <title>京都，八月</title>
+      <link>https://coloraiyu.pages.dev/posts/kyoto-2024</link>
+      <guid isPermaLink="true">https://coloraiyu.pages.dev/posts/kyoto-2024</guid>
+      <pubDate>Thu, 08 Aug 2024 04:00:00 GMT</pubDate>
+      <category>旅行</category>
+      <category>日本</category>
+      <description>伏见稻荷、岚山，然后去了大阪。</description>
+      <content:encoded><![CDATA[<p>2024 年 8 月在日本待了两周，东京、京都、大阪都去了，也是第一次看烟火大会。这几张是从手记里翻出来的。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/j-senbon.webp" width="1400" height="788" decoding="async" alt="伏见稻荷，千本鸟居"><figcaption>伏见稻荷，千本鸟居</figcaption></figure>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/j-inari.webp" width="1400" height="1050" decoding="async" alt="伏见稻荷大社的楼门"><figcaption>伏见稻荷大社的楼门</figcaption></figure>
+<div class="pair"><figure><img src="https://coloraiyu.pages.dev/assets/photos/j-inari-path.webp" width="1400" height="1050" decoding="async" alt="山道上的石灯笼"><figcaption>山道上的石灯笼</figcaption></figure><figure><img src="https://coloraiyu.pages.dev/assets/photos/j-inari-fox.webp" width="1050" height="1400" decoding="async" alt="稻荷的狐狸像"><figcaption>稻荷的狐狸像</figcaption></figure></div>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/j-arashiyama.webp" width="1400" height="1050" decoding="async" alt="岚山的竹林"><figcaption>岚山的竹林</figcaption></figure>
+<p>京都之后去了大阪，晚上在道顿堀，第二天去了环球影城。</p>
+<div class="pair"><figure><img src="https://coloraiyu.pages.dev/assets/photos/o-dotonbori.webp" width="1600" height="1200" decoding="async" alt="大阪，道顿堀"><figcaption>大阪，道顿堀</figcaption></figure><figure><img src="https://coloraiyu.pages.dev/assets/photos/o-usj.webp" width="1600" height="1200" decoding="async" alt="大阪环球影城"><figcaption>大阪环球影城</figcaption></figure></div>
+<p>东京和江之岛那几天另外写了：<a href="https://coloraiyu.pages.dev/posts/tokyo-2024">东京，巡礼的一周</a>、<a href="https://coloraiyu.pages.dev/posts/enoshima-2024">江之电，七里滨</a>。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>江之电，七里滨</title>
+      <link>https://coloraiyu.pages.dev/posts/enoshima-2024</link>
+      <guid isPermaLink="true">https://coloraiyu.pages.dev/posts/enoshima-2024</guid>
+      <pubDate>Sun, 04 Aug 2024 04:00:00 GMT</pubDate>
+      <category>旅行</category>
+      <category>日本</category>
+      <category>巡礼</category>
+      <description>《青春猪头少年》的舞台，坐江之电到镰仓高校前。</description>
+      <content:encoded><![CDATA[<p>8 月 4 日，从藤泽站出发。这一带是《青春猪头少年》的舞台。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/e-fujisawa.webp" width="1600" height="1200" decoding="async" alt="2024.08.04 · 藤泽站"><figcaption>2024.08.04 · 藤泽站</figcaption></figure>
+<p>坐江之电往镰仓方向走。过了腰越，电车就贴着民房开过去。</p>
+<div class="pair"><figure><img src="https://coloraiyu.pages.dev/assets/photos/e-enoden.webp" width="1600" height="1200" decoding="async" alt="江之电"><figcaption>江之电</figcaption></figure><figure><img src="https://coloraiyu.pages.dev/assets/photos/e-koshigoe.webp" width="1200" height="1600" decoding="async" alt="腰越"><figcaption>腰越</figcaption></figure></div>
+<p>镰仓高校前的道口，路的尽头就是海。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/e-crossing.webp" width="1600" height="1200" decoding="async" alt="2024.08.04 · 镰仓高校前"><figcaption>2024.08.04 · 镰仓高校前</figcaption></figure>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/e-shichirigahama.webp" width="1600" height="1200" decoding="async" alt="2024.08.04 · 七里滨"><figcaption>2024.08.04 · 七里滨</figcaption></figure>
+<p>傍晚回到片濑江之岛站，站房修得像龙宫一样。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/e-katase.webp" width="1200" height="1600" decoding="async" alt="片濑江之岛站"><figcaption>片濑江之岛站</figcaption></figure>
+<p>第二天去了横滨，看了人生第一场烟火大会。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/y-fireworks.webp" width="1600" height="900" decoding="async" alt="2024.08.05 · 横滨的花火大会"><figcaption>2024.08.05 · 横滨的花火大会</figcaption></figure>]]></content:encoded>
+    </item>
+    <item>
+      <title>东京，巡礼的一周</title>
+      <link>https://coloraiyu.pages.dev/posts/tokyo-2024</link>
+      <guid isPermaLink="true">https://coloraiyu.pages.dev/posts/tokyo-2024</guid>
+      <pubDate>Fri, 02 Aug 2024 04:00:00 GMT</pubDate>
+      <category>旅行</category>
+      <category>日本</category>
+      <category>巡礼</category>
+      <description>池袋、御茶水、下北泽，还有须贺神社的台阶。</description>
+      <content:encoded><![CDATA[<p>2024 年夏天的日本，主要是来巡礼的。东京待了大半时间。</p>
+<p>7 月 31 日晚上落地，住在浅草。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/t-asakusa.webp" width="1200" height="1600" decoding="async" alt="2024.07.31 · 浅草，第一晚"><figcaption>2024.07.31 · 浅草，第一晚</figcaption></figure>
+<p>第二天去池袋。从东池袋中央公园看 Sunshine 60，顺路去了水族馆，又往丰岛区长崎那边的住宅街走了一段。</p>
+<div class="pair"><figure><img src="https://coloraiyu.pages.dev/assets/photos/t-sunshine60.webp" width="1600" height="1200" decoding="async" alt="东池袋中央公园"><figcaption>东池袋中央公园</figcaption></figure><figure><img src="https://coloraiyu.pages.dev/assets/photos/t-nagasaki.webp" width="1600" height="1200" decoding="async" alt="丰岛区长崎"><figcaption>丰岛区长崎</figcaption></figure></div>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/j-jellyfish.webp" width="1400" height="1050" decoding="async" alt="2024.08.01 · Sunshine 水族馆的水母"><figcaption>2024.08.01 · Sunshine 水族馆的水母</figcaption></figure>
+<p>8 月 2 日，先在御茶水的圣桥上看了一会儿神田川和来往的电车，下午去下北泽，一直待到天黑。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/t-ochanomizu.webp" width="1600" height="1200" decoding="async" alt="2024.08.02 · 御茶水，从圣桥上看神田川"><figcaption>2024.08.02 · 御茶水，从圣桥上看神田川</figcaption></figure>
+<div class="pair"><figure><img src="https://coloraiyu.pages.dev/assets/photos/t-shimokita.webp" width="1600" height="900" decoding="async" alt="下北泽的道口"><figcaption>下北泽的道口</figcaption></figure><figure><img src="https://coloraiyu.pages.dev/assets/photos/t-shimokita-night.webp" width="1600" height="1200" decoding="async" alt="入夜的下北泽"><figcaption>入夜的下北泽</figcaption></figure></div>
+<p>天黑以后去了涩谷，在十字路口站了一会儿。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/t-shibuya.webp" width="1600" height="1200" decoding="async" alt="2024.08.02 · 涩谷，十字路口"><figcaption>2024.08.02 · 涩谷，十字路口</figcaption></figure>
+<p>8 月 3 日去了秋叶原和东京大学。晚上先到银座，最后在新宿待到很晚。</p>
+<div class="pair"><figure><img src="https://coloraiyu.pages.dev/assets/photos/t-akiba.webp" width="1600" height="1200" decoding="async" alt="秋叶原"><figcaption>秋叶原</figcaption></figure><figure><img src="https://coloraiyu.pages.dev/assets/photos/t-yasuda.webp" width="1600" height="1200" decoding="async" alt="安田讲堂"><figcaption>安田讲堂</figcaption></figure></div>
+<div class="pair"><figure><img src="https://coloraiyu.pages.dev/assets/photos/t-ginza.webp" width="1600" height="1200" decoding="async" alt="银座，和光的钟楼"><figcaption>银座，和光的钟楼</figcaption></figure><figure><img src="https://coloraiyu.pages.dev/assets/photos/t-shinjuku.webp" width="1600" height="1200" decoding="async" alt="新宿站"><figcaption>新宿站</figcaption></figure></div>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/t-kabukicho.webp" width="1600" height="1200" decoding="async" alt="2024.08.03 · 歌舞伎町一番街"><figcaption>2024.08.03 · 歌舞伎町一番街</figcaption></figure>
+<p>从江之岛回来，8 月 5 日中午又去了一趟涩谷，从高处往下看，晚上去横滨看烟火。</p>
+<figure><img src="https://coloraiyu.pages.dev/assets/photos/t-shibuya-sky.webp" width="1600" height="1200" decoding="async" alt="2024.08.05 · 从高处看涩谷"><figcaption>2024.08.05 · 从高处看涩谷</figcaption></figure>
+<p>8 月 6 日傍晚去四谷找须贺神社前的那段台阶，就是《你的名字。》里两个人擦肩而过的地方。晚上去看了东京塔，之后就往京都去了。</p>
+<div class="pair"><figure><img src="https://coloraiyu.pages.dev/assets/photos/t-suga.webp" width="1600" height="1200" decoding="async" alt="须贺神社前的台阶"><figcaption>须贺神社前的台阶</figcaption></figure><figure><img src="https://coloraiyu.pages.dev/assets/photos/t-tower.webp" width="1200" height="1600" decoding="async" alt="东京塔"><figcaption>东京塔</figcaption></figure></div>]]></content:encoded>
+    </item>
+  </channel>
+</rss>

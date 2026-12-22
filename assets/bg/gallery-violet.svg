@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <!-- SHAFT / Monogatari: Midnight projection theater & receding contact-sheet frames -->
+  <radialGradient id="proj" cx="0.78" cy="0.2" r="0.55">
+    <stop offset="0%" stop-color="#c792ff" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#120726" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="1440" height="900" fill="url(#proj)"/>
+  <!-- Dramatic diagonal cinema projector beam -->
+  <polygon points="1180,0 1440,0 640,900 180,900" fill="#c792ff" fill-opacity="0.055"/>
+  <!-- Endless receding rectangular film frames (SHAFT tunnel composition) -->
+  <g stroke="#c792ff" stroke-opacity="0.16" stroke-width="1.2">
+    <rect x="70" y="55" width="1300" height="790"/>
+    <rect x="210" y="135" width="1020" height="630" stroke-opacity="0.13"/>
+    <rect x="350" y="215" width="740" height="470" stroke-opacity="0.11"/>
+    <rect x="490" y="295" width="460" height="310" stroke-opacity="0.09"/>
+    <path d="M70 55 L490 295 M1370 55 L950 295 M70 845 L490 605 M1370 845 L950 605" stroke-opacity="0.1"/>
+  </g>
+  <!-- Stark left 35mm film perforation rail -->
+  <g fill="#c792ff" fill-opacity="0.12">
+    <rect x="18" y="60" width="14" height="22" rx="1"/>
+    <rect x="18" y="140" width="14" height="22" rx="1"/>
+    <rect x="18" y="220" width="14" height="22" rx="1"/>
+    <rect x="18" y="300" width="14" height="22" rx="1"/>
+    <rect x="18" y="380" width="14" height="22" rx="1"/>
+    <rect x="18" y="460" width="14" height="22" rx="1"/>
+    <rect x="18" y="540" width="14" height="22" rx="1"/>
+    <rect x="18" y="620" width="14" height="22" rx="1"/>
+    <rect x="18" y="700" width="14" height="22" rx="1"/>
+    <rect x="18" y="780" width="14" height="22" rx="1"/>
+  </g>
+  <!-- Giant cropped kanji watermark -->
+  <text x="1020" y="850" font-family="Noto Serif SC, Songti SC, Georgia, serif" font-weight="900" font-size="430" fill="#c792ff" fill-opacity="0.06">肆</text>
+  <!-- SHAFT 紫駒 frame stamp -->
+  <g transform="translate(56, 760)" opacity="0.34">
+    <rect x="0" y="0" width="28" height="84" stroke="#c792ff" stroke-width="1.2"/>
+    <text x="14" y="28" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#f5eeff">紫</text>
+    <text x="14" y="48" text-anchor="middle" font-family="Noto Serif SC, serif" font-weight="900" font-size="13" fill="#f5eeff">駒</text>
+    <line x1="6" y1="58" x2="22" y2="58" stroke="#c792ff" stroke-width="1.2"/>
+    <text x="14" y="74" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#c792ff">004</text>
+  </g>
+</svg>

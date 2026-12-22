@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="300" viewBox="0 0 260 300" fill="none">
+  <!-- Charming Monogatari side-profile black cat gazing up at a crescent moon -->
+  <!-- Delicate golden crescent moon & tiny star -->
+  <path d="M72 44 A24 24 0 1 0 100 80 A19 19 0 1 1 72 44 Z" fill="#ffe330"/>
+  <path d="M46 86 L48.5 92 L54.5 94.5 L48.5 97 L46 103 L43.5 97 L37.5 94.5 L43.5 92 Z" fill="#34c6ff" fill-opacity="0.85"/>
+  <!-- Graceful sweeping curled tail -->
+  <path d="M168 258 C208 256, 224 224, 212 192 C202 166, 178 164, 182 146 C185 134, 198 130, 206 138" stroke="#141414" stroke-width="13" stroke-linecap="round"/>
+  <!-- Soft sitting cat silhouette in graceful 3/4 profile facing left-upward -->
+  <path d="M84 268 C82 222, 92 178, 114 148 C126 132, 152 134, 166 156 C182 184, 184 232, 172 268 Z" fill="#141414"/>
+  <!-- Soft rounded head in profile looking gently toward the moon -->
+  <path d="M104 146 C92 136, 86 118, 92 102 C95 92, 100 72, 108 66 C114 74, 118 82, 122 88 C130 85, 138 86, 144 89 C150 78, 156 68, 162 66 C166 76, 166 92, 164 104 C168 122, 158 142, 140 148 Z" fill="#141414"/>
+  <!-- Subtle warm ear inner highlight -->
+  <path d="M106 86 L108 74 L116 86 Z" fill="#ff7a8a" fill-opacity="0.72"/>
+  <path d="M156 88 L158 75 L148 87 Z" fill="#ff7a8a" fill-opacity="0.72"/>
+  <!-- Serene, gentle curved happy eye (not staring!) -->
+  <path d="M104 112 Q112 105 120 112" stroke="#ffe330" stroke-width="3" stroke-linecap="round"/>
+  <!-- Tiny cute nose dot -->
+  <circle cx="94" cy="118" r="2.2" fill="#ff9eb5"/>
+  <!-- Delicate whiskers -->
+  <g stroke="#141414" stroke-width="1.4" stroke-linecap="round" opacity="0.75">
+    <line x1="88" y1="118" x2="64" y2="114"/>
+    <line x1="88" y1="124" x2="64" y2="127"/>
+  </g>
+  <!-- Neat vermilion ribbon collar + tiny golden bell -->
+  <path d="M106 144 Q134 154 160 144 L158 152 Q134 161 108 152 Z" fill="#e5484d"/>
+  <circle cx="116" cy="156" r="5" fill="#ffe330" stroke="#141414" stroke-width="1.5"/>
+  <!-- Neat tucked front paws + subtle chest sheen -->
+  <path d="M98 268 C94 268, 92 256, 102 254 L126 254 C132 256, 132 268, 124 268 Z" fill="#141414"/>
+  <path d="M110 182 C104 206, 102 232, 104 252" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+  <!-- Subtle grounded shadow -->
+  <ellipse cx="132" cy="272" rx="56" ry="6" fill="#141414" fill-opacity="0.16"/>
+</svg>

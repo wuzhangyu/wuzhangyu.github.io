@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="460" viewBox="0 0 280 460" fill="none">
+  <!-- Monogatari industrial drafting + 3-phase waveform motif (Works) -->
+  <rect x="26" y="28" width="228" height="404" stroke="#111" stroke-width="1.5" stroke-opacity="0.22"/>
+  <!-- PCB trace geometry -->
+  <g stroke="#111" stroke-width="2">
+    <path d="M46 64 H104 L124 84 H234"/>
+    <path d="M46 88 H92 L112 108 H196"/>
+    <circle cx="46" cy="64" r="4" fill="#d41317"/>
+    <circle cx="46" cy="88" r="4" fill="#111"/>
+    <circle cx="234" cy="84" r="4" fill="#111"/>
+    <path d="M46 374 H136 L156 354 H234"/>
+    <path d="M46 396 H168 L188 376 H234" stroke="#d41317"/>
+    <circle cx="46" cy="396" r="4" fill="#d41317"/>
+  </g>
+  <!-- Oscilloscope reticle -->
+  <circle cx="140" cy="224" r="96" fill="#111"/>
+  <circle cx="140" cy="224" r="88" stroke="#f3f0e9" stroke-opacity="0.25" stroke-width="1"/>
+  <line x1="48" y1="224" x2="232" y2="224" stroke="#f3f0e9" stroke-opacity="0.22" stroke-dasharray="3 4"/>
+  <line x1="140" y1="132" x2="140" y2="316" stroke="#f3f0e9" stroke-opacity="0.22" stroke-dasharray="3 4"/>
+  <!-- 3-phase sine waves -->
+  <path d="M56 224 C77 166, 105 166, 126 224 C147 282, 175 282, 196 224 C206 196, 216 184, 224 188" stroke="#d41317" stroke-width="3.5"/>
+  <path d="M56 254 C77 284, 105 256, 126 198 C147 166, 175 194, 196 252 C208 274, 218 268, 224 254" stroke="#f3f0e9" stroke-width="2.2" stroke-opacity="0.85"/>
+  <path d="M56 194 C77 174, 105 224, 126 264 C147 278, 175 224, 196 182 C208 168, 218 182, 224 202" stroke="#ffe330" stroke-width="2" stroke-opacity="0.8"/>
+  <!-- vertical seal -->
+  <rect x="206" y="34" width="34" height="86" fill="#d41317"/>
+  <text x="223" y="68" text-anchor="middle" fill="#fff" font-family="serif" font-size="18" font-weight="900">参</text>
+  <text x="223" y="102" text-anchor="middle" fill="#ffe330" font-family="serif" font-size="13" font-weight="700">器</text>
+  <!-- bottom caption line -->
+  <text x="46" y="420" fill="#111" font-family="monospace" font-size="10" letter-spacing="3" opacity="0.65">3-PHASE // THD &lt; 0.3%</text>
+</svg>
