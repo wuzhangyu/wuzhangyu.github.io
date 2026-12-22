@@ -225,6 +225,91 @@ body[data-page="admin"] .sec-lead { border-left: 2px solid #e5191c; padding-left
 .adm-meter { display: block; height: 4px; background: rgba(244, 241, 234, 0.14); }
 .adm-meter i { display: block; width: var(--p); height: 100%; background: #e5191c; }
 
+/* ───── Monogatari Observatory Header & Live Monitoring Widgets ───── */
+.adm-hero { position: relative; }
+.adm-koma-strip {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+  margin-bottom: 14px; padding-bottom: 10px;
+  border-bottom: 1px solid rgba(244, 241, 234, 0.14);
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; color: rgba(244, 241, 234, 0.65);
+}
+.adm-koma-tag { color: #f4f1ea; font-weight: 700; }
+.adm-koma-badge {
+  padding: 2px 8px; border: 1px solid #e5191c; color: #e5191c;
+  font-family: var(--serif); font-weight: 900; font-size: 11.5px; letter-spacing: 0.2em;
+}
+.adm-live-clock { margin-left: auto; color: #e5b84b; font-weight: 700; }
+.adm-live-dot { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: rgba(244, 241, 234, 0.6); }
+.adm-live-dot i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #e5b84b; }
+.adm-live-dot.online { color: #6ef0b4; }
+.adm-live-dot.online i { background: #2ed894; box-shadow: 0 0 8px rgba(46, 216, 148, 0.75); }
+.adm-login { position: relative; }
+
+.adm-card.is-alert { border-left-color: #ffe330; background: rgba(255, 227, 48, 0.06); }
+.adm-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+.adm-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.adm-box {
+  padding: 18px 20px; background: rgba(6, 7, 12, 0.56);
+  border: 1px solid rgba(244, 241, 234, 0.13); border-top: 2px solid rgba(229, 25, 28, 0.72);
+}
+.adm-box-hd {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 10px;
+  margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid rgba(244, 241, 234, 0.12);
+}
+.adm-box-hd h3 { font-family: var(--serif); font-weight: 900; font-size: 15.5px; letter-spacing: 0.06em; color: #f4f1ea; }
+.adm-box-hd span { font-family: var(--mono); font-size: 10px; letter-spacing: 0.16em; color: #e5b84b; }
+
+/* 7-day Monogatari bar chart */
+.adm-trend {
+  display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px;
+  align-items: end; height: 156px; padding-top: 10px;
+}
+.adm-bar-col { display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; }
+.adm-bar-val { font-family: var(--mono); font-size: 10.5px; color: rgba(244, 241, 234, 0.75); }
+.adm-bar-track {
+  position: relative; flex: 1; width: 100%; max-width: 28px;
+  background: rgba(244, 241, 234, 0.06);
+  display: flex; align-items: flex-end; justify-content: center; gap: 2px;
+}
+.adm-bar-track i { display: block; width: 46%; transition: height 0.35s var(--ease-out); }
+.adm-bar-track i.pv { background: #e5191c; }
+.adm-bar-track i.uv { background: #e5b84b; }
+.adm-bar-col time { font-family: var(--mono); font-size: 10px; color: rgba(244, 241, 234, 0.56); }
+
+/* Site inventory & live health */
+.adm-inv { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+.adm-inv > div {
+  padding: 10px 12px; background: rgba(244, 241, 234, 0.035);
+  border-left: 2px solid rgba(229, 184, 75, 0.55);
+}
+.adm-inv span { display: block; font-size: 11px; color: var(--fg-2); margin-bottom: 4px; }
+.adm-inv b { font-family: var(--serif); font-weight: 900; font-style: italic; font-size: 22px; color: #fff; }
+.adm-inv b i { margin-left: 3px; font-style: normal; font-size: 11px; font-weight: 500; color: var(--fg-2); }
+.adm-health {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
+  padding-top: 12px; border-top: 1px solid rgba(244, 241, 234, 0.12);
+  font-size: 12.5px;
+}
+.adm-health span { display: inline-flex; align-items: baseline; gap: 6px; }
+.adm-health b { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.1em; color: var(--fg-2); }
+.adm-health em { font-style: normal; font-family: var(--mono); color: #e5b84b; font-weight: 700; }
+.adm-btn.sm { padding: 4px 10px; font-size: 11.5px; margin-left: auto; }
+
+/* Ranked monitoring lists */
+.adm-rank { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.adm-rank li { display: flex; align-items: center; gap: 10px; }
+.rk-no { font-family: var(--serif); font-weight: 900; font-style: italic; font-size: 14px; color: #e5191c; min-width: 22px; }
+.rk-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.rk-info b { font-size: 13px; color: #f4f1ea; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rk-info code { font-family: var(--mono); font-size: 10.5px; color: var(--fg-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rk-num { text-align: right; font-family: var(--mono); white-space: nowrap; }
+.rk-num b { font-size: 14px; color: #fff; }
+.rk-num small { display: block; font-size: 10.5px; color: var(--fg-2); }
+
+@media (max-width: 960px) {
+  .adm-grid-2, .adm-grid-3 { grid-template-columns: 1fr; }
+}
+
 @media (max-width: 900px) {
   .adm-bar { right: 64px; top: 66px; font-size: 11px; }
 }

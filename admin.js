@@ -324,10 +324,27 @@
     if (!box) return;
     const login = $(".adm-login", box), main = $(".adm-main", box), msg = $(".adm-msg", box);
     const say = (t) => { msg.textContent = t || ""; msg.hidden = !t; };
-    let stats = null;
+    const clkEl = $("#adm-clock"), stEl = $("#adm-status");
+    const tickClock = () => {
+      if (!clkEl) return;
+      const d = new Date();
+      const p = (n) => String(n).padStart(2, "0");
+      clkEl.textContent = `${d.getFullYear()}.${p(d.getMonth() + 1)}.${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`;
+    };
+    tickClock();
+    const clkIv = setInterval(tickClock, 1000);
+    pageAC.signal.addEventListener("abort", () => clearInterval(clkIv), { once: true });
+    let stats = null, lastLatency = null;
     const loaded = new Set();
 
+    function setStatus(online, text) {
+      if (!stEl) return;
+      stEl.classList.toggle("online", !!online);
+      stEl.innerHTML = `<i></i>${escHTML(text)}`;
+    }
+
     function showLogin(text) {
+      setStatus(false, "LOCKED");
       main.hidden = true;
       login.hidden = false;
       $(".adm-login-msg", login).textContent = text || "";
@@ -336,8 +353,10 @@
     }
     async function enter() {
       say("");
+      const t0 = performance.now();
       try {
         stats = await api("/api/admin/stats", { signal: pageAC.signal });
+        lastLatency = Math.round(performance.now() - t0);
       } catch (err) {
         if (err.name === "AbortError") return;
         if (err.status === 403) {
@@ -348,6 +367,7 @@
         if (!key()) return showLogin();
         return showLogin(err.message);
       }
+      setStatus(true, `ONLINE · ${lastLatency}ms`);
       sessionStorage.setItem(OK, "1");
       loaded.clear();
       login.hidden = true;
@@ -413,29 +433,145 @@
 
     const head = (title, sub) => `<div class="adm-head"><h2>${title}</h2>${sub ? `<span>${sub}</span>` : ""}<button type="button" class="adm-btn ghost" data-reload>↻ 刷新</button></div>`;
     const fail = (p, err) => { if (err.name !== "AbortError") p.querySelector(".adm-body").innerHTML = `<p class="adm-empty">读取失败：${escHTML(err.message)}</p>`; };
-    const getStats = async (fresh) => (stats = fresh || !stats ? await api("/api/admin/stats", { signal: pageAC.signal }) : stats);
+    const getStats = async (fresh) => {
+      if (!fresh && stats) return stats;
+      const t0 = performance.now();
+      stats = await api("/api/admin/stats", { signal: pageAC.signal });
+      lastLatency = Math.round(performance.now() - t0);
+      setStatus(true, `ONLINE · ${lastLatency}ms`);
+      return stats;
+    };
     const meter = (n, max) => `<span class="adm-meter" style="--p:${Math.min(100, Math.round(((n || 0) / max) * 100))}%"><i></i></span>`;
 
     const RENDER = {
       async dash(p, fresh) {
-        p.innerHTML = head("概览", "DASHBOARD") + `<div class="adm-body"><p class="adm-empty">读取中…</p></div>`;
+        p.innerHTML = head("全站汇总与实时监测", "OBSERVATORY // CUT 01") + `<div class="adm-body"><p class="adm-empty">正在同步观测数据…</p></div>`;
         try {
-          const s = await getStats(fresh), v = s.visits || {}, m = s.messages || {}, a = s.ask || {}, c = s.content || {};
-          const card = (k, big, unit, rest, goto) =>
-            `<div class="adm-card"${goto ? ` data-goto="${goto}" role="button" tabindex="0"` : ""}><i>${k}</i><b>${big ?? 0}</b><small>${unit}</small><p>${rest}</p></div>`;
+          const s = await getStats(fresh), v = s.visits || {}, m = s.messages || {}, a = s.ask || {}, c = s.content || {}, sec = s.security || {};
+          const regionDisp = (() => { try { return new Intl.DisplayNames(["zh-CN"], { type: "region" }); } catch { return null; } })();
+          const fmtWhere = (x) => {
+            let ct = x.country;
+            try { ct = ct && regionDisp ? regionDisp.of(ct) : ct; } catch {}
+            const local = [x.region, x.city].filter((y, i, arr) => y && arr.indexOf(y) === i).join(" · ");
+            return [ct, local].filter(Boolean).join(" · ") || "未知地域";
+          };
+          const card = (k, big, unit, rest, goto, alert = false) =>
+            `<div class="adm-card${alert ? " is-alert" : ""}"${goto ? ` data-goto="${goto}" role="button" tabindex="0"` : ""}><i>${k}</i><b>${big ?? 0}</b><small>${unit}</small><p>${rest}</p></div>`;
+
+          // 7-day trend chart
+          const trend = Array.isArray(s.trend) ? s.trend : [];
+          const maxPv = Math.max(1, ...trend.map((d) => d.pv));
+          const trendHtml = trend.length
+            ? `<div class="adm-trend">${trend.map((d) => {
+                const ph = Math.max(4, Math.round((d.pv / maxPv) * 100));
+                const uh = Math.max(d.uv ? 4 : 0, Math.round((d.uv / maxPv) * 100));
+                return `<div class="adm-bar-col" title="${d.day}：${d.pv} 次浏览 / ${d.uv} 位访客">` +
+                  `<span class="adm-bar-val">${d.pv}</span>` +
+                  `<div class="adm-bar-track"><i class="pv" style="height:${ph}%"></i><i class="uv" style="height:${uh}%"></i></div>` +
+                  `<time>${escHTML(d.day)}</time></div>`;
+              }).join("")}</div>`
+            : `<p class="adm-empty">暂无近 7 天访问数据。</p>`;
+
+          // Top pages
+          const topPages = Array.isArray(s.topPages) ? s.topPages : [];
+          const maxPagePv = Math.max(1, ...topPages.map((x) => x.pv));
+          const pagesHtml = topPages.length
+            ? `<ol class="adm-rank">${topPages.map((x, i) =>
+                `<li><span class="rk-no">${String(i + 1).padStart(2, "0")}</span>` +
+                `<div class="rk-info"><b>${escHTML(x.title || x.path)}</b><code>${escHTML(x.path)}</code>${meter(x.pv, maxPagePv)}</div>` +
+                `<span class="rk-num"><b>${x.pv}</b><small>${x.uv}人</small></span></li>`).join("")}</ol>`
+            : `<p class="adm-empty">暂无页面记录。</p>`;
+
+          // Top regions & devices
+          const topRegions = Array.isArray(s.topRegions) ? s.topRegions : [];
+          const maxRegUv = Math.max(1, ...topRegions.map((x) => x.uv));
+          const regHtml = topRegions.length
+            ? `<ol class="adm-rank compact">${topRegions.map((x) =>
+                `<li><div class="rk-info"><b>${escHTML(fmtWhere(x))}</b>${meter(x.uv, maxRegUv)}</div>` +
+                `<span class="rk-num"><b>${x.uv}</b><small>人 / ${x.pv}次</small></span></li>`).join("")}</ol>`
+            : `<p class="adm-empty">暂无地域记录。</p>`;
+
+          const devices = Array.isArray(s.devices) ? s.devices : [];
+          const maxDevUv = Math.max(1, ...devices.map((x) => x.uv));
+          const devHtml = devices.length
+            ? `<ol class="adm-rank compact">${devices.map((x) =>
+                `<li><div class="rk-info"><b>${escHTML(x.device)}</b>${meter(x.uv, maxDevUv)}</div>` +
+                `<span class="rk-num"><b>${x.uv}</b><small>人 / ${x.pv}次</small></span></li>`).join("")}</ol>`
+            : `<p class="adm-empty">暂无设备记录。</p>`;
+
+          // Live visit stream
+          const recentV = Array.isArray(s.recentVisits) ? s.recentVisits : [];
+          const vStream = recentV.map((x) =>
+            `<li><time>${ago(x.ts)}</time><b>${escHTML(fmtWhere(x))}</b><span>「${escHTML(x.title || x.path)}」</span><em>${escHTML(x.device || "")}</em></li>`).join("");
+
+          // Latest guestbook messages
           const latest = (m.latest || []).map((x) =>
             `<li class="${x.hidden ? "is-hidden" : ""}"><time>${ago(x.created)}</time><b>${escHTML(x.name)}</b><span>${escHTML(x.text)}</span>` +
-            `<em>${x.hidden ? "已隐藏" : ""}${x.reply ? " 已回复" : " 未回复"}</em></li>`).join("");
-          p.querySelector(".adm-body").innerHTML =
+            `<em>${x.hidden ? "已隐藏" : ""}${x.reply ? " 已回复" : " 待回复"}</em></li>`).join("");
+
+          // Site inventory summary
+          const inv = [
+            ["随记文章", (EDITABLE.POSTS || []).length, "篇"],
+            ["言葉台词", (EDITABLE.QUOTES || []).length, "句"],
+            ["御神签文", (EDITABLE.OMIKUJI || []).length, "支"],
+            ["友链羁绊", (EDITABLE.FRIENDS || []).length, "位"],
+            ["足迹城市", Object.keys(EDITABLE.CITY_INFO || {}).length, "座"],
+            ["纯净曲库", 130, "首"],
+          ];
+
+          const body = p.querySelector(".adm-body");
+          body.innerHTML =
             `<div class="adm-cards">` +
-            card("TODAY · 访客", v.uvToday, "人", `今天 ${v.today ?? 0} 次浏览 · 24 小时 ${v.uv24 ?? 0} 人 / ${v.pv24 ?? 0} 次`, "visitors") +
-            card("TOTAL · 访客", v.uv, "人", `累计 ${v.pv ?? 0} 次浏览`, "visitors") +
-            card("GUESTBOOK · 留言", m.total, "条", `今天 ${m.today ?? 0} · 隐藏 ${m.hidden ?? 0} · 未回复 ${m.unreplied ?? 0}`, "guestbook") +
-            card("ASK · 问 AI 24h", (a.qwen ?? 0) + (a.cheap ?? 0), "次", `qwen ${a.qwen ?? 0} / ${a.limits?.qwen ?? "?"} · glm ${a.cheap ?? 0} / ${a.limits?.cheap ?? "?"}`, "ask") +
-            card("CONTENT · 修改", c.n, "处", c.last ? `最近 ${ago(c.last)}` : "还没有改过", "content") +
-            `</div><h3 class="adm-h3">最新留言 <button type="button" class="adm-link" data-goto="guestbook">全部 →</button></h3>` +
-            (latest ? `<ol class="adm-feed">${latest}</ol>` : `<p class="adm-empty">还没有留言。</p>`) +
-            `<p class="adm-note">数据时间 ${when(s.now)} · 访客数按匿名编号去重，只算别人的浏览（输过管理密码的浏览器不记录）。</p>`;
+            card("TODAY // 今日访客", v.uvToday, "人", `今日 ${v.today ?? 0} 次浏览 · 24h ${v.uv24 ?? 0} 人 / ${v.pv24 ?? 0} 次`, "visitors") +
+            card("TOTAL // 累计观测", v.uv, "人", `累计 ${v.pv ?? 0} 次浏览`, "visitors") +
+            card("GUESTBOOK // 留言", m.total, "条", `今日 ${m.today ?? 0} · 隐藏 ${m.hidden ?? 0} · 待回复 ${m.unreplied ?? 0}`, "guestbook", (m.unreplied ?? 0) > 0) +
+            card("ASK AI // 24H", (a.qwen ?? 0) + (a.cheap ?? 0), "次", `qwen ${a.qwen ?? 0}/${a.limits?.qwen ?? "?"} · glm ${a.cheap ?? 0}/${a.limits?.cheap ?? "?"}`, "ask") +
+            card("CONTENT // D1 覆写", c.n, "处", c.last ? `最近修改 ${ago(c.last)}` : "全部使用源码默认", "content") +
+            `</div>` +
+
+            `<div class="adm-grid-2">` +
+            `<section class="adm-box"><div class="adm-box-hd"><h3>近 7 日访问波动</h3><span>PV（红） / UV（金）</span></div>${trendHtml}</section>` +
+            `<section class="adm-box"><div class="adm-box-hd"><h3>站点资产与运行监测</h3><span>EDGE HEALTH</span></div>` +
+            `<div class="adm-inv">${inv.map(([k, n, u]) => `<div><span>${k}</span><b>${n}<i>${u}</i></b></div>`).join("")}</div>` +
+            `<div class="adm-health">` +
+            `<span><b>API 延迟</b><em>${lastLatency != null ? `${lastLatency} ms` : "—"}</em></span>` +
+            `<span><b>通行密钥</b><em>${sec.passkeys ?? 0} 把 / ${sec.sessions ?? 0} 在线会话</em></span>` +
+            `<span><b>歌词代理</b><em id="adm-lyric-st">待探测</em></span>` +
+            `<button type="button" class="adm-btn ghost sm" data-probe-lyric>探测 /api/lyric</button>` +
+            `</div></section>` +
+            `</div>` +
+
+            `<div class="adm-grid-3">` +
+            `<section class="adm-box"><div class="adm-box-hd"><h3>热门页面 TOP 8</h3><span>BY PV</span></div>${pagesHtml}</section>` +
+            `<section class="adm-box"><div class="adm-box-hd"><h3>访客地域分布</h3><span>BY UV</span></div>${regHtml}</section>` +
+            `<section class="adm-box"><div class="adm-box-hd"><h3>终端设备构成</h3><span>OS · BROWSER</span></div>${devHtml}</section>` +
+            `</div>` +
+
+            `<div class="adm-grid-2">` +
+            `<section class="adm-box"><div class="adm-box-hd"><h3>实时访问流</h3><button type="button" class="adm-link" data-goto="visitors">全部日志 →</button></div>` +
+            (vStream ? `<ol class="adm-feed">${vStream}</ol>` : `<p class="adm-empty">还没有访客足迹。</p>`) + `</section>` +
+            `<section class="adm-box"><div class="adm-box-hd"><h3>最新留言动态</h3><button type="button" class="adm-link" data-goto="guestbook">前往审核 →</button></div>` +
+            (latest ? `<ol class="adm-feed">${latest}</ol>` : `<p class="adm-empty">还没有留言。</p>`) + `</section>` +
+            `</div>` +
+
+            `<p class="adm-note">观测同步于 ${when(s.now)} · 访客按加盐匿名编号去重，已登录管理面板的浏览器不计入统计。</p>`;
+
+          on(body, "click", async (ev) => {
+            const btn = ev.target.closest("[data-probe-lyric]");
+            if (!btn) return;
+            const st = $("#adm-lyric-st", body);
+            btn.disabled = true;
+            if (st) st.textContent = "探测中…";
+            const t0 = performance.now();
+            try {
+              const r = await fetch("/api/lyric?id=2123210064", { cache: "no-store" });
+              const ms = Math.round(performance.now() - t0);
+              if (st) st.textContent = r.ok ? `正常 · ${ms} ms` : `HTTP ${r.status}`;
+            } catch {
+              if (st) st.textContent = "不可达";
+            }
+            btn.disabled = false;
+          });
         } catch (err) { fail(p, err); }
       },
 

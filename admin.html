@@ -41,28 +41,36 @@
 
 <main id="main" class="page admin-page" data-theme="p3d">
   <div class="page-inner">
-    <header class="sec-head">
+    <header class="sec-head adm-hero">
+      <div class="adm-koma-strip">
+        <span class="adm-koma-tag" lang="ja">管理物語 // 観測室</span>
+        <span class="adm-koma-badge" lang="ja">黒駒</span>
+        <span class="adm-live-clock" id="adm-clock">--:--:--</span>
+        <span class="adm-live-dot" id="adm-status"><i></i>STANDBY</span>
+      </div>
       <span class="sec-num">99</span>
-      <h1 class="sec-title">Admin <span class="sec-tag">管理面板 <i lang="ja">かんり</i></span></h1>
-      <p class="sec-lead">只有用通行密钥或管理密码登录过的浏览器能用。改过的文字存在 Cloudflare D1 里，覆盖网页上的原文；还原就回到 HTML 里写的内容。</p>
+      <h1 class="sec-title">Observatory <span class="sec-tag">管理物語 <i lang="ja">かんり</i></span></h1>
+      <p class="sec-lead">全站信息汇总、实时访客监测、留言审核与 D1 内容覆写中枢。仅通行密钥或管理密码验证后的浏览器可进入。</p>
     </header>
     <div class="adm" data-admin>
       <form class="adm-login" hidden>
+        <i class="mf-corner tl" aria-hidden="true"></i><i class="mf-corner tr" aria-hidden="true"></i>
+        <i class="mf-corner bl" aria-hidden="true"></i><i class="mf-corner br" aria-hidden="true"></i>
         <button type="button" class="adm-pk" hidden>◆ 用通行密钥登录 <small>指纹 / 面容 / Windows Hello</small></button>
         <label><span>或者输入管理密码 · ADMIN KEY</span><input type="password" name="key" autocomplete="current-password" required></label>
-        <button type="submit">进入 ▶</button>
+        <button type="submit">进入観測室 ▶</button>
         <p class="adm-login-msg" role="status"></p>
-        <p class="adm-login-tip">还没有通行密钥：先用管理密码进来，在「06 密钥」里添加，以后就不用输密码了。</p>
+        <p class="adm-login-tip">还没有通行密钥：先用管理密码进来，在「陸 密钥」里添加，以后就不用输密码了。</p>
       </form>
       <div class="adm-main" hidden>
         <nav class="adm-tabs" role="tablist" aria-label="管理分区">
-          <button type="button" role="tab" data-tab="dash" aria-selected="true"><i>01</i>概览</button>
-          <button type="button" role="tab" data-tab="visitors" aria-selected="false"><i>02</i>访客</button>
-          <button type="button" role="tab" data-tab="guestbook" aria-selected="false"><i>03</i>留言</button>
-          <button type="button" role="tab" data-tab="content" aria-selected="false"><i>04</i>内容</button>
-          <button type="button" role="tab" data-tab="ask" aria-selected="false"><i>05</i>问 AI</button>
-          <button type="button" role="tab" data-tab="keys" aria-selected="false"><i>06</i>密钥</button>
-          <button type="button" class="adm-logout">退出管理</button>
+          <button type="button" role="tab" data-tab="dash" aria-selected="true"><i>壱</i>汇总监测</button>
+          <button type="button" role="tab" data-tab="visitors" aria-selected="false"><i>弐</i>访客日志</button>
+          <button type="button" role="tab" data-tab="guestbook" aria-selected="false"><i>参</i>留言管理</button>
+          <button type="button" role="tab" data-tab="content" aria-selected="false"><i>肆</i>内容签文</button>
+          <button type="button" role="tab" data-tab="ask" aria-selected="false"><i>伍</i>AI 额度</button>
+          <button type="button" role="tab" data-tab="keys" aria-selected="false"><i>陸</i>通行密钥</button>
+          <button type="button" class="adm-logout">退出観測室</button>
         </nav>
         <section class="adm-panel" data-panel="dash" role="tabpanel"></section>
         <section class="adm-panel" data-panel="visitors" role="tabpanel" hidden></section>
